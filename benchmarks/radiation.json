@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "summary": [
+    {
+      "label": {
+        "en": "Max path error vs analytic cube shell",
+        "zh-TW": "與立方殼解析解的最大路徑誤差"
+      },
+      "value": 1.3e-14,
+      "unit": "mm"
+    },
+    {
+      "label": {
+        "en": "Sector-dose error, 144×72 vs 720×360 grid",
+        "zh-TW": "扇區劑量誤差（144×72 對 720×360）"
+      },
+      "value": 0.601,
+      "unit": "%"
+    },
+    {
+      "label": {
+        "en": "Dose cut by a 1 mm tantalum spot shield",
+        "zh-TW": "1 mm 鉭局部屏蔽降低的劑量"
+      },
+      "value": 64.7,
+      "unit": "%"
+    },
+    {
+      "label": {
+        "en": "Rays traced per second (browser model, Node)",
+        "zh-TW": "每秒追蹤射線數（Node）"
+      },
+      "value": 4415560
+    }
+  ],
+  "timestamp": "2026-12-01T11:28:07.611Z",
+  "definitions": {
+    "geometry": "Generic avionics box (illustrative): 200 × 140 × 100 mm inner volume, aluminium walls, two 1.6 mm FR4 boards, a Li-ion battery block and six packaged parts. Not a specific unit.",
+    "method": "Sector analysis: from the centre of each part, rays on an equal-solid-angle grid (azimuth × sin(elevation)); per ray the aluminium-equivalent thickness is the sum of chord length × density / 2.70 g/cm³ (the part’s own package excluded); dose = mean of the solid-sphere dose–depth curve over all rays × mission years.",
+    "dose_curve": "Illustrative parametric curve (electron term 400 · exp(−t / 0.9 mm) + proton term 3 · (1 + t / 2 mm)^−1.2 krad(Si)/year), not from a radiation-belt model; mission 5 years.",
+    "analytic_check": "Centre of a cube shell (80 mm inner, 3 mm wall), 360 × 180 rays: traced vs wall / max|d_i|.",
+    "convergence": "Largest relative dose difference over the six parts against a 720 × 360 grid.",
+    "margin": "Margin = example tolerance / dose; parts_with_margin_2 counts margins ≥ 2 (a common design rule).",
+    "speed": "Rays per second, each intersected with every box in the scene, single thread in Node on this machine."
+  },
+  "analytic_max_error_mm": 1.3322676295501878e-14,
+  "convergence": [
+    {
+      "grid": "24x12",
+      "max_relative_error_pct": 8
+    },
+    {
+      "grid": "48x24",
+      "max_relative_error_pct": 2.8
+    },
+    {
+      "grid": "72x36",
+      "max_relative_error_pct": 1.46
+    },
+    {
+      "grid": "144x72",
+      "max_relative_error_pct": 0.601
+    }
+  ],
+  "design": [
+    {
+      "part": "processor",
+      "dose_krad": 15.36,
+      "example_tolerance_krad": 30,
+      "margin": 1.95,
+      "equivalent_sphere_mm": 4.62,
+      "min_thickness_mm": 3,
+      "median_thickness_mm": 5.76
+    },
+    {
+      "part": "memory",
+      "dose_krad": 14.93,
+      "example_tolerance_krad": 20,
+      "margin": 1.34,
+      "equivalent_sphere_mm": 4.65,
+      "min_thickness_mm": 3,
+      "median_thickness_mm": 5.78
+    },
+    {
+      "part": "converter",
+      "dose_krad": 15.24,
+      "example_tolerance_krad": 50,
+      "margin": 3.28,
+      "equivalent_sphere_mm": 4.63,
+      "min_thickness_mm": 3,
+      "median_thickness_mm": 5.78
+    },
+    {
+      "part": "adc",
+      "dose_krad": 17.91,
+      "example_tolerance_krad": 15,
+      "margin": 0.837,
+      "equivalent_sphere_mm": 4.45,
+      "min_thickness_mm": 3,
+      "median_thickness_mm": 5.96
+    },
+    {
+      "part": "oscillator",
+      "dose_krad": 19.27,
+      "example_tolerance_krad": 100,
+      "margin": 5.19,
+      "equivalent_sphere_mm": 4.37,
+      "min_thickness_mm": 3,
+      "median_thickness_mm": 5.75
+    },
+    {
+      "part": "optocoupler",
+      "dose_krad": 18.57,
+      "example_tolerance_krad": 10,
+      "margin": 0.538,
+      "equivalent_sphere_mm": 4.41,
+      "min_thickness_mm": 3,
+      "median_thickness_mm": 7.46
+    }
+  ],
+  "proton_curve_design": [
+    {
+      "part": "processor",
+      "dose_krad": 14.81
+    },
+    {
+      "part": "memory",
+      "dose_krad": 15.05
+    },
+    {
+      "part": "converter",
+      "dose_krad": 14.87
+    },
+    {
+      "part": "adc",
+      "dose_krad": 15.23
+    },
+    {
+      "part": "oscillator",
+      "dose_krad": 15.21
+    },
+    {
+      "part": "optocoupler",
+      "dose_krad": 12.88
+    }
+  ],
+  "wall_sweep": [
+    {
+      "wall_mm": 1,
+      "max_dose_krad": 241.3,
+      "parts_with_margin_2": 0
+    },
+    {
+      "wall_mm": 2,
+      "max_dose_krad": 64.04,
+      "parts_with_margin_2": 0
+    },
+    {
+      "wall_mm": 3,
+      "max_dose_krad": 19.27,
+      "parts_with_margin_2": 2
+    },
+    {
+      "wall_mm": 4,
+      "max_dose_krad": 6.994,
+      "parts_with_margin_2": 5
+    },
+    {
+      "wall_mm": 6,
+      "max_dose_krad": 2.141,
+      "parts_with_margin_2": 6
+    }
+  ],
+  "spot_shield_sweep": [
+    {
+      "tantalum_mm": 0.5,
+      "processor_dose_krad": 5.681,
+      "reduction_pct": 63
+    },
+    {
+      "tantalum_mm": 1,
+      "processor_dose_krad": 5.417,
+      "reduction_pct": 64.7
+    },
+    {
+      "tantalum_mm": 2,
+      "processor_dose_krad": 5.238,
+      "reduction_pct": 65.9
+    }
+  ],
+  "rays_per_second": 4415560
+}
