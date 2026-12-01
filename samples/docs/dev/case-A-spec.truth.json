@@ -1,0 +1,33 @@
+{
+  "doc_type": "spec",
+  "fields": {
+    "part_number": "PART-204",
+    "revision": "C",
+    "material": "Synthetic polymer"
+  },
+  "tables": {
+    "tolerances": {
+      "headers": [
+        "Dimension",
+        "Nominal",
+        "Tolerance",
+        "Unit"
+      ],
+      "rows": [
+        [
+          "Width",
+          "20.0",
+          "0.1",
+          "mm"
+        ],
+        [
+          "Length",
+          "40.0",
+          "0.2",
+          "mm"
+        ]
+      ]
+    }
+  },
+  "variation": null
+}

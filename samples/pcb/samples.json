@@ -1,0 +1,434 @@
+[
+  {
+    "id": "00504",
+    "tier": "easy",
+    "label": "Synthetic data",
+    "actual_fail": false,
+    "template": "easy/00504_temp.png",
+    "tested": "easy/00504_test.png",
+    "ground_truth": "easy/00504.json"
+  },
+  {
+    "id": "00507",
+    "tier": "easy",
+    "label": "Synthetic data",
+    "actual_fail": false,
+    "template": "easy/00507_temp.png",
+    "tested": "easy/00507_test.png",
+    "ground_truth": "easy/00507.json"
+  },
+  {
+    "id": "00511",
+    "tier": "easy",
+    "label": "Synthetic data",
+    "actual_fail": false,
+    "template": "easy/00511_temp.png",
+    "tested": "easy/00511_test.png",
+    "ground_truth": "easy/00511.json"
+  },
+  {
+    "id": "00520",
+    "tier": "easy",
+    "label": "Synthetic data",
+    "actual_fail": false,
+    "template": "easy/00520_temp.png",
+    "tested": "easy/00520_test.png",
+    "ground_truth": "easy/00520.json"
+  },
+  {
+    "id": "00521",
+    "tier": "easy",
+    "label": "Synthetic data",
+    "actual_fail": false,
+    "template": "easy/00521_temp.png",
+    "tested": "easy/00521_test.png",
+    "ground_truth": "easy/00521.json"
+  },
+  {
+    "id": "00524",
+    "tier": "easy",
+    "label": "Synthetic data",
+    "actual_fail": false,
+    "template": "easy/00524_temp.png",
+    "tested": "easy/00524_test.png",
+    "ground_truth": "easy/00524.json"
+  },
+  {
+    "id": "00528",
+    "tier": "easy",
+    "label": "Synthetic data",
+    "actual_fail": false,
+    "template": "easy/00528_temp.png",
+    "tested": "easy/00528_test.png",
+    "ground_truth": "easy/00528.json"
+  },
+  {
+    "id": "00500",
+    "tier": "easy",
+    "label": "Synthetic data",
+    "actual_fail": true,
+    "template": "easy/00500_temp.png",
+    "tested": "easy/00500_test.png",
+    "ground_truth": "easy/00500.json"
+  },
+  {
+    "id": "00501",
+    "tier": "easy",
+    "label": "Synthetic data",
+    "actual_fail": true,
+    "template": "easy/00501_temp.png",
+    "tested": "easy/00501_test.png",
+    "ground_truth": "easy/00501.json"
+  },
+  {
+    "id": "00502",
+    "tier": "easy",
+    "label": "Synthetic data",
+    "actual_fail": true,
+    "template": "easy/00502_temp.png",
+    "tested": "easy/00502_test.png",
+    "ground_truth": "easy/00502.json"
+  },
+  {
+    "id": "00503",
+    "tier": "easy",
+    "label": "Synthetic data",
+    "actual_fail": true,
+    "template": "easy/00503_temp.png",
+    "tested": "easy/00503_test.png",
+    "ground_truth": "easy/00503.json"
+  },
+  {
+    "id": "00505",
+    "tier": "easy",
+    "label": "Synthetic data",
+    "actual_fail": true,
+    "template": "easy/00505_temp.png",
+    "tested": "easy/00505_test.png",
+    "ground_truth": "easy/00505.json"
+  },
+  {
+    "id": "00506",
+    "tier": "easy",
+    "label": "Synthetic data",
+    "actual_fail": true,
+    "template": "easy/00506_temp.png",
+    "tested": "easy/00506_test.png",
+    "ground_truth": "easy/00506.json"
+  },
+  {
+    "id": "00508",
+    "tier": "easy",
+    "label": "Synthetic data",
+    "actual_fail": true,
+    "template": "easy/00508_temp.png",
+    "tested": "easy/00508_test.png",
+    "ground_truth": "easy/00508.json"
+  },
+  {
+    "id": "00509",
+    "tier": "easy",
+    "label": "Synthetic data",
+    "actual_fail": true,
+    "template": "easy/00509_temp.png",
+    "tested": "easy/00509_test.png",
+    "ground_truth": "easy/00509.json"
+  },
+  {
+    "id": "00510",
+    "tier": "easy",
+    "label": "Synthetic data",
+    "actual_fail": true,
+    "template": "easy/00510_temp.png",
+    "tested": "easy/00510_test.png",
+    "ground_truth": "easy/00510.json"
+  },
+  {
+    "id": "00512",
+    "tier": "easy",
+    "label": "Synthetic data",
+    "actual_fail": true,
+    "template": "easy/00512_temp.png",
+    "tested": "easy/00512_test.png",
+    "ground_truth": "easy/00512.json"
+  },
+  {
+    "id": "00513",
+    "tier": "easy",
+    "label": "Synthetic data",
+    "actual_fail": true,
+    "template": "easy/00513_temp.png",
+    "tested": "easy/00513_test.png",
+    "ground_truth": "easy/00513.json"
+  },
+  {
+    "id": "00514",
+    "tier": "easy",
+    "label": "Synthetic data",
+    "actual_fail": true,
+    "template": "easy/00514_temp.png",
+    "tested": "easy/00514_test.png",
+    "ground_truth": "easy/00514.json"
+  },
+  {
+    "id": "00515",
+    "tier": "easy",
+    "label": "Synthetic data",
+    "actual_fail": true,
+    "template": "easy/00515_temp.png",
+    "tested": "easy/00515_test.png",
+    "ground_truth": "easy/00515.json"
+  },
+  {
+    "id": "00516",
+    "tier": "easy",
+    "label": "Synthetic data",
+    "actual_fail": true,
+    "template": "easy/00516_temp.png",
+    "tested": "easy/00516_test.png",
+    "ground_truth": "easy/00516.json"
+  },
+  {
+    "id": "00517",
+    "tier": "easy",
+    "label": "Synthetic data",
+    "actual_fail": true,
+    "template": "easy/00517_temp.png",
+    "tested": "easy/00517_test.png",
+    "ground_truth": "easy/00517.json"
+  },
+  {
+    "id": "00518",
+    "tier": "easy",
+    "label": "Synthetic data",
+    "actual_fail": true,
+    "template": "easy/00518_temp.png",
+    "tested": "easy/00518_test.png",
+    "ground_truth": "easy/00518.json"
+  },
+  {
+    "id": "00519",
+    "tier": "easy",
+    "label": "Synthetic data",
+    "actual_fail": true,
+    "template": "easy/00519_temp.png",
+    "tested": "easy/00519_test.png",
+    "ground_truth": "easy/00519.json"
+  },
+  {
+    "id": "00504",
+    "tier": "realistic",
+    "label": "Synthetic data",
+    "actual_fail": false,
+    "template": "realistic/00504_temp.png",
+    "tested": "realistic/00504_test.png",
+    "ground_truth": "realistic/00504.json"
+  },
+  {
+    "id": "00507",
+    "tier": "realistic",
+    "label": "Synthetic data",
+    "actual_fail": false,
+    "template": "realistic/00507_temp.png",
+    "tested": "realistic/00507_test.png",
+    "ground_truth": "realistic/00507.json"
+  },
+  {
+    "id": "00511",
+    "tier": "realistic",
+    "label": "Synthetic data",
+    "actual_fail": false,
+    "template": "realistic/00511_temp.png",
+    "tested": "realistic/00511_test.png",
+    "ground_truth": "realistic/00511.json"
+  },
+  {
+    "id": "00520",
+    "tier": "realistic",
+    "label": "Synthetic data",
+    "actual_fail": false,
+    "template": "realistic/00520_temp.png",
+    "tested": "realistic/00520_test.png",
+    "ground_truth": "realistic/00520.json"
+  },
+  {
+    "id": "00521",
+    "tier": "realistic",
+    "label": "Synthetic data",
+    "actual_fail": false,
+    "template": "realistic/00521_temp.png",
+    "tested": "realistic/00521_test.png",
+    "ground_truth": "realistic/00521.json"
+  },
+  {
+    "id": "00524",
+    "tier": "realistic",
+    "label": "Synthetic data",
+    "actual_fail": false,
+    "template": "realistic/00524_temp.png",
+    "tested": "realistic/00524_test.png",
+    "ground_truth": "realistic/00524.json"
+  },
+  {
+    "id": "00528",
+    "tier": "realistic",
+    "label": "Synthetic data",
+    "actual_fail": false,
+    "template": "realistic/00528_temp.png",
+    "tested": "realistic/00528_test.png",
+    "ground_truth": "realistic/00528.json"
+  },
+  {
+    "id": "00500",
+    "tier": "realistic",
+    "label": "Synthetic data",
+    "actual_fail": true,
+    "template": "realistic/00500_temp.png",
+    "tested": "realistic/00500_test.png",
+    "ground_truth": "realistic/00500.json"
+  },
+  {
+    "id": "00501",
+    "tier": "realistic",
+    "label": "Synthetic data",
+    "actual_fail": true,
+    "template": "realistic/00501_temp.png",
+    "tested": "realistic/00501_test.png",
+    "ground_truth": "realistic/00501.json"
+  },
+  {
+    "id": "00502",
+    "tier": "realistic",
+    "label": "Synthetic data",
+    "actual_fail": true,
+    "template": "realistic/00502_temp.png",
+    "tested": "realistic/00502_test.png",
+    "ground_truth": "realistic/00502.json"
+  },
+  {
+    "id": "00503",
+    "tier": "realistic",
+    "label": "Synthetic data",
+    "actual_fail": true,
+    "template": "realistic/00503_temp.png",
+    "tested": "realistic/00503_test.png",
+    "ground_truth": "realistic/00503.json"
+  },
+  {
+    "id": "00505",
+    "tier": "realistic",
+    "label": "Synthetic data",
+    "actual_fail": true,
+    "template": "realistic/00505_temp.png",
+    "tested": "realistic/00505_test.png",
+    "ground_truth": "realistic/00505.json"
+  },
+  {
+    "id": "00506",
+    "tier": "realistic",
+    "label": "Synthetic data",
+    "actual_fail": true,
+    "template": "realistic/00506_temp.png",
+    "tested": "realistic/00506_test.png",
+    "ground_truth": "realistic/00506.json"
+  },
+  {
+    "id": "00508",
+    "tier": "realistic",
+    "label": "Synthetic data",
+    "actual_fail": true,
+    "template": "realistic/00508_temp.png",
+    "tested": "realistic/00508_test.png",
+    "ground_truth": "realistic/00508.json"
+  },
+  {
+    "id": "00509",
+    "tier": "realistic",
+    "label": "Synthetic data",
+    "actual_fail": true,
+    "template": "realistic/00509_temp.png",
+    "tested": "realistic/00509_test.png",
+    "ground_truth": "realistic/00509.json"
+  },
+  {
+    "id": "00510",
+    "tier": "realistic",
+    "label": "Synthetic data",
+    "actual_fail": true,
+    "template": "realistic/00510_temp.png",
+    "tested": "realistic/00510_test.png",
+    "ground_truth": "realistic/00510.json"
+  },
+  {
+    "id": "00512",
+    "tier": "realistic",
+    "label": "Synthetic data",
+    "actual_fail": true,
+    "template": "realistic/00512_temp.png",
+    "tested": "realistic/00512_test.png",
+    "ground_truth": "realistic/00512.json"
+  },
+  {
+    "id": "00513",
+    "tier": "realistic",
+    "label": "Synthetic data",
+    "actual_fail": true,
+    "template": "realistic/00513_temp.png",
+    "tested": "realistic/00513_test.png",
+    "ground_truth": "realistic/00513.json"
+  },
+  {
+    "id": "00514",
+    "tier": "realistic",
+    "label": "Synthetic data",
+    "actual_fail": true,
+    "template": "realistic/00514_temp.png",
+    "tested": "realistic/00514_test.png",
+    "ground_truth": "realistic/00514.json"
+  },
+  {
+    "id": "00515",
+    "tier": "realistic",
+    "label": "Synthetic data",
+    "actual_fail": true,
+    "template": "realistic/00515_temp.png",
+    "tested": "realistic/00515_test.png",
+    "ground_truth": "realistic/00515.json"
+  },
+  {
+    "id": "00516",
+    "tier": "realistic",
+    "label": "Synthetic data",
+    "actual_fail": true,
+    "template": "realistic/00516_temp.png",
+    "tested": "realistic/00516_test.png",
+    "ground_truth": "realistic/00516.json"
+  },
+  {
+    "id": "00517",
+    "tier": "realistic",
+    "label": "Synthetic data",
+    "actual_fail": true,
+    "template": "realistic/00517_temp.png",
+    "tested": "realistic/00517_test.png",
+    "ground_truth": "realistic/00517.json"
+  },
+  {
+    "id": "00518",
+    "tier": "realistic",
+    "label": "Synthetic data",
+    "actual_fail": true,
+    "template": "realistic/00518_temp.png",
+    "tested": "realistic/00518_test.png",
+    "ground_truth": "realistic/00518.json"
+  },
+  {
+    "id": "00519",
+    "tier": "realistic",
+    "label": "Synthetic data",
+    "actual_fail": true,
+    "template": "realistic/00519_temp.png",
+    "tested": "realistic/00519_test.png",
+    "ground_truth": "realistic/00519.json"
+  }
+]

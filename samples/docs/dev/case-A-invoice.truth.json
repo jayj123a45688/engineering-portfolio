@@ -1,0 +1,41 @@
+{
+  "doc_type": "invoice",
+  "fields": {
+    "po_number": "PO-A-1042",
+    "part_number": "PART-204",
+    "lot_number": "LOT-A-007",
+    "invoice_number": "INV-A-204",
+    "date": "2026-06-10",
+    "quantity": "30 pcs",
+    "seller": "Synthetic Seller",
+    "buyer": "Synthetic Buyer",
+    "subtotal": "300.00",
+    "tax": "15.00",
+    "total": "315.00"
+  },
+  "tables": {
+    "items": {
+      "headers": [
+        "Part",
+        "Quantity",
+        "Price",
+        "Amount"
+      ],
+      "rows": [
+        [
+          "PART-204",
+          "20",
+          "12.50",
+          "250.00"
+        ],
+        [
+          "PART-205",
+          "10",
+          "5.00",
+          "50.00"
+        ]
+      ]
+    }
+  },
+  "variation": null
+}

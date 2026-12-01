@@ -1,0 +1,59 @@
+{
+  "doc_type": "invoice",
+  "fields": {
+    "po_number": "PO-D3-8756",
+    "part_number": "PART-913",
+    "lot_number": "LOT-D3-062",
+    "invoice_number": "INV-D3-913",
+    "date": "2026-06-10",
+    "quantity": "30 pcs",
+    "seller": "Synthetic Seller",
+    "buyer": "Synthetic Buyer",
+    "subtotal": "6000.00",
+    "tax": "300.00",
+    "total": "6300.00"
+  },
+  "tables": {
+    "items": {
+      "headers": [
+        "Row",
+        "Part",
+        "Quantity",
+        "Price",
+        "Amount",
+        "Row"
+      ],
+      "rows": [
+        [
+          "1",
+          "PART-204",
+          "20",
+          "250.00",
+          "5,000.00",
+          "1"
+        ],
+        [
+          "2",
+          "PART-205",
+          "10",
+          "100.00",
+          "1,000.00",
+          "2"
+        ]
+      ]
+    }
+  },
+  "variation": {
+    "layout": 2,
+    "font": "Helvetica",
+    "size": 11,
+    "labels": {
+      "lot_number": "Batch Number",
+      "invoice_number": "Invoice #",
+      "date": "Issue Date",
+      "revision": "Rev.",
+      "quantity": "Quantlty"
+    },
+    "continued": true
+  }
+}

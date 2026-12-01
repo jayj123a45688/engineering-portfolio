@@ -1,0 +1,45 @@
+{
+  "doc_type": "sds",
+  "fields": {
+    "product": "Synthetic Resin",
+    "supplier": "Synthetic Supplier",
+    "hazards": "H315 Skin irritation"
+  },
+  "tables": {
+    "composition": {
+      "headers": [
+        "Row",
+        "Percent",
+        "CAS",
+        "Substance"
+      ],
+      "rows": [
+        [
+          "1",
+          "90",
+          "7732-18-5",
+          "Water"
+        ],
+        [
+          "2",
+          "10",
+          "56-81-5",
+          "Glycerol"
+        ]
+      ]
+    }
+  },
+  "variation": {
+    "layout": 0,
+    "font": "Helvetica",
+    "size": 11,
+    "labels": {
+      "lot_number": "Batch Number",
+      "invoice_number": "Invoice #",
+      "date": "Issue Date",
+      "revision": "Rev.",
+      "quantity": "Quantlty"
+    },
+    "continued": false
+  }
+}

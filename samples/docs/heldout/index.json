@@ -1,0 +1,287 @@
+{
+  "tier": "heldout",
+  "seed": 20261130,
+  "synthetic": true,
+  "samples": [
+    {
+      "id": "case-H1-po",
+      "file": "case-H1-po.pdf",
+      "truth": "case-H1-po.truth.json",
+      "case": "H1",
+      "path": "pdf_text"
+    },
+    {
+      "id": "case-H1-invoice",
+      "file": "case-H1-invoice.pdf",
+      "truth": "case-H1-invoice.truth.json",
+      "case": "H1",
+      "path": "pdf_text"
+    },
+    {
+      "id": "case-H1-coa",
+      "file": "case-H1-coa.pdf",
+      "truth": "case-H1-coa.truth.json",
+      "case": "H1",
+      "path": "pdf_text"
+    },
+    {
+      "id": "case-H1-sds",
+      "file": "case-H1-sds.pdf",
+      "truth": "case-H1-sds.truth.json",
+      "case": "H1",
+      "path": "pdf_text"
+    },
+    {
+      "id": "case-H1-spec",
+      "file": "case-H1-spec.pdf",
+      "truth": "case-H1-spec.truth.json",
+      "case": "H1",
+      "path": "pdf_text"
+    },
+    {
+      "id": "case-H1-test_report",
+      "file": "case-H1-test_report.pdf",
+      "truth": "case-H1-test_report.truth.json",
+      "case": "H1",
+      "path": "pdf_text"
+    },
+    {
+      "id": "case-H2-po",
+      "file": "case-H2-po.pdf",
+      "truth": "case-H2-po.truth.json",
+      "case": "H2",
+      "path": "pdf_text"
+    },
+    {
+      "id": "case-H2-invoice",
+      "file": "case-H2-invoice.pdf",
+      "truth": "case-H2-invoice.truth.json",
+      "case": "H2",
+      "path": "pdf_text"
+    },
+    {
+      "id": "case-H2-coa",
+      "file": "case-H2-coa.pdf",
+      "truth": "case-H2-coa.truth.json",
+      "case": "H2",
+      "path": "pdf_text"
+    },
+    {
+      "id": "case-H2-sds",
+      "file": "case-H2-sds.pdf",
+      "truth": "case-H2-sds.truth.json",
+      "case": "H2",
+      "path": "pdf_text"
+    },
+    {
+      "id": "case-H2-spec",
+      "file": "case-H2-spec.pdf",
+      "truth": "case-H2-spec.truth.json",
+      "case": "H2",
+      "path": "pdf_text"
+    },
+    {
+      "id": "case-H2-test_report",
+      "file": "case-H2-test_report.pdf",
+      "truth": "case-H2-test_report.truth.json",
+      "case": "H2",
+      "path": "pdf_text"
+    },
+    {
+      "id": "case-H3-po",
+      "file": "case-H3-po.pdf",
+      "truth": "case-H3-po.truth.json",
+      "case": "H3",
+      "path": "pdf_text"
+    },
+    {
+      "id": "case-H3-invoice",
+      "file": "case-H3-invoice.pdf",
+      "truth": "case-H3-invoice.truth.json",
+      "case": "H3",
+      "path": "pdf_text"
+    },
+    {
+      "id": "case-H3-coa",
+      "file": "case-H3-coa.pdf",
+      "truth": "case-H3-coa.truth.json",
+      "case": "H3",
+      "path": "pdf_text"
+    },
+    {
+      "id": "case-H3-sds",
+      "file": "case-H3-sds.pdf",
+      "truth": "case-H3-sds.truth.json",
+      "case": "H3",
+      "path": "pdf_text"
+    },
+    {
+      "id": "case-H3-spec",
+      "file": "case-H3-spec.pdf",
+      "truth": "case-H3-spec.truth.json",
+      "case": "H3",
+      "path": "pdf_text"
+    },
+    {
+      "id": "case-H3-test_report",
+      "file": "case-H3-test_report.pdf",
+      "truth": "case-H3-test_report.truth.json",
+      "case": "H3",
+      "path": "pdf_text"
+    },
+    {
+      "id": "case-H4-po",
+      "file": "case-H4-po.pdf",
+      "truth": "case-H4-po.truth.json",
+      "case": "H4",
+      "path": "pdf_text"
+    },
+    {
+      "id": "case-H4-invoice",
+      "file": "case-H4-invoice.pdf",
+      "truth": "case-H4-invoice.truth.json",
+      "case": "H4",
+      "path": "pdf_text"
+    },
+    {
+      "id": "case-H4-coa",
+      "file": "case-H4-coa.pdf",
+      "truth": "case-H4-coa.truth.json",
+      "case": "H4",
+      "path": "pdf_text"
+    },
+    {
+      "id": "case-H4-sds",
+      "file": "case-H4-sds.pdf",
+      "truth": "case-H4-sds.truth.json",
+      "case": "H4",
+      "path": "pdf_text"
+    },
+    {
+      "id": "case-H4-spec",
+      "file": "case-H4-spec.pdf",
+      "truth": "case-H4-spec.truth.json",
+      "case": "H4",
+      "path": "pdf_text"
+    },
+    {
+      "id": "case-H4-test_report",
+      "file": "case-H4-test_report.pdf",
+      "truth": "case-H4-test_report.truth.json",
+      "case": "H4",
+      "path": "pdf_text"
+    },
+    {
+      "id": "case-H1-po-scan",
+      "file": "case-H1-po-scan.png",
+      "truth": "case-H1-po-scan.truth.json",
+      "case": null,
+      "path": "ocr"
+    },
+    {
+      "id": "case-H1-invoice-scan",
+      "file": "case-H1-invoice-scan.png",
+      "truth": "case-H1-invoice-scan.truth.json",
+      "case": null,
+      "path": "ocr"
+    },
+    {
+      "id": "case-H1-coa-scan",
+      "file": "case-H1-coa-scan.png",
+      "truth": "case-H1-coa-scan.truth.json",
+      "case": null,
+      "path": "ocr"
+    },
+    {
+      "id": "case-H1-sds-scan",
+      "file": "case-H1-sds-scan.png",
+      "truth": "case-H1-sds-scan.truth.json",
+      "case": null,
+      "path": "ocr"
+    },
+    {
+      "id": "case-H1-spec-scan",
+      "file": "case-H1-spec-scan.png",
+      "truth": "case-H1-spec-scan.truth.json",
+      "case": null,
+      "path": "ocr"
+    },
+    {
+      "id": "case-H1-test_report-scan",
+      "file": "case-H1-test_report-scan.png",
+      "truth": "case-H1-test_report-scan.truth.json",
+      "case": null,
+      "path": "ocr"
+    }
+  ],
+  "cases": {
+    "H1": {
+      "documents": [
+        "case-H1-po",
+        "case-H1-invoice",
+        "case-H1-coa",
+        "case-H1-sds",
+        "case-H1-spec",
+        "case-H1-test_report"
+      ],
+      "expected": {
+        "po_link": "pass",
+        "quantity": "pass",
+        "lot": "pass",
+        "arithmetic": "pass",
+        "expiry": "pass"
+      }
+    },
+    "H2": {
+      "documents": [
+        "case-H2-po",
+        "case-H2-invoice",
+        "case-H2-coa",
+        "case-H2-sds",
+        "case-H2-spec",
+        "case-H2-test_report"
+      ],
+      "expected": {
+        "po_link": "pass",
+        "quantity": "pass",
+        "lot": "pass",
+        "arithmetic": "pass",
+        "expiry": "pass"
+      }
+    },
+    "H3": {
+      "documents": [
+        "case-H3-po",
+        "case-H3-invoice",
+        "case-H3-coa",
+        "case-H3-sds",
+        "case-H3-spec",
+        "case-H3-test_report"
+      ],
+      "expected": {
+        "po_link": "pass",
+        "quantity": "pass",
+        "lot": "pass",
+        "arithmetic": "pass",
+        "expiry": "pass"
+      }
+    },
+    "H4": {
+      "documents": [
+        "case-H4-po",
+        "case-H4-invoice",
+        "case-H4-coa",
+        "case-H4-sds",
+        "case-H4-spec",
+        "case-H4-test_report"
+      ],
+      "expected": {
+        "po_link": "pass",
+        "quantity": "pass",
+        "lot": "pass",
+        "arithmetic": "pass",
+        "expiry": "pass"
+      }
+    }
+  }
+}

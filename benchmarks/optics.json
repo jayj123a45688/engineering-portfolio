@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "summary": [
+    {
+      "label": {
+        "en": "Held-out RMS error, fitted model",
+        "zh-TW": "保留集 RMS 誤差（擬合模型）"
+      },
+      "value": 0.0173,
+      "unit": "°"
+    },
+    {
+      "label": {
+        "en": "Held-out RMS error, polynomial",
+        "zh-TW": "保留集 RMS 誤差（多項式）"
+      },
+      "value": 0.0188,
+      "unit": "°"
+    },
+    {
+      "label": {
+        "en": "RMS error without calibration",
+        "zh-TW": "未校正 RMS 誤差"
+      },
+      "value": 2.02,
+      "unit": "°"
+    },
+    {
+      "label": {
+        "en": "Fitted parameters within 3σ (30 random devices)",
+        "zh-TW": "擬合參數落在 3σ 內（30 個隨機裝置）"
+      },
+      "value": "208 / 210"
+    }
+  ],
+  "timestamp": "2026-12-01T06:47:27.896Z",
+  "definitions": {
+    "device": "Simulated aperture sun sensor: 1.2 mm square aperture, 0.8 mm air gap, 0.5 mm fused-silica window (n = 1.458), 3 mm QPD with a 40 µm gap, solar disc 0.2666° radius (7 samples). Illustrative values, not a specific product.",
+    "reference_device": "Assembly errors: QPD offset (+40, −25) µm, air gap +20 µm, rotation 0.8°, quadrant gain spread 2 % (seed 11).",
+    "campaign": "Calibration: 15 × 15 grid over ±20° on a simulated turntable (pointing error 0.005° per axis), photocurrent noise 2 × 10⁻⁴ of the normal-incidence total.",
+    "held_out": "400 uniformly random directions within ±20° per axis, measured with a noise seed offset by 1000; error = angle between estimated and true sun vector.",
+    "estimators": "nominal: textbook QPD formula with the nominal design (no calibration). polynomial: degree-4 least-squares map (X, Y) → (tan α, tan β). model: Levenberg–Marquardt fit of 7 assembly parameters, then Gauss–Newton inversion of the fitted forward model.",
+    "coverage": "30 random devices (offsets ±60 µm, air gap ±40 µm, rotation ±2°, gain spread 2 %); for each fitted parameter |fitted − true| / σ, σ from the LM covariance. Turntable error is not in the model, so σ can be optimistic.",
+    "thermal": "Calibrated at 20 °C; noise-free evaluation on a 9 × 9 grid; linear expansion with handbook coefficients (mask 17.3 ppm/K stainless steel). compensated = fitted geometry moved to the temperature with the same thermal model (temperature assumed measured).",
+    "speed": "Forward model evaluations (four quadrant currents, 7 solar-disc samples) per second in Node, single thread, this machine.",
+    "scope": "Simulated device and synthetic data only; no real sensor was measured."
+  },
+  "reference": {
+    "held_out": {
+      "nominal": {
+        "rms_deg": 2.0197,
+        "p95_deg": 2.3695,
+        "max_deg": 2.4854,
+        "failed": 0
+      },
+      "polynomial": {
+        "rms_deg": 0.0188,
+        "p95_deg": 0.0326,
+        "max_deg": 0.046,
+        "failed": 0
+      },
+      "model": {
+        "rms_deg": 0.0173,
+        "p95_deg": 0.0294,
+        "max_deg": 0.045,
+        "failed": 0
+      }
+    },
+    "lm_iterations": 5,
+    "calibration_ms": 75,
+    "parameters": [
+      {
+        "name": "offsetXUm",
+        "true": 40,
+        "fitted": 39.97853,
+        "standard_error": 0.07579,
+        "sigmas": 0.28
+      },
+      {
+        "name": "offsetYUm",
+        "true": -25,
+        "fitted": -25.14278,
+        "standard_error": 0.07705,
+        "sigmas": 1.85
+      },
+      {
+        "name": "airGapUm",
+        "true": 20,
+        "fitted": 19.95092,
+        "standard_error": 0.05153,
+        "sigmas": 0.95
+      },
+      {
+        "name": "rotationDeg",
+        "true": 0.8,
+        "fitted": 0.80436,
+        "standard_error": 0.00273,
+        "sigmas": 1.6
+      },
+      {
+        "name": "gain2",
+        "true": 1.00605,
+        "fitted": 1.00579,
+        "standard_error": 0.00033,
+        "sigmas": 0.81
+      },
+      {
+        "name": "gain3",
+        "true": 1.01197,
+        "fitted": 1.0112,
+        "standard_error": 0.00045,
+        "sigmas": 1.72
+      },
+      {
+        "name": "gain4",
+        "true": 0.97812,
+        "fitted": 0.97743,
+        "standard_error": 0.00032,
+        "sigmas": 2.17
+      }
+    ]
+  },
+  "random_devices": {
+    "count": 30,
+    "parameters_within_1_sigma": "128 / 210",
+    "parameters_within_3_sigma": "208 / 210",
+    "median_rms_deg": {
+      "nominal": 2.5179,
+      "polynomial": 0.0194,
+      "model": 0.0177
+    },
+    "worst_rms_deg": {
+      "polynomial": 0.0204,
+      "model": 0.0187
+    },
+    "model_better_than_polynomial": 30
+  },
+  "noise_sweep": [
+    {
+      "noise": 0,
+      "nominal_rms_deg": 2.021,
+      "polynomial_rms_deg": 0.0014,
+      "model_rms_deg": 0.0009
+    },
+    {
+      "noise": 0.0001,
+      "nominal_rms_deg": 2.0203,
+      "polynomial_rms_deg": 0.0094,
+      "model_rms_deg": 0.0087
+    },
+    {
+      "noise": 0.0002,
+      "nominal_rms_deg": 2.0197,
+      "polynomial_rms_deg": 0.0188,
+      "model_rms_deg": 0.0173
+    },
+    {
+      "noise": 0.0005,
+      "nominal_rms_deg": 2.0179,
+      "polynomial_rms_deg": 0.0471,
+      "model_rms_deg": 0.043
+    },
+    {
+      "noise": 0.001,
+      "nominal_rms_deg": 2.0159,
+      "polynomial_rms_deg": 0.0942,
+      "model_rms_deg": 0.0858
+    }
+  ],
+  "grid_sweep": [
+    {
+      "grid": "7x7",
+      "polynomial_rms_deg": 0.0202,
+      "model_rms_deg": 0.0176
+    },
+    {
+      "grid": "11x11",
+      "polynomial_rms_deg": 0.0189,
+      "model_rms_deg": 0.0176
+    },
+    {
+      "grid": "15x15",
+      "polynomial_rms_deg": 0.0188,
+      "model_rms_deg": 0.0173
+    }
+  ],
+  "thermal": {
+    "aluminium": [
+      {
+        "temperature_c": -45,
+        "polynomial_rms_deg": 0.0081,
+        "model_rms_deg": 0.0052,
+        "compensated_rms_deg": 0.0025
+      },
+      {
+        "temperature_c": 20,
+        "polynomial_rms_deg": 0.0062,
+        "model_rms_deg": 0.0025,
+        "compensated_rms_deg": 0.0025
+      },
+      {
+        "temperature_c": 85,
+        "polynomial_rms_deg": 0.0071,
+        "model_rms_deg": 0.0049,
+        "compensated_rms_deg": 0.0025
+      }
+    ],
+    "titanium": [
+      {
+        "temperature_c": -45,
+        "polynomial_rms_deg": 0.0177,
+        "model_rms_deg": 0.0157,
+        "compensated_rms_deg": 0.0025
+      },
+      {
+        "temperature_c": 20,
+        "polynomial_rms_deg": 0.0062,
+        "model_rms_deg": 0.0025,
+        "compensated_rms_deg": 0.0025
+      },
+      {
+        "temperature_c": 85,
+        "polynomial_rms_deg": 0.0148,
+        "model_rms_deg": 0.0148,
+        "compensated_rms_deg": 0.0025
+      }
+    ],
+    "invar": [
+      {
+        "temperature_c": -45,
+        "polynomial_rms_deg": 0.0232,
+        "model_rms_deg": 0.0214,
+        "compensated_rms_deg": 0.0025
+      },
+      {
+        "temperature_c": 20,
+        "polynomial_rms_deg": 0.0062,
+        "model_rms_deg": 0.0025,
+        "compensated_rms_deg": 0.0025
+      },
+      {
+        "temperature_c": 85,
+        "polynomial_rms_deg": 0.02,
+        "model_rms_deg": 0.0204,
+        "compensated_rms_deg": 0.0025
+      }
+    ]
+  },
+  "forward_evaluations_per_second": 159668
+}

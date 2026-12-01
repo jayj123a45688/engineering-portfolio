@@ -1,0 +1,57 @@
+{
+  "doc_type": "invoice",
+  "fields": {
+    "po_number": "PO-H4-1042",
+    "part_number": "PART-204",
+    "lot_number": "LOT-H4-007",
+    "invoice_number": "INV-H4-204",
+    "date": "2026-06-10",
+    "quantity": "30 pcs",
+    "seller": "Synthetic Seller",
+    "subtotal": "3000.00",
+    "tax": "150.00",
+    "total": "3150.00"
+  },
+  "tables": {
+    "items": {
+      "headers": [
+        "Row",
+        "Part",
+        "Quantity",
+        "Price",
+        "Amount",
+        "Row"
+      ],
+      "rows": [
+        [
+          "1",
+          "PART-204",
+          "20",
+          "125.00",
+          "2,500.00",
+          "1"
+        ],
+        [
+          "2",
+          "PART-205",
+          "10",
+          "50.00",
+          "500.00",
+          "2"
+        ]
+      ]
+    }
+  },
+  "variation": {
+    "layout": 0,
+    "font": "Helvetica",
+    "size": 9,
+    "labels": {
+      "lot_number": "Batch",
+      "invoice_number": "Inv. #",
+      "date": "Date of Issue",
+      "revision": "Rev."
+    },
+    "continued": true
+  }
+}

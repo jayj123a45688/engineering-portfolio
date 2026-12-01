@@ -1,0 +1,46 @@
+{
+  "doc_type": "spec",
+  "fields": {
+    "part_number": "PART-204",
+    "material": "Synthetic polymer"
+  },
+  "tables": {
+    "tolerances": {
+      "headers": [
+        "Row",
+        "Unit",
+        "Tolerance",
+        "Nominal",
+        "Dimension"
+      ],
+      "rows": [
+        [
+          "1",
+          "mm",
+          "0.1",
+          "20.0",
+          "Width"
+        ],
+        [
+          "2",
+          "mm",
+          "0.2",
+          "40.0",
+          "Length"
+        ]
+      ]
+    }
+  },
+  "variation": {
+    "layout": 0,
+    "font": "Courier",
+    "size": 9,
+    "labels": {
+      "lot_number": "Batch",
+      "invoice_number": "Inv. #",
+      "date": "Date of Issue",
+      "revision": "Rev."
+    },
+    "continued": true
+  }
+}

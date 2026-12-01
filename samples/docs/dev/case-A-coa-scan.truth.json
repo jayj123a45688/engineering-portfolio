@@ -1,0 +1,40 @@
+{
+  "doc_type": "coa",
+  "fields": {
+    "po_number": "PO-A-1042",
+    "part_number": "PART-204",
+    "lot_number": "LOT-A-007",
+    "product": "Synthetic Resin",
+    "quantity": "30 pcs",
+    "manufacture_date": "2025-01-01",
+    "expiry_date": "2027-01-01"
+  },
+  "tables": {
+    "tests": {
+      "headers": [
+        "Test",
+        "Spec",
+        "Result",
+        "Unit",
+        "Pass"
+      ],
+      "rows": [
+        [
+          "Purity",
+          "98.0",
+          "99.2",
+          "%",
+          "Yes"
+        ],
+        [
+          "Density",
+          "1.0",
+          "1.1",
+          "g/ml",
+          "Yes"
+        ]
+      ]
+    }
+  },
+  "variation": null
+}

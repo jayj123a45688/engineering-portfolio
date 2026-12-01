@@ -1,0 +1,36 @@
+{
+  "doc_type": "test_report",
+  "fields": {
+    "po_number": "PO-B-1042",
+    "part_number": "PART-204",
+    "lot_number": "LOT-B-007",
+    "report_number": "RPT-B-012",
+    "dut": "PART-204",
+    "quantity": "30 pcs"
+  },
+  "tables": {
+    "results": {
+      "headers": [
+        "Test",
+        "Limit",
+        "Measured",
+        "Verdict"
+      ],
+      "rows": [
+        [
+          "Voltage",
+          "5.0",
+          "4.9",
+          "Pass"
+        ],
+        [
+          "Current",
+          "2.0",
+          "1.8",
+          "Pass"
+        ]
+      ]
+    }
+  },
+  "variation": null
+}

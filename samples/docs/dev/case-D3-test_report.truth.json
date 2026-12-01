@@ -1,0 +1,51 @@
+{
+  "doc_type": "test_report",
+  "fields": {
+    "po_number": "PO-D3-8756",
+    "part_number": "PART-913",
+    "lot_number": "LOT-D3-062",
+    "report_number": "RPT-D3-012",
+    "dut": "PART-204",
+    "quantity": "30 pcs"
+  },
+  "tables": {
+    "results": {
+      "headers": [
+        "Row",
+        "Verdict",
+        "Measured",
+        "Limit",
+        "Test"
+      ],
+      "rows": [
+        [
+          "1",
+          "Pass",
+          "4.9",
+          "5.0",
+          "Voltage"
+        ],
+        [
+          "2",
+          "Pass",
+          "1.8",
+          "2.0",
+          "Current"
+        ]
+      ]
+    }
+  },
+  "variation": {
+    "layout": 2,
+    "font": "Helvetica",
+    "size": 11,
+    "labels": {
+      "lot_number": "Batch Number",
+      "invoice_number": "Invoice #",
+      "date": "Issue Date",
+      "revision": "Rev.",
+      "quantity": "Quantlty"
+    },
+    "continued": true
+  }
+}

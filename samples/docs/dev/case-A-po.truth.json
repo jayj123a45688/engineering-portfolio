@@ -1,0 +1,36 @@
+{
+  "doc_type": "po",
+  "fields": {
+    "po_number": "PO-A-1042",
+    "part_number": "PART-204",
+    "lot_number": "LOT-A-007",
+    "date": "2026-06-01",
+    "quantity": "30 pcs",
+    "delivery_date": "2026-06-15"
+  },
+  "tables": {
+    "items": {
+      "headers": [
+        "Part",
+        "Quantity",
+        "Price",
+        "Amount"
+      ],
+      "rows": [
+        [
+          "PART-204",
+          "20",
+          "12.50",
+          "250.00"
+        ],
+        [
+          "PART-205",
+          "10",
+          "5.00",
+          "50.00"
+        ]
+      ]
+    }
+  },
+  "variation": null
+}

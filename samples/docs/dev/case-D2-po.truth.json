@@ -1,0 +1,51 @@
+{
+  "doc_type": "po",
+  "fields": {
+    "po_number": "PO-D2-8756",
+    "part_number": "PART-913",
+    "lot_number": "LOT-D2-062",
+    "date": "2026-06-01",
+    "quantity": "30 pcs",
+    "delivery_date": "2026-06-15"
+  },
+  "tables": {
+    "items": {
+      "headers": [
+        "Row",
+        "Line Total",
+        "Unit Price",
+        "Qty",
+        "Item"
+      ],
+      "rows": [
+        [
+          "1",
+          "5,000.00",
+          "250.00",
+          "20",
+          "PART-204"
+        ],
+        [
+          "2",
+          "1,000.00",
+          "100.00",
+          "10",
+          "PART-205"
+        ]
+      ]
+    }
+  },
+  "variation": {
+    "layout": 1,
+    "font": "Helvetica",
+    "size": 11,
+    "labels": {
+      "lot_number": "Batch Number",
+      "invoice_number": "Invoice #",
+      "date": "Issue Date",
+      "revision": "Rev.",
+      "quantity": "Quantlty"
+    },
+    "continued": false
+  }
+}

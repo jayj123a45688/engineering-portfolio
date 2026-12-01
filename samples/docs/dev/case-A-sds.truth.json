@@ -1,0 +1,30 @@
+{
+  "doc_type": "sds",
+  "fields": {
+    "product": "Synthetic Resin",
+    "supplier": "Synthetic Supplier",
+    "hazards": "H315 Skin irritation"
+  },
+  "tables": {
+    "composition": {
+      "headers": [
+        "Substance",
+        "CAS",
+        "Percent"
+      ],
+      "rows": [
+        [
+          "Water",
+          "7732-18-5",
+          "90"
+        ],
+        [
+          "Glycerol",
+          "56-81-5",
+          "10"
+        ]
+      ]
+    }
+  },
+  "variation": null
+}

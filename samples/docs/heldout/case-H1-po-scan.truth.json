@@ -1,0 +1,50 @@
+{
+  "doc_type": "po",
+  "fields": {
+    "po_number": "PO-H1-1042",
+    "part_number": "PART-204",
+    "lot_number": "LOT-H1-007",
+    "date": "2026-06-01",
+    "quantity": "30 pcs",
+    "delivery_date": "2026-06-15"
+  },
+  "tables": {
+    "items": {
+      "headers": [
+        "Row",
+        "Amount",
+        "Price",
+        "Quantity",
+        "Part"
+      ],
+      "rows": [
+        [
+          "1",
+          "2,500.00",
+          "125.00",
+          "20",
+          "PART-204"
+        ],
+        [
+          "2",
+          "500.00",
+          "50.00",
+          "10",
+          "PART-205"
+        ]
+      ]
+    }
+  },
+  "variation": {
+    "layout": 0,
+    "font": "Helvetica",
+    "size": 9,
+    "labels": {
+      "lot_number": "Batch",
+      "invoice_number": "Inv. #",
+      "date": "Date of Issue",
+      "revision": "Rev."
+    },
+    "continued": false
+  }
+}

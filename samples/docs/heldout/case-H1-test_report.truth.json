@@ -1,0 +1,50 @@
+{
+  "doc_type": "test_report",
+  "fields": {
+    "po_number": "PO-H1-1042",
+    "part_number": "PART-204",
+    "lot_number": "LOT-H1-007",
+    "report_number": "RPT-H1-012",
+    "dut": "PART-204",
+    "quantity": "30 pcs"
+  },
+  "tables": {
+    "results": {
+      "headers": [
+        "Row",
+        "Verdict",
+        "Measured",
+        "Limit",
+        "Test"
+      ],
+      "rows": [
+        [
+          "1",
+          "Pass",
+          "4.9",
+          "5.0",
+          "Voltage"
+        ],
+        [
+          "2",
+          "Pass",
+          "1.8",
+          "2.0",
+          "Current"
+        ]
+      ]
+    }
+  },
+  "variation": {
+    "layout": 0,
+    "font": "Times-Roman",
+    "size": 10,
+    "labels": {
+      "lot_number": "Batch",
+      "invoice_number": "Inv. #",
+      "date": "Date of Issue",
+      "revision": "Rev."
+    },
+    "continued": false
+  }
+}

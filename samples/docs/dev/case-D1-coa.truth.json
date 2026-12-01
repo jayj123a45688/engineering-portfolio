@@ -1,0 +1,55 @@
+{
+  "doc_type": "coa",
+  "fields": {
+    "po_number": "PO-D1-8756",
+    "part_number": "PART-913",
+    "lot_number": "LOT-D1-062",
+    "product": "Synthetic Resin",
+    "quantity": "30 pcs",
+    "manufacture_date": "2025-01-01",
+    "expiry_date": "2027-01-01"
+  },
+  "tables": {
+    "tests": {
+      "headers": [
+        "Row",
+        "Pass",
+        "Unit",
+        "Result",
+        "Spec",
+        "Test"
+      ],
+      "rows": [
+        [
+          "1",
+          "Yes",
+          "%",
+          "99.2",
+          "98.0",
+          "Purity"
+        ],
+        [
+          "2",
+          "Yes",
+          "g/ml",
+          "1.1",
+          "1.0",
+          "Density"
+        ]
+      ]
+    }
+  },
+  "variation": {
+    "layout": 0,
+    "font": "Helvetica",
+    "size": 11,
+    "labels": {
+      "lot_number": "Batch Number",
+      "invoice_number": "Invoice #",
+      "date": "Issue Date",
+      "revision": "Rev.",
+      "quantity": "Quantlty"
+    },
+    "continued": false
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "summary": [
+    {
+      "label": {
+        "en": "Runs succeeded despite injected transient faults",
+        "zh-TW": "注入暫時性故障下的成功率"
+      },
+      "value": 100,
+      "unit": "%"
+    },
+    {
+      "label": {
+        "en": "CSV statistics matching an independent reference",
+        "zh-TW": "CSV 統計值與獨立參考一致"
+      },
+      "value": "30 / 30",
+      "unit": ""
+    },
+    {
+      "label": {
+        "en": "Planted specification changes found",
+        "zh-TW": "找到的預設規格變更"
+      },
+      "value": "5 / 5",
+      "unit": ""
+    },
+    {
+      "label": {
+        "en": "Median CSV workflow time (Node)",
+        "zh-TW": "CSV 工作流程時間中位數（Node）"
+      },
+      "value": 0.7,
+      "unit": "ms"
+    }
+  ],
+  "timestamp": "2026-11-30T03:25:00.677Z",
+  "deterministic": true,
+  "definitions": {
+    "runs": "50 runs per workflow on its bundled synthetic sample; each tool node independently receives a transient fault (fails its first attempt) with probability 0.3, seed 77. Every tool node has a 3-attempt retry policy; approvals are auto-approved.",
+    "success": "Run status succeeded and the output node produced its result.",
+    "permanent": "One extra run per tool node with a permanent fault: the run must fail or follow its error path and must not produce output.",
+    "timing": "Wall-clock time in Node for the whole run, excluding the configured backoff waits; PDF parsing included.",
+    "numeric": "Per machine: weekly scrap-rate mean and least-squares slope; daily downtime mean, median, Q3 and sample standard deviation; relative tolerance 1e-9 against a reference implemented separately in this script.",
+    "scope": "Deterministic workflows on synthetic samples. No language model was used. Not a measure of performance on real documents or data."
+  },
+  "workflows": [
+    {
+      "workflow": "pdf-extraction",
+      "runs": 50,
+      "transient_faults_injected": 48,
+      "success_rate": 1,
+      "median_ms": 4.7,
+      "permanent_fault_runs": [
+        {
+          "node": "extract",
+          "status": "failed",
+          "output_produced": false,
+          "error_path": false
+        },
+        {
+          "node": "validate",
+          "status": "failed",
+          "output_produced": false,
+          "error_path": false
+        },
+        {
+          "node": "report",
+          "status": "failed",
+          "output_produced": false,
+          "error_path": false
+        }
+      ],
+      "permanent_faults_without_false_output": true
+    },
+    {
+      "workflow": "csv-report",
+      "runs": 50,
+      "transient_faults_injected": 100,
+      "success_rate": 1,
+      "median_ms": 0.7,
+      "permanent_fault_runs": [
+        {
+          "node": "parse",
+          "status": "failed",
+          "output_produced": false,
+          "error_path": false
+        },
+        {
+          "node": "describe",
+          "status": "failed",
+          "output_produced": false,
+          "error_path": false
+        },
+        {
+          "node": "weekly",
+          "status": "failed",
+          "output_produced": false,
+          "error_path": false
+        },
+        {
+          "node": "trend",
+          "status": "failed",
+          "output_produced": false,
+          "error_path": false
+        },
+        {
+          "node": "downtime",
+          "status": "failed",
+          "output_produced": false,
+          "error_path": false
+        },
+        {
+          "node": "chart",
+          "status": "failed",
+          "output_produced": false,
+          "error_path": false
+        },
+        {
+          "node": "report",
+          "status": "succeeded",
+          "output_produced": false,
+          "error_path": true
+        }
+      ],
+      "permanent_faults_without_false_output": true
+    },
+    {
+      "workflow": "document-comparison",
+      "runs": 50,
+      "transient_faults_injected": 56,
+      "success_rate": 1,
+      "median_ms": 6.6,
+      "permanent_fault_runs": [
+        {
+          "node": "extractBefore",
+          "status": "failed",
+          "output_produced": false,
+          "error_path": false
+        },
+        {
+          "node": "extractAfter",
+          "status": "failed",
+          "output_produced": false,
+          "error_path": false
+        },
+        {
+          "node": "compare",
+          "status": "failed",
+          "output_produced": false,
+          "error_path": false
+        },
+        {
+          "node": "report",
+          "status": "failed",
+          "output_produced": false,
+          "error_path": false
+        }
+      ],
+      "permanent_faults_without_false_output": true
+    }
+  ],
+  "numeric": {
+    "checked": 30,
+    "correct": 30
+  },
+  "comparison": {
+    "planted": 5,
+    "found": 5,
+    "spurious": 0
+  }
+}
