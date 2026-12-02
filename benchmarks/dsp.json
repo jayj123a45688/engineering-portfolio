@@ -3,6 +3,14 @@
   "summary": [
     {
       "label": {
+        "en": "FPGA board vs fixed-point model mismatches",
+        "zh-TW": "FPGA 開發板與定點模型不一致數"
+      },
+      "value": "0 / 1,000,000",
+      "unit": "samples"
+    },
+    {
+      "label": {
         "en": "RTL vs fixed-point model mismatches",
         "zh-TW": "RTL 與定點模型不一致數"
       },
@@ -14,7 +22,7 @@
         "en": "FIR 63 taps throughput (Node)",
         "zh-TW": "FIR 63 階處理速度（Node）"
       },
-      "value": 11.91,
+      "value": 11.27,
       "unit": "M samples/s"
     },
     {
@@ -24,49 +32,42 @@
       },
       "value": 76.8,
       "unit": "dB"
-    },
-    {
-      "label": {
-        "en": "SNR loss at 10 bit vs float",
-        "zh-TW": "10 位元相對浮點 SNR 損失"
-      },
-      "value": 0.93,
-      "unit": "dB"
     }
   ],
-  "timestamp": "2026-11-30T03:43:33.178Z",
+  "timestamp": "2026-12-02T07:36:34.141Z",
   "definitions": {
     "throughput": "Samples per second through the streaming TypeScript filters in Node, 262144 samples in 4096-sample blocks after 64 warm-up blocks; single thread, this machine.",
     "fixed_point": "Default multi-tone (1 kHz + 9 kHz + 15 kHz) through a 63-tap Hamming low-pass at 4 kHz; data and coefficients at the same word length, accumulator 2·bits + 8, round half up, saturation. Quantisation SNR = float output power / (fixed − float) error power. SNR loss = in-band SNR (±3 bins at 1 kHz) of the float output minus that of the fixed-point output.",
     "rtl": "From frontend/public/dsp/rtl_results.json written by demos/fpga-dsp/run_rtl.py: Icarus Verilog simulation of the 31-tap FIR in three scenarios, compared sample by sample with the Python fixed-point model.",
-    "scope": "Software reference and RTL simulation only; no FPGA synthesis and no hardware."
+    "hardware": "From frontend/public/dsp/hardware_results.json written by demos/fpga-dsp/hardware/certuspro-nx/board.py: the 31-tap RTL synthesised with Lattice Radiant (Synplify Pro), loaded into a CertusPro-NX evaluation board, fed over a UART link and compared output by output with the Python fixed-point model.",
+    "scope": "Software reference, RTL simulation, and one hardware run on a Lattice CertusPro-NX evaluation board at 62.5 MHz (SRAM configuration, UART link, not real-time streaming)."
   },
   "fir": [
     {
       "taps": 31,
-      "samples_per_second": 22627100
+      "samples_per_second": 22415241
     },
     {
       "taps": 63,
-      "samples_per_second": 11911467
+      "samples_per_second": 11272150
     },
     {
       "taps": 127,
-      "samples_per_second": 6103199
+      "samples_per_second": 5993000
     }
   ],
   "biquads": [
     {
       "sections": 1,
-      "samples_per_second": 203622806
+      "samples_per_second": 192229963
     },
     {
       "sections": 2,
-      "samples_per_second": 128640691
+      "samples_per_second": 135349029
     },
     {
       "sections": 4,
-      "samples_per_second": 78116693
+      "samples_per_second": 82048200
     }
   ],
   "word_lengths": [
@@ -113,5 +114,16 @@
     "outputs": 5918,
     "latency_cycles": 1,
     "lint_clean": true
+  },
+  "hardware": {
+    "board": "Lattice CertusPro-NX Evaluation Board",
+    "device": "LFCPNX-100-9LFG672C",
+    "clock_mhz": 62.5,
+    "fmax_mhz_worst_corner": 104.134,
+    "timing_errors": 0,
+    "bit_exact": true,
+    "mismatches": 0,
+    "outputs": 1000000,
+    "date": "2026-12-02"
   }
 }
