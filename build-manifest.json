@@ -1,0 +1,127 @@
+{
+ "schema_version": 1,
+ "source_commit": "e3a9cf5c01fa95b6221c224b0abb72894198da6d",
+ "source_tree_clean": true,
+ "built_at": "2026-12-03T06:52:35.485Z",
+ "node": "v24.14.1",
+ "dependencies": {
+  "@fontsource-variable/inter": "5.3.0",
+  "@fontsource-variable/jetbrains-mono": "5.3.0",
+  "@react-three/drei": "10.7.9",
+  "@react-three/fiber": "9.8.2",
+  "@xyflow/react": "13.0.3",
+  "echarts": "6.1.0",
+  "onnxruntime-web": "1.31.1",
+  "pdfjs-dist": "6.5.438",
+  "react": "19.3.1",
+  "react-dom": "19.3.1",
+  "react-router-dom": "7.18.7",
+  "tesseract.js": "7.0.0",
+  "three": "0.187.0"
+ },
+ "models": [
+  {
+   "file": "models/pcb_defect_cnn.onnx",
+   "sha256": "d40a430578c5a02672db3f5c3dc4c2f202b8479ebd1f5de2c127a106f20b813a"
+  },
+  {
+   "file": "models/pcb_defect_cnn_deeppcb.onnx",
+   "sha256": "4984c6c980444299d12f5a29bfe29bceb79f61b7a3f3225aeeea9fc5772be09f"
+  }
+ ],
+ "benchmarks": [
+  {
+   "file": "benchmarks/digital-twin.json",
+   "sha256": "509d8b0229d89ed57fbb121e3fa54a01e121ba0b82896746078f75c9d43bb90b",
+   "timestamp": "2026-11-30T03:08:01.410Z",
+   "producing_commit": null,
+   "dataset": null,
+   "seeds": null
+  },
+  {
+   "file": "benchmarks/documents.json",
+   "sha256": "26c72cb3c37ecc9dee1b9020a966c695f0b1721bcf292a46d3838ba6f1f2c186",
+   "timestamp": "2026-11-30T02:54:44.768Z",
+   "producing_commit": null,
+   "dataset": null,
+   "seeds": {
+    "dev": 4204,
+    "heldout": 20261130,
+    "previous_heldout": 9918
+   }
+  },
+  {
+   "file": "benchmarks/dsp.json",
+   "sha256": "06abf17e7b2fa94c24a4b0d203b03d1a27206d15474bbce2c6eeec6e98cc22e8",
+   "timestamp": "2026-12-03T03:03:05.071Z",
+   "producing_commit": null,
+   "dataset": null,
+   "seeds": null
+  },
+  {
+   "file": "benchmarks/inspection-deeppcb-adapted.json",
+   "sha256": "ffa80015ec2a7ecb218f196f1ffe667b361b9a8ec3647a7c879efeff7a4cae42",
+   "timestamp": "2026-12-03T06:05:30.327065+00:00",
+   "producing_commit": "684f629004f077b40bbdcd9df2b3fdd19962f77b",
+   "dataset": {
+    "name": "DeepPCB",
+    "commit": "08e98c4db5922613fb97176eb3d6497d48260cb1"
+   },
+   "seeds": null
+  },
+  {
+   "file": "benchmarks/inspection-deeppcb-analysis.json",
+   "sha256": "95892ac1f291cc98d22e5d3912c6398b9d044831126f9b6903234e5b1e33ed70",
+   "timestamp": "2026-12-03T05:43:49.530079+00:00",
+   "producing_commit": "9c19e7f8080e5874573a91c092ea5d513ce2a5f4",
+   "dataset": {
+    "name": "DeepPCB",
+    "commit": "08e98c4db5922613fb97176eb3d6497d48260cb1"
+   },
+   "seeds": null
+  },
+  {
+   "file": "benchmarks/inspection-deeppcb.json",
+   "sha256": "03355c6aff2e9d397823d8c15b4c7678e34f0117fe44f5f3f0234b0be2a9a8db",
+   "timestamp": "2026-12-03T04:25:51.472965+00:00",
+   "producing_commit": "8457c7b3ae5fd66762d4025a70b2bf97f60480d3",
+   "dataset": {
+    "name": "DeepPCB",
+    "commit": "08e98c4db5922613fb97176eb3d6497d48260cb1"
+   },
+   "seeds": null
+  },
+  {
+   "file": "benchmarks/inspection.json",
+   "sha256": "a855e74e22194c31cba02c41bb46d2f1b6ee3bea5f37aef66afd3111ac35dcce",
+   "timestamp": null,
+   "producing_commit": null,
+   "dataset": null,
+   "seeds": null
+  },
+  {
+   "file": "benchmarks/optics.json",
+   "sha256": "aa62ce01e569a6a39d2138395b3211ddeb858d9916432646b7a604a61074db62",
+   "timestamp": "2026-12-01T06:47:27.896Z",
+   "producing_commit": null,
+   "dataset": null,
+   "seeds": null
+  },
+  {
+   "file": "benchmarks/radiation.json",
+   "sha256": "a3d750b5a18a369eb0b94967a799950f671ce07cd633fef094602839d3dcb8cf",
+   "timestamp": "2026-12-01T11:28:07.611Z",
+   "producing_commit": null,
+   "dataset": null,
+   "seeds": null
+  },
+  {
+   "file": "benchmarks/workflow.json",
+   "sha256": "7db0aa72844a2e43db9b93b864a9e4151cd02d0e7daaf94e0ac30a12743eac81",
+   "timestamp": "2026-11-30T03:25:00.677Z",
+   "producing_commit": null,
+   "dataset": null,
+   "seeds": null
+  }
+ ]
+}

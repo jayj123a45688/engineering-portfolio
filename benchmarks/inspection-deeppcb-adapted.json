@@ -1040,7 +1040,12 @@
   "train_crops": 15412,
   "validation_crops": 1885,
   "weights_sha256": "f3de983ae67b7803a464307277105155174e1f8802748a4eb1742ebf8a59a260",
-  "labels": "Detections labelled by the annotation they are centred in, else false alarm; plus annotated boxes."
+  "labels": "Detections labelled by the annotation they are centred in, else false alarm; plus annotated boxes.",
+  "browser_model": {
+   "file": "models/pcb_defect_cnn_deeppcb.onnx",
+   "sha256": "4984c6c980444299d12f5a29bfe29bceb79f61b7a3f3225aeeea9fc5772be09f",
+   "max_abs_logit_difference_vs_pytorch": 4.76837158203125e-06
+  }
  },
  "results": {
   "baseline": {
