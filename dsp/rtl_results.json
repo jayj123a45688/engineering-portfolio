@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "timestamp": "2026-11-30T03:37:29.882922+00:00",
-  "stage": "RTL simulation (Icarus Verilog); not synthesised, not run on hardware",
+  "timestamp": "2026-12-03T02:22:53.714756+00:00",
+  "stage": "RTL simulation (Icarus Verilog). This file covers simulation only; synthesis and the FPGA board run are in hardware_results.json",
   "design": {
     "taps": 31,
     "cutoff_hz": 4000,
@@ -369,7 +369,7 @@
     "messages": []
   },
   "resource_estimate": {
-    "note": "Counted from the RTL structure, not from synthesis. No FPGA synthesis was run.",
+    "note": "Counted from the RTL structure, not from synthesis. Synthesised figures are in hardware_results.json.",
     "multipliers": 31,
     "multiplier_size": "16x16",
     "adders": 30,

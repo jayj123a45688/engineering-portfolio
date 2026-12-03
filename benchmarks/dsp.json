@@ -14,15 +14,15 @@
         "en": "RTL vs fixed-point model mismatches",
         "zh-TW": "RTL 與定點模型不一致數"
       },
-      "value": "0 / 5918",
+      "value": "0 / 5,918",
       "unit": "samples"
     },
     {
       "label": {
-        "en": "FIR 63 taps throughput (Node)",
-        "zh-TW": "FIR 63 階處理速度（Node）"
+        "en": "FIR 31 taps throughput (Node)",
+        "zh-TW": "FIR 31 階處理速度（Node）"
       },
-      "value": 11.27,
+      "value": 20.2,
       "unit": "M samples/s"
     },
     {
@@ -30,14 +30,14 @@
         "en": "Quantisation SNR at 16 bit",
         "zh-TW": "16 位元量化 SNR"
       },
-      "value": 76.8,
+      "value": 83.1,
       "unit": "dB"
     }
   ],
-  "timestamp": "2026-12-02T07:36:34.141Z",
+  "timestamp": "2026-12-03T03:03:05.071Z",
   "definitions": {
     "throughput": "Samples per second through the streaming TypeScript filters in Node, 262144 samples in 4096-sample blocks after 64 warm-up blocks; single thread, this machine.",
-    "fixed_point": "Default multi-tone (1 kHz + 9 kHz + 15 kHz) through a 63-tap Hamming low-pass at 4 kHz; data and coefficients at the same word length, accumulator 2·bits + 8, round half up, saturation. Quantisation SNR = float output power / (fixed − float) error power. SNR loss = in-band SNR (±3 bins at 1 kHz) of the float output minus that of the fixed-point output.",
+    "fixed_point": "Default multi-tone (1 kHz + 9 kHz + 15 kHz), 4096 samples, through the 31-tap Hamming low-pass at 4 kHz that was built as RTL; data and coefficients at the same word length, accumulator 2·bits + 8, round half up, saturation. Quantisation SNR = float output power / (fixed − float) error power, where the float filter is fed the same quantised samples (cost of coefficient and output rounding; the same definition as the workbench panel and run_rtl.py). SNR loss = in-band SNR (±3 bins at 1 kHz) of the float output minus that of the fixed-point output.",
     "rtl": "From frontend/public/dsp/rtl_results.json written by demos/fpga-dsp/run_rtl.py: Icarus Verilog simulation of the 31-tap FIR in three scenarios, compared sample by sample with the Python fixed-point model.",
     "hardware": "From frontend/public/dsp/hardware_results.json written by demos/fpga-dsp/hardware/certuspro-nx/board.py: the 31-tap RTL synthesised with Lattice Radiant (Synplify Pro), loaded into a CertusPro-NX evaluation board, fed over a UART link and compared output by output with the Python fixed-point model.",
     "scope": "Software reference, RTL simulation, and one hardware run on a Lattice CertusPro-NX evaluation board at 62.5 MHz (SRAM configuration, UART link, not real-time streaming)."
@@ -45,67 +45,67 @@
   "fir": [
     {
       "taps": 31,
-      "samples_per_second": 22415241
+      "samples_per_second": 20198484
     },
     {
       "taps": 63,
-      "samples_per_second": 11272150
+      "samples_per_second": 10393796
     },
     {
       "taps": 127,
-      "samples_per_second": 5993000
+      "samples_per_second": 5232760
     }
   ],
   "biquads": [
     {
       "sections": 1,
-      "samples_per_second": 192229963
+      "samples_per_second": 175124591
     },
     {
       "sections": 2,
-      "samples_per_second": 135349029
+      "samples_per_second": 117216956
     },
     {
       "sections": 4,
-      "samples_per_second": 82048200
+      "samples_per_second": 76524988
     }
   ],
   "word_lengths": [
     {
       "bits": 8,
-      "quantisation_snr_db": 28.7,
-      "snr_loss_db": 5.51,
-      "max_abs_error": 0.020591361012593734
+      "quantisation_snr_db": 34.1,
+      "snr_loss_db": 7.14,
+      "max_abs_error": 0.01126942812716844
     },
     {
       "bits": 10,
-      "quantisation_snr_db": 45.6,
-      "snr_loss_db": 0.93,
-      "max_abs_error": 0.003156764156946379
+      "quantisation_snr_db": 52.7,
+      "snr_loss_db": 0.36,
+      "max_abs_error": 0.0017160802233744908
     },
     {
       "bits": 12,
-      "quantisation_snr_db": 55.2,
-      "snr_loss_db": 0.02,
-      "max_abs_error": 0.001021459475290476
+      "quantisation_snr_db": 64.4,
+      "snr_loss_db": -0.01,
+      "max_abs_error": 0.0003090202641475859
     },
     {
       "bits": 14,
-      "quantisation_snr_db": 68.2,
-      "snr_loss_db": 0,
-      "max_abs_error": 0.00018153916431007389
+      "quantisation_snr_db": 73.6,
+      "snr_loss_db": 0.01,
+      "max_abs_error": 0.00012888718246267805
     },
     {
       "bits": 16,
-      "quantisation_snr_db": 76.8,
+      "quantisation_snr_db": 83.1,
       "snr_loss_db": 0,
-      "max_abs_error": 0.00006364880218395763
+      "max_abs_error": 0.00004280968610337332
     },
     {
       "bits": 18,
-      "quantisation_snr_db": 90.1,
+      "quantisation_snr_db": 95.8,
       "snr_loss_db": 0,
-      "max_abs_error": 0.000017063968322961198
+      "max_abs_error": 0.000008733595357468538
     }
   ],
   "rtl": {
