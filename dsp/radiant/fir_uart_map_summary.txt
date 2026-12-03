@@ -1,0 +1,100 @@
+Excerpt of the Lattice Radiant report fir_uart_impl_1.mrp of the fir_uart build that ran on the board.
+Section: design summary (resource utilisation).
+Only the sections below are included; their lines are unchanged. Command lines and copyright notices
+are left out because they contain local file paths.
+
+Lattice Mapping Report File
+Design:  board_top
+Family:  LFCPNX
+Device:  LFCPNX-100
+Package: LFG672
+Performance Grade:  9_High-Performance_1.0V
+Mapper:    version Radiant Software (64-bit) 2026.1.0.37.0
+Mapped on: Wed Dec  2 12:52:02 2026
+
+Design Summary
+--------------
+
+   Number of registers:         779 out of 80769 (1%)
+      Number of SLICE         registers:  779 out of 79872 (1%)
+      Number of PIO Input     registers:    0 out of   299 (0%)
+      Number of PIO Output    registers:    0 out of   299 (0%)
+      Number of PIO Tri-State registers:    0 out of   299 (0%)
+   Number of LUT4s:            2078 out of 79872 (3%)
+      Number used as logic LUT4s:                        828
+      Number used as distributed RAM:                     12 (6 per 16X4 RAM)
+      Number used as ripple logic:                      1238 (2 per CCU2)
+   Number of PIOs used/reserved:   19 out of   299 (6%)
+      Number of PIOs reserved:      7 (per sysConfig and/or prohibit constraint)
+      Number of PIOs used:         12
+        Number of PIOs used for single ended IO:        12
+        Number of PIO pairs used for differential IO:    0
+        Number allocated to regular speed PIOs:    12 out of  167 (7%)
+        Number allocated to high speed PIOs:        0 out of  132 (0%)
+   Number of Dedicated IO used for ADC/PCS/PCIE:    0 out of   60 (0%)
+   Number of IDDR/ODDR/TDDR functions used:      0 out of   730 (0%)
+   Number of IOs using at least one DDR function: 0 (0 differential)
+   Number of Block RAMs:          0 out of 208 (0%)
+   Number of Large RAMs:          0 out of 7 (0%)
+   Number of Logical DSP Functions:
+      Number of Pre-Adders (9+9):    0 out of 312 (0%)
+      Number of Multipliers (18x18): 29 out of 156 (19%)
+         Number of 9X9:        0 (1 18x18 = 2   9x9)
+         Number of 18x18:     29 (1 18x18 = 1 18x18)
+         Number of 18x36:      0 (2 18x18 = 1 18x36)
+         Number of 36x36:      0 (4 18x18 = 1 36x36)
+      Number of 54-bit Accumulators: 29 out of 78 (37%)
+      Number of 18-bit Registers:    0 out of 312 (0%)
+   Number of Physical DSP Components:
+      Number of PREADD9:             58 out of 312 (19%)
+         Used PREADD9:               0
+         Bypassed PREADD9:           58
+      Number of MULT9:               58 out of 312 (19%)
+         Used MULT9:                 58
+         Bypassed MULT9:             0
+      Number of MULT18:              29 out of 156 (19%)
+
+                                    Page 1
+
+
+
+
+
+Design Summary (cont)
+---------------------
+         Used MULT18:                29
+         Disabled MULT18:            0
+      Number of MULT18X36:           0 out of 78 (0%)
+      Number of MULT36:              0 out of 39 (0%)
+      Number of ACC54:               29 out of 78 (37%)
+      Number of REG18:               58 out of 312 (19%)
+         Used REG18:                 0
+         Bypassed REG18:             58
+   Number of ALUREGs:             0 out of 1 (0%)
+   Number of PLLs:                0 out of 4 (0%)
+   Number of DDRDLLs:             0 out of 2 (0%)
+   Number of DLLDELs:             0 out of 10 (0%)
+   Number of DQSs:                0 out of 11 (0%)
+   Number of DCSs:                1 out of 2 (50%)
+   Number of DCCs:                0 out of 62 (0%)
+   Number of PCLKDIVs:            1 out of 2 (50%)
+   Number of ECLKDIVs:            0 out of 12 (0%)
+   Number of ECLKSYNCs:           0 out of 12 (0%)
+   Number of ADC Blocks:          0 out of 1 (0%)
+   Number of SGMIICDRs:           0 out of 2 (0%)
+   Number of PMUs:                0 out of 1 (0%)
+   Number of BNKREF18s:           0 out of 3 (0%)
+   Number of BNKREF33s:           0 out of 5 (0%)
+   Number of I2CFIFOs:            0 out of 1 (0%)
+   Number of Oscillator:          0 out of 1 (0%)
+   Number of GSR:                 0 out of 1 (0%)
+   Number of Cryptographic Block: 0 out of 1 (0%)
+   Number of Config IP:           0 out of 1 (0%)
+                 TSALL:           0 out of 1 (0%)
+   Number of JTAG:                0 out of 1 (0%)
+   Number of Config LMMI:         0 out of 1 (0%)
+   Number of Config MULTIBOOT:    0 out of 1 (0%)
+   Number of SED:                 0 out of 1 (0%)
+   Number of Config WDT:          0 out of 1 (0%)
+   Number of PCSs:                0 out of 2 (0%)
+   Number of PCIE Link Layers:    0 out of 1 (0%)

@@ -1,0 +1,138 @@
+Excerpt of the Lattice Radiant report fir_uart_impl_1.twr of the fir_uart build that ran on the board.
+Sections: constraints, overall summary, clock summary of both setup corners, hold endpoint slacks.
+Only the sections below are included; their lines are unchanged. Command lines and copyright notices
+are left out because they contain local file paths.
+
+Lattice Timing Report -  Setup  and Hold, Version Radiant Software (64-bit) 2026.1.0.37.0
+Wed Dec  2 12:53:13 2026
+Design:          board_top
+Family:          LFCPNX
+Device:          LFCPNX-100
+Package:         LFG672
+Performance:     9_High-Performance_1.0V
+Performance Hardware Data Status :   Final Version 8.1
+
+1  Timing Overview
+==============================================
+
+1.1  SDC Constraints
+=====================
+create_generated_clock -name {clk_62m5} -source [get_pins {clock_divider.PCLKDIV_inst/CLKIN}] -divide_by 2 [get_pins {clock_divider.PCLKDIV_inst/CLKOUT }]
+create_clock -name {clk_125m} -period 8 [get_ports clk_125m]
+
+1.2  Constraint Coverage
+---------------------------
+Constraint Coverage: 99.8909%
+
+
+1.3  Overall Summary
+---------------------------
+ Setup at Speed Grade 9_High-Performance_1.0V Corner at 85 Degrees    Timing Errors: 0 endpoints;  Total Negative Slack: 0.000 ns
+ Setup at Speed Grade 9_High-Performance_1.0V Corner at 0 Degrees     Timing Errors: 0 endpoints;  Total Negative Slack: 0.000 ns
+ Hold at Speed Grade m Corner at 0 Degrees                            Timing Errors: 0 endpoints;  Total Negative Slack: 0.000 ns
+
+2.1  Clock Summary
+=======================
+
+2.1.1 Clock "clk_62m5"
+=======================
+create_generated_clock -name {clk_62m5} -source [get_pins {clock_divider.PCLKDIV_inst/CLKIN}] -divide_by 2 [get_pins {clock_divider.PCLKDIV_inst/CLKOUT }]
+
+Single Clock Domain
+-------------------------------------------------------------------------------------------------------
+             Clock clk_62m5             |                    |       Period       |     Frequency
+-------------------------------------------------------------------------------------------------------
+ From clk_62m5                          |             Target |          16.000 ns |         62.500 MHz
+                                        | Actual (all paths) |           9.328 ns |        107.204 MHz
+fir_uart/filter/full_29_0_31_0_.DSP_GUT[53:0].PREADD9_L0/CLK (MPW)
+                                        |   (50% duty cycle) |           2.850 ns |        350.877 MHz
+-------------------------------------------------------------------------------------------------------
+
+Clock Domain Crossing
+------------------------------------------------------------------------------------------------------
+             Clock clk_62m5             |   Worst Time Between Edges   |           Comment
+------------------------------------------------------------------------------------------------------
+ From clk_125m                          |                         ---- |                      No path
+------------------------------------------------------------------------------------------------------
+
+2.1.2 Clock "clk_125m"
+=======================
+create_clock -name {clk_125m} -period 8 [get_ports clk_125m]
+
+Single Clock Domain
+-------------------------------------------------------------------------------------------------------
+             Clock clk_125m             |                    |       Period       |     Frequency
+-------------------------------------------------------------------------------------------------------
+ From clk_125m                          |             Target |           8.000 ns |        125.000 MHz
+                                        | Actual (all paths) |           5.000 ns |        200.000 MHz
+clk_125m_pad.bb_inst/B (MPW)            |   (50% duty cycle) |           5.000 ns |        200.000 MHz
+-------------------------------------------------------------------------------------------------------
+
+Clock Domain Crossing
+------------------------------------------------------------------------------------------------------
+             Clock clk_125m             |   Worst Time Between Edges   |           Comment
+------------------------------------------------------------------------------------------------------
+ From clk_62m5                          |                         ---- |                      No path
+
+3.1  Clock Summary
+=======================
+
+3.1.1 Clock "clk_62m5"
+=======================
+create_generated_clock -name {clk_62m5} -source [get_pins {clock_divider.PCLKDIV_inst/CLKIN}] -divide_by 2 [get_pins {clock_divider.PCLKDIV_inst/CLKOUT }]
+
+Single Clock Domain
+-------------------------------------------------------------------------------------------------------
+             Clock clk_62m5             |                    |       Period       |     Frequency
+-------------------------------------------------------------------------------------------------------
+ From clk_62m5                          |             Target |          16.000 ns |         62.500 MHz
+                                        | Actual (all paths) |           9.603 ns |        104.134 MHz
+fir_uart/filter/full_29_0_31_0_.DSP_GUT[53:0].PREADD9_L0/CLK (MPW)
+                                        |   (50% duty cycle) |           2.850 ns |        350.877 MHz
+-------------------------------------------------------------------------------------------------------
+
+Clock Domain Crossing
+------------------------------------------------------------------------------------------------------
+             Clock clk_62m5             |   Worst Time Between Edges   |           Comment
+------------------------------------------------------------------------------------------------------
+ From clk_125m                          |                         ---- |                      No path
+------------------------------------------------------------------------------------------------------
+
+3.1.2 Clock "clk_125m"
+=======================
+create_clock -name {clk_125m} -period 8 [get_ports clk_125m]
+
+Single Clock Domain
+-------------------------------------------------------------------------------------------------------
+             Clock clk_125m             |                    |       Period       |     Frequency
+-------------------------------------------------------------------------------------------------------
+ From clk_125m                          |             Target |           8.000 ns |        125.000 MHz
+                                        | Actual (all paths) |           5.000 ns |        200.000 MHz
+clk_125m_pad.bb_inst/B (MPW)            |   (50% duty cycle) |           5.000 ns |        200.000 MHz
+-------------------------------------------------------------------------------------------------------
+
+Clock Domain Crossing
+------------------------------------------------------------------------------------------------------
+             Clock clk_125m             |   Worst Time Between Edges   |           Comment
+------------------------------------------------------------------------------------------------------
+ From clk_62m5                          |                         ---- |                      No path
+
+4.1  Endpoint slacks
+=======================
+-------------------------------------------------------
+          Listing 10 End Points          |    Slack
+-------------------------------------------------------
+fir_uart/fifo_ram.ramw_inst/WD3          |    0.110 ns
+fir_uart/fifo_ram_0.ramw_inst/WD0        |    0.130 ns
+fir_uart/coefs_reg[95].ff_inst/DF        |    0.140 ns
+fir_uart/fifo_ram_0.ramw_inst/WAD1       |    0.141 ns
+fir_uart/coefs_reg[256].ff_inst/DF       |    0.143 ns
+fir_uart/coefs_reg[176].ff_inst/DF       |    0.143 ns
+fir_uart/coefs_reg[28].ff_inst/DF        |    0.143 ns
+fir_uart/coefs_reg[14].ff_inst/DF        |    0.143 ns
+fir_uart/receiver/shift_reg[5].ff_inst/DF|    0.143 ns
+fir_uart/fifo_ram_0.ramw_inst/WAD3       |    0.143 ns
+-------------------------------------------------------
+                                         |
+Hold # of endpoints with negative slack: |           0
+                                         |
