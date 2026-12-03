@@ -1,0 +1,311 @@
+{
+ "schema_version": 1,
+ "label": "Real data (public dataset)",
+ "kind": "analysis",
+ "source_benchmark": "benchmarks/inspection-deeppcb.json",
+ "run": "copper_bright",
+ "dataset": {
+  "name": "DeepPCB",
+  "commit": "08e98c4db5922613fb97176eb3d6497d48260cb1",
+  "split": "test",
+  "pairs": 500
+ },
+ "outcome_definitions": {
+  "correct": "Matched at IoU >= 0.3 and given the annotated class.",
+  "wrong_class": "Matched at IoU >= 0.3, given another defect class.",
+  "rejected": "Matched at IoU >= 0.3, but the classifier called it a false alarm.",
+  "loose_box": "Not matched, but a detection is centred inside the annotated box.",
+  "not_detected": "No detection matched or centred inside the annotated box."
+ },
+ "gallery_legend": "Green: annotation. Red: detection given a defect class. Amber: detection rejected as false alarm.",
+ "git_commit": "9c19e7f8080e5874573a91c092ea5d513ce2a5f4",
+ "git_dirty": true,
+ "timestamp": "2026-12-03T05:43:49.530079+00:00",
+ "defects": 3140,
+ "outcomes": {
+  "open": {
+   "correct": 5,
+   "wrong_class": 136,
+   "rejected": 0,
+   "loose_box": 485,
+   "not_detected": 33
+  },
+  "short": {
+   "correct": 50,
+   "wrong_class": 23,
+   "rejected": 6,
+   "loose_box": 386,
+   "not_detected": 13
+  },
+  "mousebite": {
+   "correct": 5,
+   "wrong_class": 44,
+   "rejected": 0,
+   "loose_box": 484,
+   "not_detected": 53
+  },
+  "spur": {
+   "correct": 17,
+   "wrong_class": 14,
+   "rejected": 0,
+   "loose_box": 442,
+   "not_detected": 10
+  },
+  "copper": {
+   "correct": 276,
+   "wrong_class": 7,
+   "rejected": 0,
+   "loose_box": 181,
+   "not_detected": 0
+  },
+  "pin-hole": {
+   "correct": 102,
+   "wrong_class": 2,
+   "rejected": 0,
+   "loose_box": 349,
+   "not_detected": 17
+  },
+  "all": {
+   "correct": 455,
+   "wrong_class": 226,
+   "rejected": 6,
+   "loose_box": 2327,
+   "not_detected": 126
+  }
+ },
+ "best_iou_histogram": {
+  "bins": [
+   0.0,
+   0.1,
+   0.2,
+   0.3,
+   0.5,
+   0.7,
+   1.0
+  ],
+  "counts": [
+   185,
+   1157,
+   1110,
+   647,
+   41,
+   0
+  ]
+ },
+ "box_sizes": {
+  "open": {
+   "median_annotated_px2": 1258,
+   "median_detected_px2": 226.5,
+   "median_ratio_detected_to_annotated": 0.19178070533769065,
+   "pairs": 626
+  },
+  "short": {
+   "median_annotated_px2": 1404.0,
+   "median_detected_px2": 286,
+   "median_ratio_detected_to_annotated": 0.20910698496905394,
+   "pairs": 465
+  },
+  "mousebite": {
+   "median_annotated_px2": 1053.0,
+   "median_detected_px2": 204,
+   "median_ratio_detected_to_annotated": 0.1909722222222222,
+   "pairs": 533
+  },
+  "spur": {
+   "median_annotated_px2": 1092,
+   "median_detected_px2": 221,
+   "median_ratio_detected_to_annotated": 0.1995841995841996,
+   "pairs": 473
+  },
+  "copper": {
+   "median_annotated_px2": 1330.0,
+   "median_detected_px2": 437.0,
+   "median_ratio_detected_to_annotated": 0.33023693550009336,
+   "pairs": 464
+  },
+  "pin-hole": {
+   "median_annotated_px2": 1056.0,
+   "median_detected_px2": 252,
+   "median_ratio_detected_to_annotated": 0.238230289279637,
+   "pairs": 453
+  }
+ },
+ "located_confusion": {
+  "rows": [
+   "open",
+   "short",
+   "mousebite",
+   "spur",
+   "copper",
+   "pin-hole"
+  ],
+  "columns": [
+   "open",
+   "short",
+   "mousebite",
+   "spur",
+   "copper",
+   "pin-hole",
+   "false_alarm"
+  ],
+  "matrix": [
+   [
+    121,
+    31,
+    188,
+    0,
+    0,
+    281,
+    3
+   ],
+   [
+    1,
+    257,
+    43,
+    16,
+    4,
+    138,
+    6
+   ],
+   [
+    0,
+    0,
+    71,
+    0,
+    0,
+    461,
+    0
+   ],
+   [
+    0,
+    25,
+    69,
+    351,
+    4,
+    24,
+    0
+   ],
+   [
+    0,
+    9,
+    0,
+    17,
+    437,
+    1,
+    0
+   ],
+   [
+    0,
+    0,
+    15,
+    0,
+    0,
+    438,
+    0
+   ]
+  ],
+  "accuracy": 0.556293590169379,
+  "located_defects": 3011,
+  "note": "Each annotated defect paired with the detection centred inside it, ignoring IoU."
+ },
+ "unmatched_detections": {
+  "count": 2338,
+  "called": {
+   "open": 2,
+   "short": 59,
+   "mousebite": 764,
+   "spur": 80,
+   "copper": 20,
+   "pin-hole": 1398,
+   "false_alarm": 15
+  }
+ },
+ "detections_per_image_median": 7.0,
+ "defects_per_image_median": 6.0,
+ "gallery": [
+  {
+   "id": "00041205",
+   "f1": 0.0,
+   "defects": 5,
+   "detections": 5,
+   "outcomes": {
+    "correct": 0,
+    "wrong_class": 0,
+    "rejected": 0,
+    "loose_box": 5,
+    "not_detected": 0
+   },
+   "image": "deeppcb-analysis/00041205.png"
+  },
+  {
+   "id": "00041207",
+   "f1": 0.0,
+   "defects": 4,
+   "detections": 17,
+   "outcomes": {
+    "correct": 0,
+    "wrong_class": 0,
+    "rejected": 0,
+    "loose_box": 4,
+    "not_detected": 0
+   },
+   "image": "deeppcb-analysis/00041207.png"
+  },
+  {
+   "id": "12000001",
+   "f1": 0.0,
+   "defects": 9,
+   "detections": 10,
+   "outcomes": {
+    "correct": 0,
+    "wrong_class": 0,
+    "rejected": 0,
+    "loose_box": 8,
+    "not_detected": 1
+   },
+   "image": "deeppcb-analysis/12000001.png"
+  },
+  {
+   "id": "12000136",
+   "f1": 0.0,
+   "defects": 6,
+   "detections": 11,
+   "outcomes": {
+    "correct": 0,
+    "wrong_class": 0,
+    "rejected": 0,
+    "loose_box": 6,
+    "not_detected": 0
+   },
+   "image": "deeppcb-analysis/12000136.png"
+  },
+  {
+   "id": "12000204",
+   "f1": 0.0,
+   "defects": 7,
+   "detections": 12,
+   "outcomes": {
+    "correct": 0,
+    "wrong_class": 0,
+    "rejected": 0,
+    "loose_box": 7,
+    "not_detected": 0
+   },
+   "image": "deeppcb-analysis/12000204.png"
+  },
+  {
+   "id": "12100009",
+   "f1": 0.0,
+   "defects": 6,
+   "detections": 13,
+   "outcomes": {
+    "correct": 0,
+    "wrong_class": 0,
+    "rejected": 0,
+    "loose_box": 6,
+    "not_detected": 0
+   },
+   "image": "deeppcb-analysis/12100009.png"
+  }
+ ]
+}

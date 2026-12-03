@@ -495,6 +495,38 @@
       "case": null,
       "path": "ocr",
       "tier": "heldout"
+    },
+    {
+      "id": "case-S-po",
+      "file": "dev/S/case-S-po.pdf",
+      "truth": "S/case-S-po.truth.json",
+      "case": "S",
+      "path": "pdf_text",
+      "tier": "dev"
+    },
+    {
+      "id": "case-S-invoice",
+      "file": "dev/S/case-S-invoice.pdf",
+      "truth": "S/case-S-invoice.truth.json",
+      "case": "S",
+      "path": "pdf_text",
+      "tier": "dev"
+    },
+    {
+      "id": "case-S-coa",
+      "file": "dev/S/case-S-coa.pdf",
+      "truth": "S/case-S-coa.truth.json",
+      "case": "S",
+      "path": "pdf_text",
+      "tier": "dev"
+    },
+    {
+      "id": "case-S-spec",
+      "file": "dev/S/case-S-spec.pdf",
+      "truth": "S/case-S-spec.truth.json",
+      "case": "S",
+      "path": "pdf_text",
+      "tier": "dev"
     }
   ]
 }

@@ -1,0 +1,122 @@
+[
+  {
+    "rule": "lot",
+    "documents": [
+      "case-S-coa",
+      "case-S-invoice"
+    ],
+    "fields": [
+      "lot_number",
+      "lot_number"
+    ],
+    "expected_verdict": "fail"
+  },
+  {
+    "rule": "quantity",
+    "documents": [
+      "case-S-invoice",
+      "case-S-po"
+    ],
+    "fields": [
+      "quantity",
+      "quantity"
+    ],
+    "expected_verdict": "fail"
+  },
+  {
+    "rule": "part_id",
+    "documents": [
+      "case-S-invoice",
+      "case-S-po"
+    ],
+    "fields": [
+      "part_number",
+      "part_number"
+    ],
+    "expected_verdict": "fail"
+  },
+  {
+    "rule": "part_id",
+    "documents": [
+      "case-S-coa",
+      "case-S-po"
+    ],
+    "fields": [
+      "part_number",
+      "part_number"
+    ],
+    "expected_verdict": "pass"
+  },
+  {
+    "rule": "part_id",
+    "documents": [
+      "case-S-spec",
+      "case-S-po"
+    ],
+    "fields": [
+      "part_number",
+      "part_number"
+    ],
+    "expected_verdict": "pass"
+  },
+  {
+    "rule": "unit",
+    "documents": [
+      "case-S-invoice",
+      "case-S-po"
+    ],
+    "fields": [
+      "quantity",
+      "quantity"
+    ],
+    "expected_verdict": "fail"
+  },
+  {
+    "rule": "missing_document",
+    "documents": [
+      "case-S-spec"
+    ],
+    "fields": [
+      "required_documents"
+    ],
+    "expected_verdict": "fail"
+  },
+  {
+    "rule": "out_of_spec",
+    "documents": [
+      "case-S-coa",
+      "case-S-spec",
+      "case-S-spec",
+      "case-S-coa",
+      "case-S-spec",
+      "case-S-coa",
+      "case-S-spec",
+      "case-S-coa",
+      "case-S-spec"
+    ],
+    "fields": [
+      "result",
+      "minimum",
+      "maximum",
+      "test_name",
+      "test_name",
+      "test_unit",
+      "test_unit",
+      "part_number",
+      "part_number"
+    ],
+    "expected_verdict": "fail"
+  },
+  {
+    "rule": "revision",
+    "documents": [
+      "case-S-po",
+      "case-S-spec"
+    ],
+    "fields": [
+      "spec_revision",
+      "revision"
+    ],
+    "expected_verdict": "fail"
+  }
+]
