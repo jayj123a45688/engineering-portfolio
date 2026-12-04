@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "source_commit": "6c890fc0ad2a7ed681aa07ff15b48c7bc37f5e71",
+ "source_commit": "d20e4b3dbbfa1275e79b1e02edb0ccb5c4e1301c",
  "source_tree_clean": true,
- "built_at": "2026-12-04T11:45:49.729Z",
+ "built_at": "2026-12-04T12:07:19.608Z",
  "node": "v24.14.1",
  "dependencies": {
   "@fontsource-variable/inter": "5.3.0",
