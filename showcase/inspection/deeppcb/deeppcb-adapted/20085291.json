@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "tier": "deeppcb",
+  "model": "deeppcb-adapted",
+  "sample_id": "20085291",
+  "boxes": [
+    {
+      "x1": 398,
+      "y1": 48,
+      "x2": 444,
+      "y2": 93,
+      "type": "open",
+      "probability": 0.9976810228822657
+    },
+    {
+      "x1": 258,
+      "y1": 57,
+      "x2": 303,
+      "y2": 98,
+      "type": "open",
+      "probability": 0.9755295379225492
+    },
+    {
+      "x1": 253,
+      "y1": 157,
+      "x2": 297,
+      "y2": 201,
+      "type": "pin-hole",
+      "probability": 0.9993190660019379
+    },
+    {
+      "x1": 333,
+      "y1": 228,
+      "x2": 379,
+      "y2": 276,
+      "type": "copper",
+      "probability": 0.9992217164620093
+    },
+    {
+      "x1": 197,
+      "y1": 258,
+      "x2": 258,
+      "y2": 303,
+      "type": "short",
+      "probability": 0.9943821376426907
+    },
+    {
+      "x1": 132,
+      "y1": 319,
+      "x2": 173,
+      "y2": 364,
+      "type": "mousebite",
+      "probability": 0.992336743687332
+    },
+    {
+      "x1": 411,
+      "y1": 326,
+      "x2": 455,
+      "y2": 370,
+      "type": "spur",
+      "probability": 0.9993967204394454
+    },
+    {
+      "x1": 289,
+      "y1": 343,
+      "x2": 331,
+      "y2": 385,
+      "type": "mousebite",
+      "probability": 0.934029627909945
+    },
+    {
+      "x1": 316,
+      "y1": 366,
+      "x2": 359,
+      "y2": 417,
+      "type": "short",
+      "probability": 0.9914938010044765
+    }
+  ],
+  "width": 640,
+  "height": 640,
+  "verdict": "Fail",
+  "timings": {
+    "registration": 99.39999999990687,
+    "differencing": 122.60000000009313,
+    "classification": 2.1999999997206032,
+    "total": 224.1999999997206
+  },
+  "model_version": "pcb_defect_cnn_deeppcb-sha256:4984c6c98044",
+  "pipeline_version": "inspection-v3a-1",
+  "dataset_version": "synthetic-pcb-easy-v2 + synthetic-pcb-realistic-v3 + DeepPCB trainval (fine-tune)",
+  "generated_by": "private pipeline",
+  "generated_at": "2026-12-04T11:28:24.808Z",
+  "source_commit": "d67ea41205cc058ec4ab22f039764c0aec7ab025"
+}

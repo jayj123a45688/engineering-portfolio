@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "tier": "deeppcb",
+  "model": "synthetic",
+  "sample_id": "20085296",
+  "boxes": [
+    {
+      "x1": 338,
+      "y1": 142,
+      "x2": 366,
+      "y2": 154,
+      "type": "short",
+      "probability": 0.9999999881133915
+    },
+    {
+      "x1": 167,
+      "y1": 145,
+      "x2": 178,
+      "y2": 154,
+      "type": "mousebite",
+      "probability": 0.999999777155541
+    },
+    {
+      "x1": 171,
+      "y1": 226,
+      "x2": 185,
+      "y2": 245,
+      "type": "open",
+      "probability": 0.9949894011951422
+    },
+    {
+      "x1": 331,
+      "y1": 243,
+      "x2": 342,
+      "y2": 263,
+      "type": "mousebite",
+      "probability": 0.9998488835457553
+    },
+    {
+      "x1": 296,
+      "y1": 298,
+      "x2": 312,
+      "y2": 316,
+      "type": "open",
+      "probability": 0.9606200329411301
+    },
+    {
+      "x1": 170,
+      "y1": 342,
+      "x2": 179,
+      "y2": 353,
+      "type": "mousebite",
+      "probability": 0.9999725204168232
+    },
+    {
+      "x1": 268,
+      "y1": 443,
+      "x2": 279,
+      "y2": 455,
+      "type": "spur",
+      "probability": 0.9999998951238905
+    },
+    {
+      "x1": 68,
+      "y1": 477,
+      "x2": 80,
+      "y2": 493,
+      "type": "pin-hole",
+      "probability": 0.9999999999344495
+    },
+    {
+      "x1": 145,
+      "y1": 524,
+      "x2": 158,
+      "y2": 538,
+      "type": "copper",
+      "probability": 0.9999999999650677
+    }
+  ],
+  "width": 640,
+  "height": 640,
+  "verdict": "Fail",
+  "timings": {
+    "registration": 96.5,
+    "differencing": 120.90000000037253,
+    "classification": 2.1999999997206032,
+    "total": 219.60000000009313
+  },
+  "model_version": "pcb_defect_cnn-seed20261130-epoch22",
+  "pipeline_version": "inspection-v3a-1",
+  "dataset_version": "synthetic-pcb-easy-v2 + synthetic-pcb-realistic-v3",
+  "generated_by": "private pipeline",
+  "generated_at": "2026-12-04T11:28:26.919Z",
+  "source_commit": "d67ea41205cc058ec4ab22f039764c0aec7ab025"
+}

@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "tier": "easy",
+  "model": "synthetic",
+  "sample_id": "00503",
+  "boxes": [
+    {
+      "x1": 487,
+      "y1": 72,
+      "x2": 504,
+      "y2": 89,
+      "type": "pin-hole",
+      "probability": 0.9999999999837996
+    },
+    {
+      "x1": 217,
+      "y1": 100,
+      "x2": 227,
+      "y2": 115,
+      "type": "mousebite",
+      "probability": 0.9999999995460507
+    },
+    {
+      "x1": 361,
+      "y1": 138,
+      "x2": 378,
+      "y2": 155,
+      "type": "pin-hole",
+      "probability": 0.9999999999912417
+    },
+    {
+      "x1": 359,
+      "y1": 192,
+      "x2": 374,
+      "y2": 207,
+      "type": "copper",
+      "probability": 0.9999999999995468
+    },
+    {
+      "x1": 529,
+      "y1": 200,
+      "x2": 539,
+      "y2": 220,
+      "type": "spur",
+      "probability": 0.9999978142689175
+    },
+    {
+      "x1": 94,
+      "y1": 228,
+      "x2": 105,
+      "y2": 251,
+      "type": "short",
+      "probability": 0.9999999999993086
+    },
+    {
+      "x1": 198,
+      "y1": 363,
+      "x2": 213,
+      "y2": 378,
+      "type": "pin-hole",
+      "probability": 0.999999999991563
+    },
+    {
+      "x1": 102,
+      "y1": 385,
+      "x2": 123,
+      "y2": 396,
+      "type": "short",
+      "probability": 0.9999999999098543
+    },
+    {
+      "x1": 391,
+      "y1": 537,
+      "x2": 402,
+      "y2": 560,
+      "type": "short",
+      "probability": 0.9999999999993798
+    },
+    {
+      "x1": 98,
+      "y1": 556,
+      "x2": 113,
+      "y2": 571,
+      "type": "open",
+      "probability": 0.9999999987941428
+    }
+  ],
+  "width": 640,
+  "height": 640,
+  "verdict": "Fail",
+  "timings": {
+    "registration": 60.39999999990687,
+    "differencing": 118.20000000018626,
+    "classification": 2.2999999998137355,
+    "total": 180.89999999990687
+  },
+  "model_version": "pcb_defect_cnn-seed20261130-epoch22",
+  "pipeline_version": "inspection-v3a-1",
+  "dataset_version": "synthetic-pcb-easy-v2 + synthetic-pcb-realistic-v3",
+  "generated_by": "private pipeline",
+  "generated_at": "2026-12-04T11:28:13.099Z",
+  "source_commit": "d67ea41205cc058ec4ab22f039764c0aec7ab025"
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "tier": "easy",
+  "model": "synthetic",
+  "sample_id": "00505",
+  "boxes": [
+    {
+      "x1": 357,
+      "y1": 186,
+      "x2": 372,
+      "y2": 201,
+      "type": "copper",
+      "probability": 0.9999999999994125
+    },
+    {
+      "x1": 143,
+      "y1": 209,
+      "x2": 158,
+      "y2": 224,
+      "type": "copper",
+      "probability": 0.9999999999995881
+    },
+    {
+      "x1": 264,
+      "y1": 340,
+      "x2": 275,
+      "y2": 351,
+      "type": "pin-hole",
+      "probability": 0.9999999999999618
+    },
+    {
+      "x1": 342,
+      "y1": 532,
+      "x2": 363,
+      "y2": 542,
+      "type": "spur",
+      "probability": 0.9999993979486487
+    },
+    {
+      "x1": 506,
+      "y1": 570,
+      "x2": 519,
+      "y2": 582,
+      "type": "pin-hole",
+      "probability": 0.9999999999983513
+    }
+  ],
+  "width": 640,
+  "height": 640,
+  "verdict": "Fail",
+  "timings": {
+    "registration": 59.60000000009313,
+    "differencing": 120.89999999990687,
+    "classification": 1.3000000002793968,
+    "total": 181.89999999990687
+  },
+  "model_version": "pcb_defect_cnn-seed20261130-epoch22",
+  "pipeline_version": "inspection-v3a-1",
+  "dataset_version": "synthetic-pcb-easy-v2 + synthetic-pcb-realistic-v3",
+  "generated_by": "private pipeline",
+  "generated_at": "2026-12-04T11:28:13.300Z",
+  "source_commit": "d67ea41205cc058ec4ab22f039764c0aec7ab025"
+}

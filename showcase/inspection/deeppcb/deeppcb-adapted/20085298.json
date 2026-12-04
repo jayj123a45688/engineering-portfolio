@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "tier": "deeppcb",
+  "model": "deeppcb-adapted",
+  "sample_id": "20085298",
+  "boxes": [
+    {
+      "x1": 422,
+      "y1": 1,
+      "x2": 464,
+      "y2": 42,
+      "type": "pin-hole",
+      "probability": 0.9875623903136155
+    },
+    {
+      "x1": 129,
+      "y1": 35,
+      "x2": 183,
+      "y2": 76,
+      "type": "short",
+      "probability": 0.9987065677270567
+    },
+    {
+      "x1": 63,
+      "y1": 67,
+      "x2": 104,
+      "y2": 112,
+      "type": "short",
+      "probability": 0.9886086454116852
+    },
+    {
+      "x1": 326,
+      "y1": 151,
+      "x2": 373,
+      "y2": 194,
+      "type": "copper",
+      "probability": 0.9994692352507951
+    },
+    {
+      "x1": 436,
+      "y1": 163,
+      "x2": 477,
+      "y2": 204,
+      "type": "mousebite",
+      "probability": 0.9903977226910322
+    }
+  ],
+  "width": 640,
+  "height": 640,
+  "verdict": "Fail",
+  "timings": {
+    "registration": 95.59999999962747,
+    "differencing": 122.60000000009313,
+    "classification": 1.3000000002793968,
+    "total": 219.5
+  },
+  "model_version": "pcb_defect_cnn_deeppcb-sha256:4984c6c98044",
+  "pipeline_version": "inspection-v3a-1",
+  "dataset_version": "synthetic-pcb-easy-v2 + synthetic-pcb-realistic-v3 + DeepPCB trainval (fine-tune)",
+  "generated_by": "private pipeline",
+  "generated_at": "2026-12-04T11:28:28.107Z",
+  "source_commit": "d67ea41205cc058ec4ab22f039764c0aec7ab025"
+}

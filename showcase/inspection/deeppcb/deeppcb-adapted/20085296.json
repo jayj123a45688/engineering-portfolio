@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "tier": "deeppcb",
+  "model": "deeppcb-adapted",
+  "sample_id": "20085296",
+  "boxes": [
+    {
+      "x1": 322,
+      "y1": 126,
+      "x2": 382,
+      "y2": 170,
+      "type": "short",
+      "probability": 0.9985331152121911
+    },
+    {
+      "x1": 151,
+      "y1": 129,
+      "x2": 194,
+      "y2": 170,
+      "type": "spur",
+      "probability": 0.9686480640514035
+    },
+    {
+      "x1": 155,
+      "y1": 210,
+      "x2": 201,
+      "y2": 261,
+      "type": "open",
+      "probability": 0.9982693611287181
+    },
+    {
+      "x1": 315,
+      "y1": 227,
+      "x2": 358,
+      "y2": 279,
+      "type": "open",
+      "probability": 0.997603784593079
+    },
+    {
+      "x1": 280,
+      "y1": 282,
+      "x2": 328,
+      "y2": 332,
+      "type": "open",
+      "probability": 0.9999157954763291
+    },
+    {
+      "x1": 154,
+      "y1": 326,
+      "x2": 195,
+      "y2": 369,
+      "type": "mousebite",
+      "probability": 0.9658259569557222
+    },
+    {
+      "x1": 252,
+      "y1": 427,
+      "x2": 295,
+      "y2": 471,
+      "type": "spur",
+      "probability": 0.999423150403609
+    },
+    {
+      "x1": 52,
+      "y1": 461,
+      "x2": 96,
+      "y2": 509,
+      "type": "pin-hole",
+      "probability": 0.9963635739687629
+    },
+    {
+      "x1": 129,
+      "y1": 508,
+      "x2": 174,
+      "y2": 554,
+      "type": "copper",
+      "probability": 0.9993580958288929
+    }
+  ],
+  "width": 640,
+  "height": 640,
+  "verdict": "Fail",
+  "timings": {
+    "registration": 97.79999999981374,
+    "differencing": 119.70000000018626,
+    "classification": 2,
+    "total": 219.5
+  },
+  "model_version": "pcb_defect_cnn_deeppcb-sha256:4984c6c98044",
+  "pipeline_version": "inspection-v3a-1",
+  "dataset_version": "synthetic-pcb-easy-v2 + synthetic-pcb-realistic-v3 + DeepPCB trainval (fine-tune)",
+  "generated_by": "private pipeline",
+  "generated_at": "2026-12-04T11:28:27.155Z",
+  "source_commit": "d67ea41205cc058ec4ab22f039764c0aec7ab025"
+}

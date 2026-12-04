@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "tier": "realistic",
+  "model": "synthetic",
+  "sample_id": "00518",
+  "boxes": [
+    {
+      "x1": 500,
+      "y1": 93,
+      "x2": 513,
+      "y2": 108,
+      "type": "open",
+      "probability": 0.9873380727336567
+    },
+    {
+      "x1": 96,
+      "y1": 100,
+      "x2": 103,
+      "y2": 120,
+      "type": "short",
+      "probability": 0.9999999970404623
+    },
+    {
+      "x1": 573,
+      "y1": 209,
+      "x2": 588,
+      "y2": 224,
+      "type": "copper",
+      "probability": 0.9999999966762787
+    },
+    {
+      "x1": 90,
+      "y1": 371,
+      "x2": 97,
+      "y2": 391,
+      "type": "short",
+      "probability": 0.9999999983990051
+    },
+    {
+      "x1": 193,
+      "y1": 389,
+      "x2": 214,
+      "y2": 399,
+      "type": "spur",
+      "probability": 0.9999620418284715
+    },
+    {
+      "x1": 210,
+      "y1": 530,
+      "x2": 227,
+      "y2": 545,
+      "type": "open",
+      "probability": 0.9999995190811343
+    },
+    {
+      "x1": 367,
+      "y1": 532,
+      "x2": 390,
+      "y2": 543,
+      "type": "short",
+      "probability": 0.9999996696568431
+    }
+  ],
+  "width": 640,
+  "height": 640,
+  "verdict": "Fail",
+  "timings": {
+    "registration": 233.40000000037253,
+    "differencing": 121.09999999962747,
+    "classification": 1.6000000000931323,
+    "total": 356.10000000009313
+  },
+  "model_version": "pcb_defect_cnn-seed20261130-epoch22",
+  "pipeline_version": "inspection-v3a-1",
+  "dataset_version": "synthetic-pcb-easy-v2 + synthetic-pcb-realistic-v3",
+  "generated_by": "private pipeline",
+  "generated_at": "2026-12-04T11:28:23.962Z",
+  "source_commit": "d67ea41205cc058ec4ab22f039764c0aec7ab025"
+}

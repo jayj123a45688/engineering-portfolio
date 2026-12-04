@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "tier": "easy",
+  "model": "synthetic",
+  "sample_id": "00511",
+  "boxes": [],
+  "width": 640,
+  "height": 640,
+  "verdict": "Pass",
+  "timings": {
+    "registration": 72,
+    "differencing": 141.10000000009313,
+    "classification": 0.10000000009313226,
+    "total": 213.20000000018626
+  },
+  "model_version": "pcb_defect_cnn-seed20261130-epoch22",
+  "pipeline_version": "inspection-v3a-1",
+  "dataset_version": "synthetic-pcb-easy-v2 + synthetic-pcb-realistic-v3",
+  "generated_by": "private pipeline",
+  "generated_at": "2026-12-04T11:28:11.397Z",
+  "source_commit": "d67ea41205cc058ec4ab22f039764c0aec7ab025"
+}

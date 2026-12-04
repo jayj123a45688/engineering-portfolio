@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "tier": "easy",
+  "model": "synthetic",
+  "sample_id": "00502",
+  "boxes": [
+    {
+      "x1": 272,
+      "y1": 91,
+      "x2": 292,
+      "y2": 101,
+      "type": "spur",
+      "probability": 0.9999896462744269
+    },
+    {
+      "x1": 551,
+      "y1": 141,
+      "x2": 568,
+      "y2": 158,
+      "type": "copper",
+      "probability": 0.9999999999999793
+    },
+    {
+      "x1": 192,
+      "y1": 213,
+      "x2": 209,
+      "y2": 230,
+      "type": "pin-hole",
+      "probability": 0.9999999999824876
+    },
+    {
+      "x1": 561,
+      "y1": 236,
+      "x2": 582,
+      "y2": 246,
+      "type": "spur",
+      "probability": 0.9999976085314165
+    },
+    {
+      "x1": 355,
+      "y1": 241,
+      "x2": 366,
+      "y2": 256,
+      "type": "mousebite",
+      "probability": 0.9999999989894053
+    },
+    {
+      "x1": 242,
+      "y1": 381,
+      "x2": 263,
+      "y2": 392,
+      "type": "short",
+      "probability": 0.9999999998771716
+    },
+    {
+      "x1": 379,
+      "y1": 486,
+      "x2": 389,
+      "y2": 506,
+      "type": "spur",
+      "probability": 0.9999949648205534
+    },
+    {
+      "x1": 78,
+      "y1": 533,
+      "x2": 99,
+      "y2": 544,
+      "type": "short",
+      "probability": 0.9999999998728559
+    },
+    {
+      "x1": 505,
+      "y1": 572,
+      "x2": 515,
+      "y2": 583,
+      "type": "pin-hole",
+      "probability": 0.9999999999999791
+    }
+  ],
+  "width": 640,
+  "height": 640,
+  "verdict": "Fail",
+  "timings": {
+    "registration": 62.3000000002794,
+    "differencing": 125.89999999990687,
+    "classification": 2.2999999998137355,
+    "total": 190.5
+  },
+  "model_version": "pcb_defect_cnn-seed20261130-epoch22",
+  "pipeline_version": "inspection-v3a-1",
+  "dataset_version": "synthetic-pcb-easy-v2 + synthetic-pcb-realistic-v3",
+  "generated_by": "private pipeline",
+  "generated_at": "2026-12-04T11:28:12.898Z",
+  "source_commit": "d67ea41205cc058ec4ab22f039764c0aec7ab025"
+}

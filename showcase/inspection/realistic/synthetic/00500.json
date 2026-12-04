@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "tier": "realistic",
+  "model": "synthetic",
+  "sample_id": "00500",
+  "boxes": [
+    {
+      "x1": 380,
+      "y1": 53,
+      "x2": 391,
+      "y2": 73,
+      "type": "spur",
+      "probability": 0.9987406645748732
+    },
+    {
+      "x1": 132,
+      "y1": 530,
+      "x2": 152,
+      "y2": 540,
+      "type": "spur",
+      "probability": 0.9991838017769605
+    },
+    {
+      "x1": 533,
+      "y1": 555,
+      "x2": 548,
+      "y2": 567,
+      "type": "open",
+      "probability": 0.9998157483825333
+    }
+  ],
+  "width": 640,
+  "height": 640,
+  "verdict": "Fail",
+  "timings": {
+    "registration": 241.89999999990687,
+    "differencing": 124.5,
+    "classification": 1.2000000001862645,
+    "total": 367.60000000009313
+  },
+  "model_version": "pcb_defect_cnn-seed20261130-epoch22",
+  "pipeline_version": "inspection-v3a-1",
+  "dataset_version": "synthetic-pcb-easy-v2 + synthetic-pcb-realistic-v3",
+  "generated_by": "private pipeline",
+  "generated_at": "2026-12-04T11:28:18.675Z",
+  "source_commit": "d67ea41205cc058ec4ab22f039764c0aec7ab025"
+}

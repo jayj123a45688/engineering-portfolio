@@ -1,1 +1,0 @@
-var e=class{state;constructor(e){this.state=e>>>0}uniform(){this.state=this.state+0x6d2b79f5>>>0;let e=this.state;return e=Math.imul(e^e>>>15,e|1),e^=e+Math.imul(e^e>>>7,e|61),((e^e>>>14)>>>0)/4294967296}normal(){let e=Math.max(this.uniform(),1e-12),t=this.uniform();return Math.sqrt(-2*Math.log(e))*Math.cos(2*Math.PI*t)}};export{e as t};

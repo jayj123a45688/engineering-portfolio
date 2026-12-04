@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "tier": "deeppcb",
+  "model": "deeppcb-adapted",
+  "sample_id": "20085294",
+  "boxes": [
+    {
+      "x1": 141,
+      "y1": 423,
+      "x2": 190,
+      "y2": 468,
+      "type": "open",
+      "probability": 0.9993065426431037
+    },
+    {
+      "x1": 316,
+      "y1": 422,
+      "x2": 370,
+      "y2": 467,
+      "type": "open",
+      "probability": 0.9989220134051409
+    },
+    {
+      "x1": 395,
+      "y1": 426,
+      "x2": 439,
+      "y2": 466,
+      "type": "mousebite",
+      "probability": 0.8794201799902577
+    },
+    {
+      "x1": 74,
+      "y1": 432,
+      "x2": 116,
+      "y2": 483,
+      "type": "short",
+      "probability": 0.9991224118908126
+    },
+    {
+      "x1": 237,
+      "y1": 463,
+      "x2": 282,
+      "y2": 504,
+      "type": "spur",
+      "probability": 0.9988872846254707
+    },
+    {
+      "x1": 120,
+      "y1": 574,
+      "x2": 168,
+      "y2": 626,
+      "type": "copper",
+      "probability": 0.9993388746134252
+    },
+    {
+      "x1": 338,
+      "y1": 587,
+      "x2": 381,
+      "y2": 630,
+      "type": "mousebite",
+      "probability": 0.998289816633284
+    },
+    {
+      "x1": 496,
+      "y1": 598,
+      "x2": 545,
+      "y2": 640,
+      "type": "copper",
+      "probability": 0.9995742873339928
+    }
+  ],
+  "width": 640,
+  "height": 640,
+  "verdict": "Fail",
+  "timings": {
+    "registration": 92.5,
+    "differencing": 118,
+    "classification": 1.8999999999068677,
+    "total": 212.39999999990687
+  },
+  "model_version": "pcb_defect_cnn_deeppcb-sha256:4984c6c98044",
+  "pipeline_version": "inspection-v3a-1",
+  "dataset_version": "synthetic-pcb-easy-v2 + synthetic-pcb-realistic-v3 + DeepPCB trainval (fine-tune)",
+  "generated_by": "private pipeline",
+  "generated_at": "2026-12-04T11:28:26.207Z",
+  "source_commit": "d67ea41205cc058ec4ab22f039764c0aec7ab025"
+}

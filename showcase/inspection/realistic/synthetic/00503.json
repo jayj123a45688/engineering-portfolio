@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "tier": "realistic",
+  "model": "synthetic",
+  "sample_id": "00503",
+  "boxes": [
+    {
+      "x1": 212,
+      "y1": 92,
+      "x2": 222,
+      "y2": 107,
+      "type": "mousebite",
+      "probability": 0.9993406909272297
+    },
+    {
+      "x1": 423,
+      "y1": 113,
+      "x2": 438,
+      "y2": 127,
+      "type": "pin-hole",
+      "probability": 0.9998980977238608
+    },
+    {
+      "x1": 502,
+      "y1": 132,
+      "x2": 517,
+      "y2": 147,
+      "type": "pin-hole",
+      "probability": 0.9997743435059032
+    },
+    {
+      "x1": 429,
+      "y1": 211,
+      "x2": 446,
+      "y2": 219,
+      "type": "copper",
+      "probability": 0.9559373064508061
+    },
+    {
+      "x1": 96,
+      "y1": 232,
+      "x2": 120,
+      "y2": 243,
+      "type": "short",
+      "probability": 0.999765278075526
+    },
+    {
+      "x1": 531,
+      "y1": 271,
+      "x2": 542,
+      "y2": 291,
+      "type": "spur",
+      "probability": 0.9710486109620388
+    },
+    {
+      "x1": 95,
+      "y1": 377,
+      "x2": 119,
+      "y2": 388,
+      "type": "short",
+      "probability": 0.9996061329183905
+    },
+    {
+      "x1": 280,
+      "y1": 404,
+      "x2": 290,
+      "y2": 415,
+      "type": "pin-hole",
+      "probability": 0.9999916335928103
+    },
+    {
+      "x1": 378,
+      "y1": 512,
+      "x2": 389,
+      "y2": 533,
+      "type": "short",
+      "probability": 0.9999930020829934
+    },
+    {
+      "x1": 114,
+      "y1": 520,
+      "x2": 129,
+      "y2": 536,
+      "type": "open",
+      "probability": 0.9212420886719628
+    }
+  ],
+  "width": 640,
+  "height": 640,
+  "verdict": "Fail",
+  "timings": {
+    "registration": 236,
+    "differencing": 120.89999999990687,
+    "classification": 2.3000000002793968,
+    "total": 359.20000000018626
+  },
+  "model_version": "pcb_defect_cnn-seed20261130-epoch22",
+  "pipeline_version": "inspection-v3a-1",
+  "dataset_version": "synthetic-pcb-easy-v2 + synthetic-pcb-realistic-v3",
+  "generated_by": "private pipeline",
+  "generated_at": "2026-12-04T11:28:19.781Z",
+  "source_commit": "d67ea41205cc058ec4ab22f039764c0aec7ab025"
+}

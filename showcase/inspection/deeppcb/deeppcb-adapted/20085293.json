@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "tier": "deeppcb",
+  "model": "deeppcb-adapted",
+  "sample_id": "20085293",
+  "boxes": [
+    {
+      "x1": 279,
+      "y1": 137,
+      "x2": 322,
+      "y2": 181,
+      "type": "spur",
+      "probability": 0.9970942998067722
+    },
+    {
+      "x1": 151,
+      "y1": 146,
+      "x2": 207,
+      "y2": 190,
+      "type": "open",
+      "probability": 0.9930383871392773
+    },
+    {
+      "x1": 360,
+      "y1": 245,
+      "x2": 425,
+      "y2": 286,
+      "type": "short",
+      "probability": 0.981381142397389
+    },
+    {
+      "x1": 73,
+      "y1": 259,
+      "x2": 117,
+      "y2": 301,
+      "type": "pin-hole",
+      "probability": 0.9992220512400963
+    },
+    {
+      "x1": 65,
+      "y1": 417,
+      "x2": 110,
+      "y2": 482,
+      "type": "short",
+      "probability": 0.9897814974988907
+    },
+    {
+      "x1": 160,
+      "y1": 453,
+      "x2": 206,
+      "y2": 530,
+      "type": "short",
+      "probability": 0.9975259185067167
+    },
+    {
+      "x1": 235,
+      "y1": 493,
+      "x2": 278,
+      "y2": 534,
+      "type": "mousebite",
+      "probability": 0.9846960297826085
+    }
+  ],
+  "width": 640,
+  "height": 640,
+  "verdict": "Fail",
+  "timings": {
+    "registration": 95.79999999981374,
+    "differencing": 121.70000000018626,
+    "classification": 1.7999999998137355,
+    "total": 219.29999999981374
+  },
+  "model_version": "pcb_defect_cnn_deeppcb-sha256:4984c6c98044",
+  "pipeline_version": "inspection-v3a-1",
+  "dataset_version": "synthetic-pcb-easy-v2 + synthetic-pcb-realistic-v3 + DeepPCB trainval (fine-tune)",
+  "generated_by": "private pipeline",
+  "generated_at": "2026-12-04T11:28:25.745Z",
+  "source_commit": "d67ea41205cc058ec4ab22f039764c0aec7ab025"
+}
