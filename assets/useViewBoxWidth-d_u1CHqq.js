@@ -1,0 +1,1 @@
+import{K as e,Q as t}from"./index-CGhQxZtP.js";var n=t(e(),1);function r(e,t=640){let r=(0,n.useRef)(null),[i,a]=(0,n.useState)(t);return(0,n.useLayoutEffect)(()=>{let t=r.current;if(!t)return;let n=new ResizeObserver(([t])=>{let{width:n,height:r}=t.contentRect;n>0&&r>0&&a(Math.max(320,Math.round(e*n/r)))});return n.observe(t),()=>n.disconnect()},[e]),[r,i]}export{r as t};
