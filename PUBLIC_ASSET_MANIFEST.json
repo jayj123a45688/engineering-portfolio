@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "description": "Every file in this public build, checked against an allowlist and content rules before publication.",
- "file_count": 668,
+ "file_count": 683,
  "categories": {
   "build-evidence": 2,
   "presentation": 10,
-  "bundle": 38,
+  "bundle": 53,
   "recorded-result": 15,
   "third-party-runtime": 201,
   "page": 1,
@@ -27,15 +27,15 @@
    "category": "presentation"
   },
   {
-   "path": "assets/CasePage-CZmNye4e.js",
+   "path": "assets/CasePage-pJyBgaB5.js",
    "bytes": 2182,
-   "sha256": "928cddd398d1e8468aff8b731523f408e04cb61032a58a49e209553190220b75",
+   "sha256": "26ed5471d20e124ab1f936d338001f2d87bc995324cafd93c762f66f120f2257",
    "category": "bundle"
   },
   {
-   "path": "assets/DocumentsDemo-BDlr6r4T.js",
-   "bytes": 16538,
-   "sha256": "f8594c77963f50a8fb0c8dcc2198d4dd5c1c840fea7552cc1a1c38dfe3e341fd",
+   "path": "assets/DocumentsDemo-CFDMqxTH.js",
+   "bytes": 13859,
+   "sha256": "33395b0cd4c9eab5f7e88e317a9ae78df6e61e13df167452f73cd924f04d3b24",
    "category": "bundle"
   },
   {
@@ -45,15 +45,27 @@
    "category": "bundle"
   },
   {
+   "path": "assets/DocumentsHero-DnaIrbZd.js",
+   "bytes": 3138,
+   "sha256": "95a263e363409452d87ca8c4770d56230102b6b79cbb36d5a8326c7e1a5c4fda",
+   "category": "bundle"
+  },
+  {
    "path": "assets/DspDemo-77kMkRBt.css",
    "bytes": 11478,
    "sha256": "4b27479f1738657eaf9f7b17d15cd9a17dc6862db4eb765a2a0edd73fd6214b7",
    "category": "bundle"
   },
   {
-   "path": "assets/DspDemo-Cv9NQtn1.js",
-   "bytes": 46122,
-   "sha256": "2a6aab3c14cffe1061db198b75e527a9e0dba0ccb5968c9b2bb3525d0bd65000",
+   "path": "assets/DspDemo-DjqR0g5k.js",
+   "bytes": 46121,
+   "sha256": "59cf2ad1593871f9fa92923ad8eece9ef6a7c4f739c1d6b7f47698a2036eae3e",
+   "category": "bundle"
+  },
+  {
+   "path": "assets/DspHero-aiwVgfB-.js",
+   "bytes": 1695,
+   "sha256": "195e4eab2b68f735f71457887f1a480a6e4f74975b312e057b1590b39b659a27",
    "category": "bundle"
   },
   {
@@ -63,45 +75,57 @@
    "category": "bundle"
   },
   {
-   "path": "assets/InspectionDemo-DaIJoE0M.js",
-   "bytes": 58672,
-   "sha256": "4a3e0cf08d5ec38cf1becee6008ca53c5618a051135b3d09aa5332e0079fa263",
+   "path": "assets/InspectionDemo-DaRsA3tW.js",
+   "bytes": 32191,
+   "sha256": "c365ee6cdc69e901aefa17a100ebfa546c1ed71e3ff0d1f6281ee44dda6852c2",
    "category": "bundle"
   },
   {
-   "path": "assets/OpticsDemo-BzfMhBbH.js",
-   "bytes": 26771,
-   "sha256": "c31e40ed8b5560377afba648f52823ca5094795898fc06219cf95bea24bd29dd",
+   "path": "assets/InspectionHero-q-H_IdkU.js",
+   "bytes": 1974,
+   "sha256": "12ded9b3248d53d9ee05fc3e0a330ec65c5a886d8bd704a5ae312d0fcb00a71a",
    "category": "bundle"
   },
   {
-   "path": "assets/OpticsDemo-Cmm1C1fV.css",
-   "bytes": 2935,
-   "sha256": "b2662c01f6af9cd3339f05c7116db7e404523251edc48569bf26d917887b0617",
+   "path": "assets/OpticsDemo-DLPUJ_tp.js",
+   "bytes": 21726,
+   "sha256": "d560b2db44da5d9711fef81ff11588611c5731b2c9f3a5b4a746b48585898a55",
    "category": "bundle"
   },
   {
-   "path": "assets/OrbitControls-Dn3uPs-4.js",
+   "path": "assets/OpticsHero-Zb6jrEmw.js",
+   "bytes": 759,
+   "sha256": "bc0cb3e2fbfc70b405b15419df6363c1c26b0e40eb7e4fd1e88916a32241297f",
+   "category": "bundle"
+  },
+  {
+   "path": "assets/OrbitControls-DskROxhL.js",
    "bytes": 932875,
-   "sha256": "df667029600e82cdec62c3ccaad1c9797d4ee2db87a10ab0e61a231d8dc5c26a",
+   "sha256": "9c29e1b2b4b7d11716465cd46a1e7f8569015dff75d73b6e43434a30680c59dd",
    "category": "bundle"
   },
   {
-   "path": "assets/Present-Cgmmu11Z.js",
+   "path": "assets/Present-Bn_QZxsM.js",
    "bytes": 3698,
-   "sha256": "f8358848f62fff8999e0c112c32db49046e4e2ef7e38ce739ef4c82172c0b993",
+   "sha256": "627c4bb8e864225a3b8f775e0d46247d7a9a8d852051e1dcfa7a782a8cba4dbe",
    "category": "bundle"
   },
   {
-   "path": "assets/RadiationDemo-1D-FZwZR.js",
-   "bytes": 44718,
-   "sha256": "bebdbc4d07d1dba8139af6fce078d5641b176b48a830f9f584facd74e39d8144",
+   "path": "assets/RadiationDemo-CZsK0TF8.js",
+   "bytes": 32206,
+   "sha256": "8f6290e0adcdc91b88d3a345e668affb7ec5ca81bc995660f390707e026b901a",
    "category": "bundle"
   },
   {
-   "path": "assets/RadiationDemo-J3rch3g4.css",
-   "bytes": 3134,
-   "sha256": "34c6ce9cbad60b7a6e815a281125fbc93ac31a40041c23356fcb022197b071e9",
+   "path": "assets/RadiationHero-TPlp6zYG.js",
+   "bytes": 1076,
+   "sha256": "5d37fef3d225e4e4ecc6af22e110e149a503eb51bb89d51eba07010d8bc4a09f",
+   "category": "bundle"
+  },
+  {
+   "path": "assets/Statistics-BTCBMgP2.js",
+   "bytes": 26641,
+   "sha256": "7bfbaf8dfcd0f73be550fdaca93d0819ce58e7d373b10dc75e9d712411917ad4",
    "category": "bundle"
   },
   {
@@ -111,21 +135,27 @@
    "category": "bundle"
   },
   {
-   "path": "assets/TwinDemo-n0NKlAGP.js",
-   "bytes": 31426,
-   "sha256": "277a1f9b054e767f44249fbc0ea29ccebb13024e9e52dc798552226ac37279dd",
+   "path": "assets/TwinDemo-_hy9WYzv.js",
+   "bytes": 21664,
+   "sha256": "5647db6f95483ae2acbf32ca2f9e12f0f1c335a52ca72b3dd7a3c45a363bf389",
    "category": "bundle"
   },
   {
-   "path": "assets/TwinScene-CKGAdpDo.js",
+   "path": "assets/TwinHero-DC7l-z5Z.js",
+   "bytes": 2314,
+   "sha256": "2c23a0f49cef9902d2540d01e51c30701b6fd98e7ad089955cc7163fc8d5dfaa",
+   "category": "bundle"
+  },
+  {
+   "path": "assets/TwinScene-BtZnxn93.js",
    "bytes": 3922,
-   "sha256": "70f6e86135657d1653caf4628fab12902c47cd86c91896311c28fe6ce03eff67",
+   "sha256": "9dfa32542833bde3ec81085aaff39b42b100acf4f8bb99ff9f5b0ccb9749175a",
    "category": "bundle"
   },
   {
-   "path": "assets/WorkflowDemo-CchIague.js",
-   "bytes": 298949,
-   "sha256": "b59d341992f32ed08866d52ca428241cbda501618e6e97f06929c0da237fe88d",
+   "path": "assets/WorkflowDemo-BBLFonWm.js",
+   "bytes": 266746,
+   "sha256": "ba87b6d03271be501b4b5466333d40f41df7e7ce0465630b01fabdef70b664b3",
    "category": "bundle"
   },
   {
@@ -135,39 +165,57 @@
    "category": "bundle"
   },
   {
-   "path": "assets/charts-l5l22ok8.js",
+   "path": "assets/WorkflowHero-CfkwxMCn.js",
+   "bytes": 2285,
+   "sha256": "be5ee2144349b264d100286db7c912a5512a23d582595c1a6c39d92be048a80b",
+   "category": "bundle"
+  },
+  {
+   "path": "assets/browser-yUgOB-bB.js",
+   "bytes": 471539,
+   "sha256": "65a1a832fe12eb1924135295d490d502d40a8b722ddde05cb3f0ba3fcc8277c5",
+   "category": "bundle"
+  },
+  {
+   "path": "assets/charts-unCMJa-a.js",
    "bytes": 64186,
-   "sha256": "6d5c406eafe467fc19c3be03437c492909dbfc87531e4130340811599a24f11e",
+   "sha256": "f4ce632fba06c258b75a655ad5816a31708bd9d55b667d884f34a283ce4f15b7",
    "category": "bundle"
   },
   {
-   "path": "assets/exporters-FW9JdeVz.js",
-   "bytes": 474094,
-   "sha256": "9b27d675ef7d432ac94bcaa55f1d5fb0dcab50292ba0020b9621ae85596b0c44",
+   "path": "assets/checks-BKs_kQpf.js",
+   "bytes": 2792,
+   "sha256": "bba5ab5a7d0a73fc0abc6e142be82425a7e3d5bc6130dc0a70b7245ef8a1bd72",
    "category": "bundle"
   },
   {
-   "path": "assets/index-0gpPzkES.css",
-   "bytes": 46019,
-   "sha256": "09c41d82d6123bb5473cc3524bc9765b141f2da86b54d1e10ae807937ccbf36e",
+   "path": "assets/exporters-D6LiorhO.js",
+   "bytes": 2567,
+   "sha256": "2084e63ce35ffc5483f4d83e42e8468edfde6155fbbf680824defa89d5fe85e7",
    "category": "bundle"
   },
   {
-   "path": "assets/index-CE2X-Fx-.js",
-   "bytes": 575481,
-   "sha256": "7d0b181b5b80076bff6236b33212c988c597f2214dc559e9e40f258be6346fdc",
+   "path": "assets/index-B8ba_vd1.js",
+   "bytes": 593388,
+   "sha256": "94acd67ca7f28220b4bc1384baf0ba48c5b64ce09780ef9ee74ea46ca3ef74d3",
    "category": "bundle"
   },
   {
-   "path": "assets/install-h6wk68xF.js",
+   "path": "assets/index-LId9OhBV.css",
+   "bytes": 49023,
+   "sha256": "bf8cb134d9aa2aac3140897531ef128467c26769a70dc68f0e5053d41f33ff2f",
+   "category": "bundle"
+  },
+  {
+   "path": "assets/install-jNMXmNv8.js",
    "bytes": 43525,
-   "sha256": "1688479bb32870e05a1532cec4f01afba603ed467c79e8eeefd53c05f4a2dccb",
+   "sha256": "720b1c9bfeca5c8953b3da8a05cbe4a914fe5f26fb8db4c8fca3f1e87cf38697",
    "category": "bundle"
   },
   {
-   "path": "assets/installCanvasRenderer-CGJcU49U.js",
+   "path": "assets/installCanvasRenderer-D7FIYZsU.js",
    "bytes": 470592,
-   "sha256": "14f0086156d37e03cad0bfbb44eacd20288c5a2fa3158a08fee0159c57b7bc0e",
+   "sha256": "d40e4fa6cb84f8c87873bdd6bcc8e5b23c3db15f71efd89c88cbd27f17ee90a8",
    "category": "bundle"
   },
   {
@@ -240,6 +288,48 @@
    "path": "assets/jetbrains-mono-vietnamese-wght-normal-Bt-aOZkq.woff2",
    "bytes": 7504,
    "sha256": "2288795da89dd97e648954b96e22b4501bd85dfc453264460b252f888b582ca2",
+   "category": "bundle"
+  },
+  {
+   "path": "assets/optics-B3P4_o21.js",
+   "bytes": 5220,
+   "sha256": "d6e23b81df222e0ca275476d5a9be7556f42235a8e16a85d31331939c0b97475",
+   "category": "bundle"
+  },
+  {
+   "path": "assets/optics-Cmm1C1fV.css",
+   "bytes": 2935,
+   "sha256": "b2662c01f6af9cd3339f05c7116db7e404523251edc48569bf26d917887b0617",
+   "category": "bundle"
+  },
+  {
+   "path": "assets/process-DSyZj00R.css",
+   "bytes": 2110,
+   "sha256": "fe78badcbad534251a84728788b957a3e2c085ed9c872ae0e82eb11713c44baa",
+   "category": "bundle"
+  },
+  {
+   "path": "assets/radiation-C4aUOcUp.js",
+   "bytes": 12834,
+   "sha256": "14d2cd99b2b8348f2fc07dcd9beefbb14f3c4cb4eb9707b494e59c5a0d7c73ac",
+   "category": "bundle"
+  },
+  {
+   "path": "assets/radiation-J3rch3g4.css",
+   "bytes": 3134,
+   "sha256": "34c6ce9cbad60b7a6e815a281125fbc93ac31a40041c23356fcb022197b071e9",
+   "category": "bundle"
+  },
+  {
+   "path": "assets/samples-BtUPU8FY.js",
+   "bytes": 32300,
+   "sha256": "ca71bdbdd1b09cb079f9b2406a85546b4a917548cef0b24a23c9859a093c0f7d",
+   "category": "bundle"
+  },
+  {
+   "path": "assets/simulator-D1nJIGI4.js",
+   "bytes": 16035,
+   "sha256": "d8d6450f42fcdcae219035cbe659eab3c9e3b160f7e154670c4ae9447450a8f4",
    "category": "bundle"
   },
   {
@@ -323,7 +413,7 @@
   {
    "path": "build-manifest.json",
    "bytes": 59617,
-   "sha256": "5ca3591cccf106a62945d6426d17d6fd47dafe2321f372b508531554c280a0c3",
+   "sha256": "6be8b2d0084831d86df2d99a04f704b369b6f98e686ebb29ac7e449e39548080",
    "category": "build-evidence"
   },
   {
@@ -1547,7 +1637,7 @@
   {
    "path": "index.html",
    "bytes": 1934,
-   "sha256": "6dd62123edfc6a5b31f4ecec589ef99dad9b107b32956b62b4373a8b2708ff81",
+   "sha256": "0e025cb1151662a7d75c49944798608dc7ef0b544feca3879d202a7fafa7c60a",
    "category": "page"
   },
   {
