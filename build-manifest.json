@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "source_commit": "d20e4b3dbbfa1275e79b1e02edb0ccb5c4e1301c",
+ "source_commit": "7299dae106cdf74ac4e9113f461f80cf766beafc",
  "source_tree_clean": true,
- "built_at": "2026-12-04T12:07:19.608Z",
+ "built_at": "2026-12-06T00:03:28.134Z",
  "node": "v24.14.1",
  "dependencies": {
   "@fontsource-variable/inter": "5.3.0",
@@ -19,109 +19,1670 @@
   "tesseract.js": "7.0.0",
   "three": "0.187.0"
  },
- "models": [
-  {
-   "file": "models/pcb_defect_cnn.onnx",
-   "sha256": "d40a430578c5a02672db3f5c3dc4c2f202b8479ebd1f5de2c127a106f20b813a"
-  },
-  {
-   "file": "models/pcb_defect_cnn_deeppcb.onnx",
-   "sha256": "4984c6c980444299d12f5a29bfe29bceb79f61b7a3f3225aeeea9fc5772be09f"
-  }
- ],
- "benchmarks": [
+ "data_files": [
   {
    "file": "benchmarks/digital-twin.json",
-   "sha256": "509d8b0229d89ed57fbb121e3fa54a01e121ba0b82896746078f75c9d43bb90b",
-   "timestamp": "2026-11-30T03:08:01.410Z",
-   "producing_commit": null,
-   "dataset": null,
-   "seeds": null
+   "sha256": "509d8b0229d89ed57fbb121e3fa54a01e121ba0b82896746078f75c9d43bb90b"
   },
   {
    "file": "benchmarks/documents.json",
-   "sha256": "26c72cb3c37ecc9dee1b9020a966c695f0b1721bcf292a46d3838ba6f1f2c186",
-   "timestamp": "2026-11-30T02:54:44.768Z",
-   "producing_commit": null,
-   "dataset": null,
-   "seeds": {
-    "dev": 4204,
-    "heldout": 20261130,
-    "previous_heldout": 9918
-   }
+   "sha256": "26c72cb3c37ecc9dee1b9020a966c695f0b1721bcf292a46d3838ba6f1f2c186"
   },
   {
    "file": "benchmarks/dsp.json",
-   "sha256": "06abf17e7b2fa94c24a4b0d203b03d1a27206d15474bbce2c6eeec6e98cc22e8",
-   "timestamp": "2026-12-03T03:03:05.071Z",
-   "producing_commit": null,
-   "dataset": null,
-   "seeds": null
+   "sha256": "02108223798d3a29a0045c9d9f71c039b1aa8a082dc145dd7f62fe7e79844d5e"
   },
   {
    "file": "benchmarks/inspection-deeppcb-adapted.json",
-   "sha256": "ffa80015ec2a7ecb218f196f1ffe667b361b9a8ec3647a7c879efeff7a4cae42",
-   "timestamp": "2026-12-03T06:05:30.327065+00:00",
-   "producing_commit": "684f629004f077b40bbdcd9df2b3fdd19962f77b",
-   "dataset": {
-    "name": "DeepPCB",
-    "commit": "08e98c4db5922613fb97176eb3d6497d48260cb1"
-   },
-   "seeds": null
+   "sha256": "497c67f87303d30f68f05990ee9751d5878b5d9f9a1dbe784945c81770017a21"
   },
   {
    "file": "benchmarks/inspection-deeppcb-analysis.json",
-   "sha256": "95892ac1f291cc98d22e5d3912c6398b9d044831126f9b6903234e5b1e33ed70",
-   "timestamp": "2026-12-03T05:43:49.530079+00:00",
-   "producing_commit": "9c19e7f8080e5874573a91c092ea5d513ce2a5f4",
-   "dataset": {
-    "name": "DeepPCB",
-    "commit": "08e98c4db5922613fb97176eb3d6497d48260cb1"
-   },
-   "seeds": null
+   "sha256": "198cf1ad771ef1baf5265e0e0b914ea99472abd7e14198195cf992f7dfea2e60"
   },
   {
    "file": "benchmarks/inspection-deeppcb.json",
-   "sha256": "03355c6aff2e9d397823d8c15b4c7678e34f0117fe44f5f3f0234b0be2a9a8db",
-   "timestamp": "2026-12-03T04:25:51.472965+00:00",
-   "producing_commit": "8457c7b3ae5fd66762d4025a70b2bf97f60480d3",
-   "dataset": {
-    "name": "DeepPCB",
-    "commit": "08e98c4db5922613fb97176eb3d6497d48260cb1"
-   },
-   "seeds": null
+   "sha256": "b6ce6da14b3bf768148b60d7b3ebcbf34ca735abedee630649b2bab905cef605"
   },
   {
    "file": "benchmarks/inspection.json",
-   "sha256": "a855e74e22194c31cba02c41bb46d2f1b6ee3bea5f37aef66afd3111ac35dcce",
-   "timestamp": null,
-   "producing_commit": null,
-   "dataset": null,
-   "seeds": null
+   "sha256": "14e02cb513387699273febe08de27f9cb83ba04c0bb09219aa1a23255ac6abe2"
   },
   {
    "file": "benchmarks/optics.json",
-   "sha256": "aa62ce01e569a6a39d2138395b3211ddeb858d9916432646b7a604a61074db62",
-   "timestamp": "2026-12-01T06:47:27.896Z",
-   "producing_commit": null,
-   "dataset": null,
-   "seeds": null
+   "sha256": "aa62ce01e569a6a39d2138395b3211ddeb858d9916432646b7a604a61074db62"
   },
   {
    "file": "benchmarks/radiation.json",
-   "sha256": "a3d750b5a18a369eb0b94967a799950f671ce07cd633fef094602839d3dcb8cf",
-   "timestamp": "2026-12-01T11:28:07.611Z",
-   "producing_commit": null,
-   "dataset": null,
-   "seeds": null
+   "sha256": "a3d750b5a18a369eb0b94967a799950f671ce07cd633fef094602839d3dcb8cf"
+  },
+  {
+   "file": "benchmarks/summaries.json",
+   "sha256": "95be812eb770aa2ec25c3ddb9deea10820287400007f3e77419d1f53ee032f2e"
   },
   {
    "file": "benchmarks/workflow.json",
-   "sha256": "7db0aa72844a2e43db9b93b864a9e4151cd02d0e7daaf94e0ac30a12743eac81",
-   "timestamp": "2026-11-30T03:25:00.677Z",
-   "producing_commit": null,
-   "dataset": null,
-   "seeds": null
+   "sha256": "7db0aa72844a2e43db9b93b864a9e4151cd02d0e7daaf94e0ac30a12743eac81"
+  },
+  {
+   "file": "dsp/hardware_results.json",
+   "sha256": "9b19945a244725022fc7332e121d12f8a66a997f5f84c64c782d60368a6d045e"
+  },
+  {
+   "file": "dsp/radiant/fir_uart_map_summary.txt",
+   "sha256": "fad775e19e9b359bc126ea61cd62ed98651982e800f2bddcce495f2e6975d460"
+  },
+  {
+   "file": "dsp/radiant/fir_uart_timing_summary.txt",
+   "sha256": "f200ffb1275c1d5f9a0f7117fbb7d5663de89114c18bdf51c6244246b6c283ec"
+  },
+  {
+   "file": "dsp/rtl_results.json",
+   "sha256": "f8d9c8bd28dc58dfd9de10e8530cef4d1ac988ba3f47da6b9f590d479ab7537e"
+  },
+  {
+   "file": "samples/docs/dev/case-A-coa-scan.png",
+   "sha256": "e05d304f142d9b13a7a40147454c7f510e567de73f7824115281ad48ef73e1ef"
+  },
+  {
+   "file": "samples/docs/dev/case-A-coa-scan.truth.json",
+   "sha256": "ba4351a363831a47fb0b879e0200c3c261618997273695afeb9ddae496054036"
+  },
+  {
+   "file": "samples/docs/dev/case-A-coa.pdf",
+   "sha256": "2f078f27bd2ad0148c911e01d0d596c6fcd20d6897d59f6c0293b38d6289ff25"
+  },
+  {
+   "file": "samples/docs/dev/case-A-coa.truth.json",
+   "sha256": "ba4351a363831a47fb0b879e0200c3c261618997273695afeb9ddae496054036"
+  },
+  {
+   "file": "samples/docs/dev/case-A-invoice-scan.png",
+   "sha256": "8f407947ec1126b2ee1b8012e46ea8e8a11d6e34052375312ab68aebc2545eb6"
+  },
+  {
+   "file": "samples/docs/dev/case-A-invoice-scan.truth.json",
+   "sha256": "b08dd10b09eae78d0702bae07484dd1d3055ea1ad547642273154290e84db30b"
+  },
+  {
+   "file": "samples/docs/dev/case-A-invoice.pdf",
+   "sha256": "d310cd2107805f0f600adb7934b859f2a6b6884dd62bf8bd32cbf08d57688c22"
+  },
+  {
+   "file": "samples/docs/dev/case-A-invoice.truth.json",
+   "sha256": "b08dd10b09eae78d0702bae07484dd1d3055ea1ad547642273154290e84db30b"
+  },
+  {
+   "file": "samples/docs/dev/case-A-po.pdf",
+   "sha256": "53219b7f9959e17df399598281abd25c4ecd5a0f7475b945a06f29d9362e3646"
+  },
+  {
+   "file": "samples/docs/dev/case-A-po.truth.json",
+   "sha256": "2daa557b4d75291112378657eb7034583e4a0dd00af42b6062de610f6cbd20e4"
+  },
+  {
+   "file": "samples/docs/dev/case-A-sds.pdf",
+   "sha256": "331903741cb57d0821a4e2be5bfaa59a09fa20d1a42195c085d73e1833ca0188"
+  },
+  {
+   "file": "samples/docs/dev/case-A-sds.truth.json",
+   "sha256": "9d571e6aa821282c0bcb947c52309bf9b716b250b5f4809f71da4fbd7a3b23c6"
+  },
+  {
+   "file": "samples/docs/dev/case-A-spec.pdf",
+   "sha256": "5b441e90e0baae71f8a5c63db7a196fe95a4566417090e4e7da3d84935e49ee0"
+  },
+  {
+   "file": "samples/docs/dev/case-A-spec.truth.json",
+   "sha256": "62f57ddcd7426d68e11e7f56fd2b5e2e8a189d13f6b5a97989cb099f6415bef7"
+  },
+  {
+   "file": "samples/docs/dev/case-A-test_report.pdf",
+   "sha256": "2546ca7a3687ab48c109bd4abb3667cae9f79fe61856f9307e7452fe11fc29b1"
+  },
+  {
+   "file": "samples/docs/dev/case-A-test_report.truth.json",
+   "sha256": "b833da36f18bf5eca14e3b99c59df8b1b0bcc24e067f8c5c6e1d8ea7c3e46efc"
+  },
+  {
+   "file": "samples/docs/dev/case-B-coa.pdf",
+   "sha256": "015e5b81f8d750ecfecd0c4adb03a26a711920e07539dd546352cdd5881f9cf1"
+  },
+  {
+   "file": "samples/docs/dev/case-B-coa.truth.json",
+   "sha256": "48b151bcdc9302ebc6ecf0de802d8e6c220f21b88415783c97d35e75f2601ff2"
+  },
+  {
+   "file": "samples/docs/dev/case-B-invoice.pdf",
+   "sha256": "4e1afd1786ae613b28a85fe7453b76b9c393a624798edaba25b777ddc487794a"
+  },
+  {
+   "file": "samples/docs/dev/case-B-invoice.truth.json",
+   "sha256": "bc147b4ee033b20b2ec4ddf3492f1cc91f72844eedd075ceb76dddfa99fb3c85"
+  },
+  {
+   "file": "samples/docs/dev/case-B-po.pdf",
+   "sha256": "88ee0887220d0b4697dfe07688bd39f1fd7dee3dad6e2cd3799c64ecce236df8"
+  },
+  {
+   "file": "samples/docs/dev/case-B-po.truth.json",
+   "sha256": "ad1fd6b84a7f6e4aef17a132898c67d410220c3d699f2ceec6c1f9d9d867a8df"
+  },
+  {
+   "file": "samples/docs/dev/case-B-sds.pdf",
+   "sha256": "331903741cb57d0821a4e2be5bfaa59a09fa20d1a42195c085d73e1833ca0188"
+  },
+  {
+   "file": "samples/docs/dev/case-B-sds.truth.json",
+   "sha256": "9d571e6aa821282c0bcb947c52309bf9b716b250b5f4809f71da4fbd7a3b23c6"
+  },
+  {
+   "file": "samples/docs/dev/case-B-spec.pdf",
+   "sha256": "9f78d3968eb020a2d2a8f62a955405818d787c26f3aa61d30dc2dafbd8b9c961"
+  },
+  {
+   "file": "samples/docs/dev/case-B-spec.truth.json",
+   "sha256": "9c12482135d3b9baa2b7827bb75434fa59e6f210fa4fb8e690cd4fdf25544c84"
+  },
+  {
+   "file": "samples/docs/dev/case-B-test_report.pdf",
+   "sha256": "858d943050e5f414d59bf54561d92a67b6abe83e5edb01d7f37234903c68186e"
+  },
+  {
+   "file": "samples/docs/dev/case-B-test_report.truth.json",
+   "sha256": "c218e6aa71b3243ae5070186b80386c1b977343b597449b5292f44363efcb9c2"
+  },
+  {
+   "file": "samples/docs/dev/case-D1-coa.pdf",
+   "sha256": "3c226212a916310a462ebbe4df815e6d78b41875ea7f01c2a3b93cc40e5bfa24"
+  },
+  {
+   "file": "samples/docs/dev/case-D1-coa.truth.json",
+   "sha256": "b3a6b0adf876bb801e6f3796a2365463c5a0a389620c2eb851b4dd496fd794de"
+  },
+  {
+   "file": "samples/docs/dev/case-D1-invoice.pdf",
+   "sha256": "e5957a5b04bc474a7c48235c66b7074fb998bce1f2d71ade3b23d860825538b4"
+  },
+  {
+   "file": "samples/docs/dev/case-D1-invoice.truth.json",
+   "sha256": "5637a906ae759f6d353f29d29b3d97a6aee23ad35ad1472d48b8cd2a2d368504"
+  },
+  {
+   "file": "samples/docs/dev/case-D1-po.pdf",
+   "sha256": "6ef7e80ac3eb5c4d543ed02f5953ddb69ec4bebbf6bbe45446910b0d02e69cec"
+  },
+  {
+   "file": "samples/docs/dev/case-D1-po.truth.json",
+   "sha256": "59aa5e9a03ac3d72602545a949718ff0cabe991a3de6ad347c6c1d1047eeb5f8"
+  },
+  {
+   "file": "samples/docs/dev/case-D1-sds.pdf",
+   "sha256": "c87848873316f365773f676bf5581200df4281f4fe85caf2a4ca2a93d21ea954"
+  },
+  {
+   "file": "samples/docs/dev/case-D1-sds.truth.json",
+   "sha256": "038ff4cd79a0d966579bbd7096b6e041e083ae361457fd41b2859a7818fda558"
+  },
+  {
+   "file": "samples/docs/dev/case-D1-spec.pdf",
+   "sha256": "d25795d5f64ec1b395e91201860947b3e8955952f9b11f01bed90c1700dbb5dc"
+  },
+  {
+   "file": "samples/docs/dev/case-D1-spec.truth.json",
+   "sha256": "1154961083c2e67e0e775d8c84825436e44c9b005d34f2e1bad359558b244b77"
+  },
+  {
+   "file": "samples/docs/dev/case-D1-test_report.pdf",
+   "sha256": "f6d7f21d64440afc7f43892aaebf0a7c2c5ad67b7a1dbe97839c7690d86ad202"
+  },
+  {
+   "file": "samples/docs/dev/case-D1-test_report.truth.json",
+   "sha256": "d1afc26ac615d0b80c1e4f499661e2c92b4581f3ab4f4367bc7a7604de52a7c1"
+  },
+  {
+   "file": "samples/docs/dev/case-D2-coa.pdf",
+   "sha256": "787f44b97810e9aecf8c3d58c5a3b12af9c8f58ba5dfdaa21c180c2a3ecaa57f"
+  },
+  {
+   "file": "samples/docs/dev/case-D2-coa.truth.json",
+   "sha256": "2ed1cc8bd58dccecdbc826ed7aaa15290a3d421e0a3d19cb0da31181fede4b2e"
+  },
+  {
+   "file": "samples/docs/dev/case-D2-invoice.pdf",
+   "sha256": "0e90b1b6143ec92da44ed7154ee30b8efefb42ceec49df2e14e386bc050e6ee4"
+  },
+  {
+   "file": "samples/docs/dev/case-D2-invoice.truth.json",
+   "sha256": "0db0ffc3da7eb5c967cc6016307c07d3e7d9bf04689d61939566026a68a0cdc4"
+  },
+  {
+   "file": "samples/docs/dev/case-D2-po.pdf",
+   "sha256": "15ed865c114095b6d5baefaeb4507f323ba3e9689024b8fe744735e3095810e6"
+  },
+  {
+   "file": "samples/docs/dev/case-D2-po.truth.json",
+   "sha256": "fcb246d2e2796be015b4ae8464c637c5a3fe3b792d57e31c4bf87caccda7a6cb"
+  },
+  {
+   "file": "samples/docs/dev/case-D2-sds.pdf",
+   "sha256": "4c56f5148ec665cf246822fe78e7a725c0c0bd6d2395863a6b00e7623feec3d8"
+  },
+  {
+   "file": "samples/docs/dev/case-D2-sds.truth.json",
+   "sha256": "b9c3b128717f44826990772ccaf98c0cdf15935012bc22e370e30338da6f98e1"
+  },
+  {
+   "file": "samples/docs/dev/case-D2-spec.pdf",
+   "sha256": "8a2e91ed9bf9cef1ca63adf325b40b7fc5e14518d4f55d95617713391b50230a"
+  },
+  {
+   "file": "samples/docs/dev/case-D2-spec.truth.json",
+   "sha256": "a6f9e2c8c40528e2538c07a8a3bc44f4570c99a999e99b642750026092136717"
+  },
+  {
+   "file": "samples/docs/dev/case-D2-test_report.pdf",
+   "sha256": "b654f578bbcb3de70afcb6cb0a13a2a73094a7ba0ad65b128a6c204440283814"
+  },
+  {
+   "file": "samples/docs/dev/case-D2-test_report.truth.json",
+   "sha256": "c4c935b65f578ef29373d6bb7c3103106b7f80a1e282bb219cc3d581119b0cb8"
+  },
+  {
+   "file": "samples/docs/dev/case-D3-coa.pdf",
+   "sha256": "b86014afc4363e31b54ff7ed69308ed8b4734ecdaa03f889dffcde31d1cf39cc"
+  },
+  {
+   "file": "samples/docs/dev/case-D3-coa.truth.json",
+   "sha256": "7258494db2057e0e59d88e8501cbbad0deed096ffe54ef0463565a8923929e8f"
+  },
+  {
+   "file": "samples/docs/dev/case-D3-invoice.pdf",
+   "sha256": "a79bc1d086b50592d5f93e290ada859f92497f45589da5961c1c4829033a287c"
+  },
+  {
+   "file": "samples/docs/dev/case-D3-invoice.truth.json",
+   "sha256": "15b527ce8722e0aa4def076cb16645d0a2518a184f1240d910e72e70a8d5b877"
+  },
+  {
+   "file": "samples/docs/dev/case-D3-po.pdf",
+   "sha256": "9c93e375d1aa72230c5d56343ee35e726793e895842f3bc3264216625f56c724"
+  },
+  {
+   "file": "samples/docs/dev/case-D3-po.truth.json",
+   "sha256": "8176db8a94291347d9b5fa88c956cc62b7654bf51b8f356152f05b56211ad824"
+  },
+  {
+   "file": "samples/docs/dev/case-D3-sds.pdf",
+   "sha256": "22ab54be82b7a06dfafcd905e04cef68ac053caaed5cfdd69b363434bb9de084"
+  },
+  {
+   "file": "samples/docs/dev/case-D3-sds.truth.json",
+   "sha256": "bcf5de75bdc3cf7704c4b3e015687df4ef2d1bd1fc236b680fe963132a76c887"
+  },
+  {
+   "file": "samples/docs/dev/case-D3-spec.pdf",
+   "sha256": "85f9666de39ddd809b36a2489cedf63887115c18decb0e60271fbcdef5abaaa0"
+  },
+  {
+   "file": "samples/docs/dev/case-D3-spec.truth.json",
+   "sha256": "b250b1f1602c44619dd6bd8395a6ee7799e71947026e2b6610ca4626f18186d1"
+  },
+  {
+   "file": "samples/docs/dev/case-D3-test_report.pdf",
+   "sha256": "505f556b9b4219346265efca60497a15b421ca4ef5746e724f136fb34cae96e6"
+  },
+  {
+   "file": "samples/docs/dev/case-D3-test_report.truth.json",
+   "sha256": "ac6fd0dd2c0d67e8bd8c3cbe5a20a71c8a69d27387f9f863f0bf824b65f2f4ce"
+  },
+  {
+   "file": "samples/docs/dev/index.json",
+   "sha256": "8b3acf0f1558168041051c0b370f88718677d35201c69a366b18f584d26587b7"
+  },
+  {
+   "file": "samples/docs/dev/S/case-S-coa.pdf",
+   "sha256": "f9d93a19d38458f7ea06198df0adb86f7eb2c02283515ed0f43467e4e64f9382"
+  },
+  {
+   "file": "samples/docs/dev/S/case-S-coa.truth.json",
+   "sha256": "ae41efab000979b73d449d7d46c672964ee2056d2f4b4a65ad3e906a4b25c9a5"
+  },
+  {
+   "file": "samples/docs/dev/S/case-S-invoice.pdf",
+   "sha256": "7af1ac01e07cb30cf43f69a8a709969afbb1f85127a78df829a5ab74baf9261a"
+  },
+  {
+   "file": "samples/docs/dev/S/case-S-invoice.truth.json",
+   "sha256": "d0e973dac98a5703f0a2a0400bcd8821d2732ed2cfed8b8d7750bf91d8758397"
+  },
+  {
+   "file": "samples/docs/dev/S/case-S-po.pdf",
+   "sha256": "da0f6266e64c628730a8008c217b40022d69b38743112ffd93d50eda39443b54"
+  },
+  {
+   "file": "samples/docs/dev/S/case-S-po.truth.json",
+   "sha256": "92c3cfe55ba00cfa2371548a29aad11524b73a7d370f884ed4cd163de4640cec"
+  },
+  {
+   "file": "samples/docs/dev/S/case-S-spec.pdf",
+   "sha256": "b937161efd2e143c1b1a472e45c90a2109632a1831c76d8c9d2f842bbcbb8def"
+  },
+  {
+   "file": "samples/docs/dev/S/case-S-spec.truth.json",
+   "sha256": "08b5b1109e42cc1489e7b1bfc369c384c3a80d2bc7662c6ec503bcbe0c31467c"
+  },
+  {
+   "file": "samples/docs/dev/S/expected.json",
+   "sha256": "1fc1a512710aa5ed5b3338b1166fa92472e78c6f6fdf92004b50e131c5252003"
+  },
+  {
+   "file": "samples/docs/heldout/case-H1-coa-scan.png",
+   "sha256": "d5095794458083cda25a9a3b95be6c73dd7f69a5f2a2894ce47a3acddab7bb28"
+  },
+  {
+   "file": "samples/docs/heldout/case-H1-coa-scan.truth.json",
+   "sha256": "11b1881b6b0640753b37d36a838abb82379839776c489569c24a8edc08272f16"
+  },
+  {
+   "file": "samples/docs/heldout/case-H1-coa.pdf",
+   "sha256": "8e5703a64142b401cde8e3a5e58b3129298ec34f485a083f7d442dd8714552aa"
+  },
+  {
+   "file": "samples/docs/heldout/case-H1-coa.truth.json",
+   "sha256": "11b1881b6b0640753b37d36a838abb82379839776c489569c24a8edc08272f16"
+  },
+  {
+   "file": "samples/docs/heldout/case-H1-invoice-scan.png",
+   "sha256": "b191ef97de6595b5103a29f140f1032355dc99dbc62c636964a4b86789ddf74e"
+  },
+  {
+   "file": "samples/docs/heldout/case-H1-invoice-scan.truth.json",
+   "sha256": "18830791c56196c6d91524e68976dabdefa9af41e5ede3423a89cd8e173dd4e0"
+  },
+  {
+   "file": "samples/docs/heldout/case-H1-invoice.pdf",
+   "sha256": "0c447412cf9a34a419a01fe3efb354607e43ce20eaecd6ad299b13b7dddd6161"
+  },
+  {
+   "file": "samples/docs/heldout/case-H1-invoice.truth.json",
+   "sha256": "18830791c56196c6d91524e68976dabdefa9af41e5ede3423a89cd8e173dd4e0"
+  },
+  {
+   "file": "samples/docs/heldout/case-H1-po-scan.png",
+   "sha256": "9f05a700f04d34fa00413260e5aef6f565accf34bb347e25bd3a5655646e7eb2"
+  },
+  {
+   "file": "samples/docs/heldout/case-H1-po-scan.truth.json",
+   "sha256": "aaecc0e228a8ffdace642a663c730afbf0cfcf7ec615b1dd06a9cceb018ae913"
+  },
+  {
+   "file": "samples/docs/heldout/case-H1-po.pdf",
+   "sha256": "7f2c1acbb1bdffb0c9ec41368e089e5a64802b6d8ef2cb266a7a6960bbf79ad8"
+  },
+  {
+   "file": "samples/docs/heldout/case-H1-po.truth.json",
+   "sha256": "aaecc0e228a8ffdace642a663c730afbf0cfcf7ec615b1dd06a9cceb018ae913"
+  },
+  {
+   "file": "samples/docs/heldout/case-H1-sds-scan.png",
+   "sha256": "f2078f7c78db663d77f0fa2a6cc33939e0db25e9087a9b41217a38611516635f"
+  },
+  {
+   "file": "samples/docs/heldout/case-H1-sds-scan.truth.json",
+   "sha256": "a69e5c1a2da346abbe53a7ccdb81dc0202257e8abb849b0e13ff5aae07701c0d"
+  },
+  {
+   "file": "samples/docs/heldout/case-H1-sds.pdf",
+   "sha256": "7b575c149404133b1e64be380d6faada5e0f6cfa0c668c26c56673c31587b381"
+  },
+  {
+   "file": "samples/docs/heldout/case-H1-sds.truth.json",
+   "sha256": "a69e5c1a2da346abbe53a7ccdb81dc0202257e8abb849b0e13ff5aae07701c0d"
+  },
+  {
+   "file": "samples/docs/heldout/case-H1-spec-scan.png",
+   "sha256": "21a124d86c1bd8368a12c71f07d81bf86f047cef3eb68af211107d7850b52d74"
+  },
+  {
+   "file": "samples/docs/heldout/case-H1-spec-scan.truth.json",
+   "sha256": "c71316b5128f1cb84dbf893c7b3dd561da65f0a721382a741f94a3759e92208e"
+  },
+  {
+   "file": "samples/docs/heldout/case-H1-spec.pdf",
+   "sha256": "683538e591650cc481abe1606b9be7ad9d8867c22c62c3580bbb5fb2410b140d"
+  },
+  {
+   "file": "samples/docs/heldout/case-H1-spec.truth.json",
+   "sha256": "c71316b5128f1cb84dbf893c7b3dd561da65f0a721382a741f94a3759e92208e"
+  },
+  {
+   "file": "samples/docs/heldout/case-H1-test_report-scan.png",
+   "sha256": "faccf5ef86ef199a2eed8a39b192696666150bfd129747e5e7fcdc1f9176fe81"
+  },
+  {
+   "file": "samples/docs/heldout/case-H1-test_report-scan.truth.json",
+   "sha256": "23b674d6dab72e35320fdd281c729435aade1c34a6825637567d30b5f13b4e69"
+  },
+  {
+   "file": "samples/docs/heldout/case-H1-test_report.pdf",
+   "sha256": "1c636c96ccdfc6d8f4555e708ee1ff9211b0ee872768ae799b750eff2a48ebf3"
+  },
+  {
+   "file": "samples/docs/heldout/case-H1-test_report.truth.json",
+   "sha256": "23b674d6dab72e35320fdd281c729435aade1c34a6825637567d30b5f13b4e69"
+  },
+  {
+   "file": "samples/docs/heldout/case-H2-coa.pdf",
+   "sha256": "96115a3863cbc320b9e53bd65abe63158b33cf068138057cf370758811f34ba7"
+  },
+  {
+   "file": "samples/docs/heldout/case-H2-coa.truth.json",
+   "sha256": "7ae8488f0d8e27a6666c330f7dcf3a8dffd6ecc2c53d5338f385d2b1b230809f"
+  },
+  {
+   "file": "samples/docs/heldout/case-H2-invoice.pdf",
+   "sha256": "b5d7d85e81e0c5ffcc80276afa1a7e477bdc422a3f0204c9e7e95a016a190568"
+  },
+  {
+   "file": "samples/docs/heldout/case-H2-invoice.truth.json",
+   "sha256": "88154d3743170d77bd000ff12ba4f4890dd55c6e6b6827564833ab2c557075f3"
+  },
+  {
+   "file": "samples/docs/heldout/case-H2-po.pdf",
+   "sha256": "0c7656d6d42f96623023659cfae318e3b55d2d1a55e6d1df197b9433245ecbff"
+  },
+  {
+   "file": "samples/docs/heldout/case-H2-po.truth.json",
+   "sha256": "b27d2c5fe6be4e1bda3e7400814345a09b36bb8b86120b84ca3bd45f86507582"
+  },
+  {
+   "file": "samples/docs/heldout/case-H2-sds.pdf",
+   "sha256": "e46ce5726ff0aab6b9b7bc08ef2b7b8a99c137af65909648c3e838f838a8f9a1"
+  },
+  {
+   "file": "samples/docs/heldout/case-H2-sds.truth.json",
+   "sha256": "b7494e857ea4abead034ff64b05dbb337f1c74035ae842551210b961c26c3f48"
+  },
+  {
+   "file": "samples/docs/heldout/case-H2-spec.pdf",
+   "sha256": "5b3b004a8cfebc4dd2ce3d9218ded0e68fee807aa5dfaa11140603c8463028b2"
+  },
+  {
+   "file": "samples/docs/heldout/case-H2-spec.truth.json",
+   "sha256": "7ee121c1d9f4b8ab3ad20520af295cd1a009330136560fea9c163e74ec63bab7"
+  },
+  {
+   "file": "samples/docs/heldout/case-H2-test_report.pdf",
+   "sha256": "a4209c7046b03be6249b039362244ceaa5a2506b9897cc2839ebad1c9772b4d5"
+  },
+  {
+   "file": "samples/docs/heldout/case-H2-test_report.truth.json",
+   "sha256": "4d721781f330c9348b1927486a9931aff6147969d96acfdc8447038d851d8205"
+  },
+  {
+   "file": "samples/docs/heldout/case-H3-coa.pdf",
+   "sha256": "31faa1978a61d0251a575277a96cd6ec1c90509efcb92f19a913636ed0cecba1"
+  },
+  {
+   "file": "samples/docs/heldout/case-H3-coa.truth.json",
+   "sha256": "99c5d5d93e06e230166599e56d049572a3b5998c538a5f2571bf35ce5a89b303"
+  },
+  {
+   "file": "samples/docs/heldout/case-H3-invoice.pdf",
+   "sha256": "cdfe11b9ab49794c82264fc17cc090f5de177bc390512c6896218bad17cd73bb"
+  },
+  {
+   "file": "samples/docs/heldout/case-H3-invoice.truth.json",
+   "sha256": "61c10bd19e69f4747505970474aa42924fba5f072321c409c81736a7459bf8f1"
+  },
+  {
+   "file": "samples/docs/heldout/case-H3-po.pdf",
+   "sha256": "0f5788cc8d7f00cc1178bed93bafe69a9b18ae1d850fd4da23abf10deec01033"
+  },
+  {
+   "file": "samples/docs/heldout/case-H3-po.truth.json",
+   "sha256": "9fa8c03acebd2ae1aecd37af536febeb544ce6d6068f6abaf8369be05911cde8"
+  },
+  {
+   "file": "samples/docs/heldout/case-H3-sds.pdf",
+   "sha256": "d263471bdf01e23cd456e15d6741f2116924d3512a35c0a5418b3dc828b710b0"
+  },
+  {
+   "file": "samples/docs/heldout/case-H3-sds.truth.json",
+   "sha256": "141d10879455eca7feca4a1486fcf0e6fa69ac25b1b3b0dca1dc3392e0562c1e"
+  },
+  {
+   "file": "samples/docs/heldout/case-H3-spec.pdf",
+   "sha256": "c672d32a6d8d913cce52daec499145ce0ef0ae200bbe9a31d1175ebd052d4c2a"
+  },
+  {
+   "file": "samples/docs/heldout/case-H3-spec.truth.json",
+   "sha256": "67e9756978579fa1ac8320673efca65e7d365fab572b482fe6dbdcffb4a7f75d"
+  },
+  {
+   "file": "samples/docs/heldout/case-H3-test_report.pdf",
+   "sha256": "0f7f1f90528368aefedcb829e53776220a6d32295cf62183ac337f1a4c596984"
+  },
+  {
+   "file": "samples/docs/heldout/case-H3-test_report.truth.json",
+   "sha256": "5cf92da388d06004c4cd0de87c3e5e70be923ec1c86cc8ce209c986862f644e3"
+  },
+  {
+   "file": "samples/docs/heldout/case-H4-coa.pdf",
+   "sha256": "a42957aab67c530f06fda02b053a8dbcc89031cdc36d1211d66f571e0cc1b262"
+  },
+  {
+   "file": "samples/docs/heldout/case-H4-coa.truth.json",
+   "sha256": "0c6ba564d03f4fa888db124f7062761f58a4258ed21e4766418485cebd0d429f"
+  },
+  {
+   "file": "samples/docs/heldout/case-H4-invoice.pdf",
+   "sha256": "3630274b314233e1db29bac4767fca2fa1ce3ada51399a4f203db670c6067ec6"
+  },
+  {
+   "file": "samples/docs/heldout/case-H4-invoice.truth.json",
+   "sha256": "fe9d0fd69f4fb58375cfadbaf22015170dad5fce867584bb3a19a442a560ac18"
+  },
+  {
+   "file": "samples/docs/heldout/case-H4-po.pdf",
+   "sha256": "fd2e12a2a0fd389dc12b687f671fc69f920fdc0de4167da89329feeabc9ea37e"
+  },
+  {
+   "file": "samples/docs/heldout/case-H4-po.truth.json",
+   "sha256": "47124bbf7f0677da857115b05490154ef9fce957766e35d76eef6ac4dd297ce4"
+  },
+  {
+   "file": "samples/docs/heldout/case-H4-sds.pdf",
+   "sha256": "539660b4bdd2982a03ef92137e1927d2ab8f8fd70050c6cf43f4c78ce0bfa14e"
+  },
+  {
+   "file": "samples/docs/heldout/case-H4-sds.truth.json",
+   "sha256": "8c9d047d64a87a6e73a94ec961b3164832566afd65a418e8821c57aa1cad7a27"
+  },
+  {
+   "file": "samples/docs/heldout/case-H4-spec.pdf",
+   "sha256": "ba3598fcf89cfce4d004d442f5961052390b90cdcc45a57d8fb62c296c3a5b7f"
+  },
+  {
+   "file": "samples/docs/heldout/case-H4-spec.truth.json",
+   "sha256": "cde4b37da06ae01b87fbbebdde00f2b1f4b23075f37b6255ac17aee9e97b8178"
+  },
+  {
+   "file": "samples/docs/heldout/case-H4-test_report.pdf",
+   "sha256": "45895a42473695d1c5f7f205effe3258d5c215294d041f202f5b25d7746a0e41"
+  },
+  {
+   "file": "samples/docs/heldout/case-H4-test_report.truth.json",
+   "sha256": "60a36c6612ee5b09b826055d5598fd0af112d8779a616339d73c6dd42a7edf37"
+  },
+  {
+   "file": "samples/docs/heldout/index.json",
+   "sha256": "2c4ac019e1639559457971cd802cb7a5cd430ce74f95655d9c3f2eca7eaa5232"
+  },
+  {
+   "file": "samples/docs/index.json",
+   "sha256": "7d6774ef1c18c167ab18dd6da1df955cc2ece4b2b24aac1795872876bd06cc69"
+  },
+  {
+   "file": "samples/pcb/deeppcb-analysis/00041205.png",
+   "sha256": "7da7fc95167b0e1ef45261646b3aaf3c3bc9f8e1ab2d026ffccff38eac32c6e1"
+  },
+  {
+   "file": "samples/pcb/deeppcb-analysis/00041207.png",
+   "sha256": "ed0cba26f6c3e09140df993822dafa0add1a35cd210edc3cc572b32e4bc6e399"
+  },
+  {
+   "file": "samples/pcb/deeppcb-analysis/12000001.png",
+   "sha256": "04a4dcce6256bd19816e3eeca6c87e3c4c57f5df70137b2ca0b4dd12480fc10f"
+  },
+  {
+   "file": "samples/pcb/deeppcb-analysis/12000136.png",
+   "sha256": "2ded36294ff3a22826258f0ddff63f4633c84e4e2bcd9e75018d8bffb8b54a4e"
+  },
+  {
+   "file": "samples/pcb/deeppcb-analysis/12000204.png",
+   "sha256": "e70c029d791042f09191a810ba2fb42dcd25ce48b7feb31bd2c51eb822fe4f42"
+  },
+  {
+   "file": "samples/pcb/deeppcb-analysis/12100009.png",
+   "sha256": "4002cd4e188265a7697a253906e2e7cdf80e53f2e9582813c8077abf5449964f"
+  },
+  {
+   "file": "samples/pcb/deeppcb/20085291_temp.png",
+   "sha256": "9e4e15992475cecad80860b925b60b8dcaf5984cb3b3bb7bbb5f18dcd3c2d1ad"
+  },
+  {
+   "file": "samples/pcb/deeppcb/20085291_test.png",
+   "sha256": "64e1205870ce1ffbbe2eae6a9b5fa728623dffa600a049c060a0dd18f96acd3e"
+  },
+  {
+   "file": "samples/pcb/deeppcb/20085291.json",
+   "sha256": "d07cc94db6e6657f7caaffbad8a3bfd546ce55b7b6f331d2bfe9484dddaf6438"
+  },
+  {
+   "file": "samples/pcb/deeppcb/20085292_temp.png",
+   "sha256": "7b6eb23f0064e8a7b099a5fdc833096f4e98a8a18dfe37bacfe982f0eb404375"
+  },
+  {
+   "file": "samples/pcb/deeppcb/20085292_test.png",
+   "sha256": "1709955289059f8cfe278324759193a23d2e4ddd05641199c809d3220bae673c"
+  },
+  {
+   "file": "samples/pcb/deeppcb/20085292.json",
+   "sha256": "aff947b0a741ae33ec90f326c4939f59137bc23a844048a5655a68ef13d0c483"
+  },
+  {
+   "file": "samples/pcb/deeppcb/20085293_temp.png",
+   "sha256": "e50328e8ea44180ac5a78517d42baf15a903dd8f045552415e2aa77ce2967fea"
+  },
+  {
+   "file": "samples/pcb/deeppcb/20085293_test.png",
+   "sha256": "4f19606c2dcf1dbd6c3ed71a26763c1ed650440b8f8feefa7c540c491bfdc2c6"
+  },
+  {
+   "file": "samples/pcb/deeppcb/20085293.json",
+   "sha256": "a8526c872f9b44d68a72c8ca59d002e52233208e539b101fcff94fcaadb62f54"
+  },
+  {
+   "file": "samples/pcb/deeppcb/20085294_temp.png",
+   "sha256": "3dee15c67c6820b0a9832851227f32b777986bb7b547c9ec1e6b592e9334c3d2"
+  },
+  {
+   "file": "samples/pcb/deeppcb/20085294_test.png",
+   "sha256": "f222deea29f53d4bd218301a9ddc5cb2c8e0d8787b2eadea5c9fbdccb53145a4"
+  },
+  {
+   "file": "samples/pcb/deeppcb/20085294.json",
+   "sha256": "fbaacca9eb7573a1efd47c66a372962b60dff83a0e1534bdbba55feeb12af8ef"
+  },
+  {
+   "file": "samples/pcb/deeppcb/20085295_temp.png",
+   "sha256": "dfe8a18dd76dc45468998a8912c752f708feece72c3c22ebb2f2520074fa8f89"
+  },
+  {
+   "file": "samples/pcb/deeppcb/20085295_test.png",
+   "sha256": "c225e9359996377a18c6985ce3978ba52eeea34c4e918bba9ec14e76cca77913"
+  },
+  {
+   "file": "samples/pcb/deeppcb/20085295.json",
+   "sha256": "d81410cb0449a0f393b995169fa395c8dda0d66cdd8c79e82fd3ee7d4f063c14"
+  },
+  {
+   "file": "samples/pcb/deeppcb/20085296_temp.png",
+   "sha256": "d18fd936e4e78ece58c3b2ade5f7c8b4a74adf4c2dc71aa5eb940e134c37ac3b"
+  },
+  {
+   "file": "samples/pcb/deeppcb/20085296_test.png",
+   "sha256": "27ecf33c3dd7836e17d3e0a8b38d6cdb85382be8df417b972cbdd8007ef13d8a"
+  },
+  {
+   "file": "samples/pcb/deeppcb/20085296.json",
+   "sha256": "12155231b36ae074e25e0dd6993751e2bfd1ebf72c4513f8625af088483549fb"
+  },
+  {
+   "file": "samples/pcb/deeppcb/20085297_temp.png",
+   "sha256": "97bb22cb635aa620609332d35b5757117dd411d455ed0ba1f1f675d06c9d3b2a"
+  },
+  {
+   "file": "samples/pcb/deeppcb/20085297_test.png",
+   "sha256": "a065b2c9c8c050b86aed60853b06c22fda9be7c7edc55cf49b1884f21344bf84"
+  },
+  {
+   "file": "samples/pcb/deeppcb/20085297.json",
+   "sha256": "9cb96bb8d53fd72f2c5df8ff1b9ef30c2f2bc0baeb187bf337af85cada3ae908"
+  },
+  {
+   "file": "samples/pcb/deeppcb/20085298_temp.png",
+   "sha256": "568cb4ff147b41cbc453dabcadfaa3f2ac5b630ce0f9fdf27f74364bf54280a2"
+  },
+  {
+   "file": "samples/pcb/deeppcb/20085298_test.png",
+   "sha256": "9b4aba2c26fb99c3901a3ba8ebdfe727290f0117e5be75eecbb96918c382275b"
+  },
+  {
+   "file": "samples/pcb/deeppcb/20085298.json",
+   "sha256": "02ea5f3cfecbad8dd5bd60fd46852716d5b3497e1ec992832af9b4d037fc8942"
+  },
+  {
+   "file": "samples/pcb/deeppcb/20085299_temp.png",
+   "sha256": "48ea869d188195e2a0ee8d663a3064bf0927daa80ed9350c98a35b832d2405ca"
+  },
+  {
+   "file": "samples/pcb/deeppcb/20085299_test.png",
+   "sha256": "aa87ee2382d8a1dc5949cc3bb09800e88c759cd17632643cfa815e32bed6a30e"
+  },
+  {
+   "file": "samples/pcb/deeppcb/20085299.json",
+   "sha256": "c69389625ae830a2632a44aaa94ec20d1641cfe41f34d1b5807abcb2d579fe85"
+  },
+  {
+   "file": "samples/pcb/deeppcb/20085300_temp.png",
+   "sha256": "12e5b27f78144f849f71521b7f2c5629a53212d9dd3a1bb6c0c1612deebbaa46"
+  },
+  {
+   "file": "samples/pcb/deeppcb/20085300_test.png",
+   "sha256": "7df5466a7d06d59cac7f6b2c1e327f4488e289ded14de5d7ef4e94f454f0cc0f"
+  },
+  {
+   "file": "samples/pcb/deeppcb/20085300.json",
+   "sha256": "9125eff5138693541a2d51a1de00b8f987d1a78e0090e5a0f4c47a10bc9df77f"
+  },
+  {
+   "file": "samples/pcb/deeppcb/20085301_temp.png",
+   "sha256": "7a905449cb64bffb94a02c18921f9379835a71b7f2ee37ce6157597d6a93ba1e"
+  },
+  {
+   "file": "samples/pcb/deeppcb/20085301_test.png",
+   "sha256": "ec688b6f6b6ec2476db8f108e4643fcba3eaf82e44f7294008f0069e338cbb83"
+  },
+  {
+   "file": "samples/pcb/deeppcb/20085301.json",
+   "sha256": "aa1b5257f3cb96ea590cbf1bca2ab441255a22a2432e80100e4ade33d9584f15"
+  },
+  {
+   "file": "samples/pcb/deeppcb/20085302_temp.png",
+   "sha256": "96fa614de5b29c223ce35856e20d75cd05a60716e739bf3ff9a19a4a43e8b9eb"
+  },
+  {
+   "file": "samples/pcb/deeppcb/20085302_test.png",
+   "sha256": "393ed7dff642557a3b78f5ba90f4fb48607905d3449da11af114412f93994f3c"
+  },
+  {
+   "file": "samples/pcb/deeppcb/20085302.json",
+   "sha256": "3cf26da9bb250ba499b6ef3403791d8019a9af85834c7bc06c8643d10d68ac0b"
+  },
+  {
+   "file": "samples/pcb/deeppcb/LICENSE-DeepPCB.txt",
+   "sha256": "bed47f17a2a67dbc255bfef7c81c51db08391bc0e991a98dff45359ef5163eaf"
+  },
+  {
+   "file": "samples/pcb/deeppcb/samples.json",
+   "sha256": "913947d4664ecea58a84c5b5a4bcecc6ef51fda800d6b58343b84c55df20de6d"
+  },
+  {
+   "file": "samples/pcb/easy/00500_temp.png",
+   "sha256": "fa8a20b7f65d552d4598ffed2d62d043b46f353c82b8202f804eaa614e284c8f"
+  },
+  {
+   "file": "samples/pcb/easy/00500_test.png",
+   "sha256": "d1d9bd3369985eb9d625f66974ab9adca8fd3509b4562d9f6b337d24aaedfdcc"
+  },
+  {
+   "file": "samples/pcb/easy/00500.json",
+   "sha256": "a5e01ec37157e2e8ee1ad2e2f7d6f7325c9a89f12ee54cf4e8e1dc51eb3e089f"
+  },
+  {
+   "file": "samples/pcb/easy/00501_temp.png",
+   "sha256": "76b5be9208704f8d3d2843a6a9a8cc041a98a4ec7135d0410554e5e14641775b"
+  },
+  {
+   "file": "samples/pcb/easy/00501_test.png",
+   "sha256": "5cf7e641b100c7283a79597c1613e76f28bea263be698ac4c29f4f734f394334"
+  },
+  {
+   "file": "samples/pcb/easy/00501.json",
+   "sha256": "a5bc6aeb7c7f9535931eb77ceb2c435fafc7b405efc53aedcfba8fbced73f106"
+  },
+  {
+   "file": "samples/pcb/easy/00502_temp.png",
+   "sha256": "2f286d6485964dd03284846139ccd2224806e43fd78a14fc39fc3e849afcaf76"
+  },
+  {
+   "file": "samples/pcb/easy/00502_test.png",
+   "sha256": "1d6dbee29f61d5066824c99b900af9425716f12bfb776ef82e232ad5bf743261"
+  },
+  {
+   "file": "samples/pcb/easy/00502.json",
+   "sha256": "ba92ea101422eb8396b0f1e116091214e9086b68da30e1f05524aa88aa42bf8f"
+  },
+  {
+   "file": "samples/pcb/easy/00503_temp.png",
+   "sha256": "67db2468c2dc98a9b02164334e645984f2ddca390143a9967d8fd052bf2abcd2"
+  },
+  {
+   "file": "samples/pcb/easy/00503_test.png",
+   "sha256": "229f98e7003586913bebcc846457762c0e9506509b248325a818b46f3ea2c4dd"
+  },
+  {
+   "file": "samples/pcb/easy/00503.json",
+   "sha256": "4c996358b0f823964357daa7fc07d4cbaf7b8fcc622229b4c0817c8d1043bd95"
+  },
+  {
+   "file": "samples/pcb/easy/00504_temp.png",
+   "sha256": "359fb97d67fd6a5ba3fc17698e90737d2c179eb34467aa344172819e5c65c216"
+  },
+  {
+   "file": "samples/pcb/easy/00504_test.png",
+   "sha256": "a21a815d7afca26391ab9933121eed268a3b7b06fcb7b269517c28a527d2f7c8"
+  },
+  {
+   "file": "samples/pcb/easy/00504.json",
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+   "file": "samples/pcb/easy/00505_temp.png",
+   "sha256": "843d331b93d3178608f488c3d086c37a79ca1f6d9a6fcd0b02486f14ac3354a0"
+  },
+  {
+   "file": "samples/pcb/easy/00505_test.png",
+   "sha256": "52c3f47843027e7673f48a84449e43490397fe2d7215a61e6640be2b562b160a"
+  },
+  {
+   "file": "samples/pcb/easy/00505.json",
+   "sha256": "613fdb5f9ffec34745ed671eb878126ac48efdcea9e2d6f261c778cdbdc98e2a"
+  },
+  {
+   "file": "samples/pcb/easy/00506_temp.png",
+   "sha256": "91b1ee59cd1910a7d2dc117b21ef83abe0cd12367349aa54ef133af0e86f0c6d"
+  },
+  {
+   "file": "samples/pcb/easy/00506_test.png",
+   "sha256": "f06d8e6a9bab4d87998446e1d931e8981ceedeab87c8550dd966be9ca68b848c"
+  },
+  {
+   "file": "samples/pcb/easy/00506.json",
+   "sha256": "88526c5eda78216403f9543f4afc68055063e87dc671a21f8bf6278c4303b2ef"
+  },
+  {
+   "file": "samples/pcb/easy/00507_temp.png",
+   "sha256": "f61e16b049fe818c12f02d99c1284e9fcd4ed74ef8c0c128dc7e5068b4a6c490"
+  },
+  {
+   "file": "samples/pcb/easy/00507_test.png",
+   "sha256": "cde16357cada522eda3bf52ad388580cb4ff9ade4d3ae487d3268a9102e2ac5a"
+  },
+  {
+   "file": "samples/pcb/easy/00507.json",
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+   "file": "samples/pcb/easy/00508_temp.png",
+   "sha256": "11b134b707b0470ff91927ea760f049ae2f5778227b032c0a29a9fd9aad3ef79"
+  },
+  {
+   "file": "samples/pcb/easy/00508_test.png",
+   "sha256": "036abfb2b24baa1ae3e61b3454ff62c0ff3ab0a7fc15e8728d29d80304a2c3b6"
+  },
+  {
+   "file": "samples/pcb/easy/00508.json",
+   "sha256": "1038f05c4b6a64c5bacca63b3b751f473ccc3cc35c14ec61362442e350fdb337"
+  },
+  {
+   "file": "samples/pcb/easy/00509_temp.png",
+   "sha256": "4e37caed66d19818bce515a6ec721934838961e5b537c783ed2ec06687789d31"
+  },
+  {
+   "file": "samples/pcb/easy/00509_test.png",
+   "sha256": "4e689b8c69e7342ed5c98a5c5d7cbc033c3f3562b697d68f3d7c6f3d34e82e5b"
+  },
+  {
+   "file": "samples/pcb/easy/00509.json",
+   "sha256": "ff84fa783c4e8de0abcdd747faeb20e4c9c0ea828ba8c4ac6d459b0681ce652b"
+  },
+  {
+   "file": "samples/pcb/easy/00510_temp.png",
+   "sha256": "a2c2c968ce1942d525410c074e52ef10e08fcf7e51a90ef2cd60095cd64c18d1"
+  },
+  {
+   "file": "samples/pcb/easy/00510_test.png",
+   "sha256": "c8d1578518acb94d82bd117efff749d5dd08fb5b051a58e7928577b8d0d8ff52"
+  },
+  {
+   "file": "samples/pcb/easy/00510.json",
+   "sha256": "69ba6cdc19ef4bfd9e149859142a2aa503e7370e6106a0664a6bd452d6afecd4"
+  },
+  {
+   "file": "samples/pcb/easy/00511_temp.png",
+   "sha256": "a444b27760650e07c65ae9f7ddaf4b161a1bf8c251aee491a5fdbc29c680a793"
+  },
+  {
+   "file": "samples/pcb/easy/00511_test.png",
+   "sha256": "8cb86865caf8215295ffaaa4034504893fca12691b4782bedef10cc0b92a29b4"
+  },
+  {
+   "file": "samples/pcb/easy/00511.json",
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+   "file": "samples/pcb/easy/00512_temp.png",
+   "sha256": "6320a60f6302af0f581b7409459563952a613a37c108038cd28c489c32700c02"
+  },
+  {
+   "file": "samples/pcb/easy/00512_test.png",
+   "sha256": "20359dd98265a0c3f193e048cc09bc04b167152b4ba018adfbd4daa74f31f318"
+  },
+  {
+   "file": "samples/pcb/easy/00512.json",
+   "sha256": "75d457899cdf755da3b60836477d92cc5e1d1c1de79831d8ef91d6fd1073e7db"
+  },
+  {
+   "file": "samples/pcb/easy/00513_temp.png",
+   "sha256": "9cb9bb2491d87703030947368fc18106ef7873c6e309870c3395b7f1465d1881"
+  },
+  {
+   "file": "samples/pcb/easy/00513_test.png",
+   "sha256": "7c9e2a41398ad54f5724116923f6800d0b8f7ba6b78492a9f3a593b1d47e99bf"
+  },
+  {
+   "file": "samples/pcb/easy/00513.json",
+   "sha256": "f29d23ec88de2ce85772d5b50c96316b4b3dad9407071ca660f9b6e19ae9670b"
+  },
+  {
+   "file": "samples/pcb/easy/00514_temp.png",
+   "sha256": "bdba87e4fea01012beb4784f6a51bd25a33ede45546b80fdd970c1a8513de001"
+  },
+  {
+   "file": "samples/pcb/easy/00514_test.png",
+   "sha256": "12b9323778645cd334ec989f14480c6d5a0e0220ad76ce3b62f2315863253d39"
+  },
+  {
+   "file": "samples/pcb/easy/00514.json",
+   "sha256": "008b9edc69ec7090c847bd31d98c25706d160493b590b04b4cefffc747ee1ed1"
+  },
+  {
+   "file": "samples/pcb/easy/00515_temp.png",
+   "sha256": "5b28ee5d8c3458fec5103109f3faab7d7bcdaf62f5a4e5f9a7e45e1b5f0565d0"
+  },
+  {
+   "file": "samples/pcb/easy/00515_test.png",
+   "sha256": "2c40b09eac22834a9ec59c7c83a251fa708b2e6253ef39b973558241be69f8d4"
+  },
+  {
+   "file": "samples/pcb/easy/00515.json",
+   "sha256": "97cb76757f2c4051c5fa209f7cec953590a44a1d42d6f1fe742bc8f0e402704d"
+  },
+  {
+   "file": "samples/pcb/easy/00516_temp.png",
+   "sha256": "4fe49ef5a8dfbf172c5688063b9dbc9539cb8023599540ff0559b67297de4ed1"
+  },
+  {
+   "file": "samples/pcb/easy/00516_test.png",
+   "sha256": "4e1de6828e73f7cc8f42cd8a95f2a991b2a9f6c7ff06caa2e43b04e55bfbe4ef"
+  },
+  {
+   "file": "samples/pcb/easy/00516.json",
+   "sha256": "e9644bd808a54a3374a022faa78480b8a4cb4513070bfb29702fe4b8f420cf4f"
+  },
+  {
+   "file": "samples/pcb/easy/00517_temp.png",
+   "sha256": "b0976ad17e64bdc21c395bf82a1fa7af4118dc4605df826317d3ed7fb703ae47"
+  },
+  {
+   "file": "samples/pcb/easy/00517_test.png",
+   "sha256": "84b8cc166b86084e290ed72ca7cbf9a99dc3988c93085d2d9f94350e7d70addf"
+  },
+  {
+   "file": "samples/pcb/easy/00517.json",
+   "sha256": "2854c62385e0bff6f9eff1348105f4e40f8554fc211abe62fb58ba08872c6d00"
+  },
+  {
+   "file": "samples/pcb/easy/00518_temp.png",
+   "sha256": "c9ae38bfcf324f58d350a92489d878c64ffe9880a39742a27434c2d4c412bd5f"
+  },
+  {
+   "file": "samples/pcb/easy/00518_test.png",
+   "sha256": "ca6554a1556143bc74274591ba015a5635a912bad671d5d2ec5a3d59d2a866e3"
+  },
+  {
+   "file": "samples/pcb/easy/00518.json",
+   "sha256": "7a55d8586202040a7cc7db7a477461fcbffbca34ef2b1b0eab366262bb71e49e"
+  },
+  {
+   "file": "samples/pcb/easy/00519_temp.png",
+   "sha256": "e8fa83efaf132301ed9ddb6e00e9f2332c0337e38fcc027606a932d6453a615a"
+  },
+  {
+   "file": "samples/pcb/easy/00519_test.png",
+   "sha256": "d666578b2dbf4040647828e5ffcbc5a4118df02530a732159e9923f96f4d1c99"
+  },
+  {
+   "file": "samples/pcb/easy/00519.json",
+   "sha256": "49a808fd4169234672b373d94cf7992af13835f80830b58fd8858a2b226c55ad"
+  },
+  {
+   "file": "samples/pcb/easy/00520_temp.png",
+   "sha256": "ec222d9496ad532deaaf61d3b328b0efdf946cd3729aaeac5fce0c634b6642b8"
+  },
+  {
+   "file": "samples/pcb/easy/00520_test.png",
+   "sha256": "c76075609714dfb30e79356ae052f152bcdb1a0ec64576300db0530a3fd8ed87"
+  },
+  {
+   "file": "samples/pcb/easy/00520.json",
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+   "file": "samples/pcb/easy/00521_temp.png",
+   "sha256": "fda296384f90e83c869d89a3a5c6a28d19cd3a0a73707454ea19121c06fe1a2f"
+  },
+  {
+   "file": "samples/pcb/easy/00521_test.png",
+   "sha256": "1df6eaeb09b63b2fbf67fb714fe21cecdbf13f597b8c8d83a68ff5d93804ca60"
+  },
+  {
+   "file": "samples/pcb/easy/00521.json",
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+   "file": "samples/pcb/easy/00524_temp.png",
+   "sha256": "3b6252c5cee5d56b62c473e7e70e3b265db1aa42d3f20557fa6039da530717c3"
+  },
+  {
+   "file": "samples/pcb/easy/00524_test.png",
+   "sha256": "0abc5f9150de67e2ff64c188953e2dcbb76255216cb311018e82f45b81ba866c"
+  },
+  {
+   "file": "samples/pcb/easy/00524.json",
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+   "file": "samples/pcb/easy/00528_temp.png",
+   "sha256": "4f969e8c02f8c7ee95a34438d1f1a1d134edc25201d3999f2244df16f4211bed"
+  },
+  {
+   "file": "samples/pcb/easy/00528_test.png",
+   "sha256": "d45f131c8275101c11747a30c4c66b45ac7197ececdf25de4c229c0cbf733608"
+  },
+  {
+   "file": "samples/pcb/easy/00528.json",
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+   "file": "samples/pcb/realistic/00500_temp.png",
+   "sha256": "0f4a66be065dd72594f86956edd26df57225fb8e884d9186e9fb081fcf029883"
+  },
+  {
+   "file": "samples/pcb/realistic/00500_test.png",
+   "sha256": "ed6f0ee04afe545c96f60c0089880f236afb54a5142e841a75353baf44f2c9b1"
+  },
+  {
+   "file": "samples/pcb/realistic/00500.json",
+   "sha256": "55d9f0bcf9399b33487f2ebfcb9bbd212df02d4ee60125db8cd799877dd4395b"
+  },
+  {
+   "file": "samples/pcb/realistic/00501_temp.png",
+   "sha256": "a06e2c49dbc4c55cce4b35640b46192398bd23fcdacdf14b50bb0e4d890f836c"
+  },
+  {
+   "file": "samples/pcb/realistic/00501_test.png",
+   "sha256": "87a92473d9a63bf058b8456887de12d60abbed43f947c1544d53966153a19ef5"
+  },
+  {
+   "file": "samples/pcb/realistic/00501.json",
+   "sha256": "1eedf7160c956ed737ad801963768f3e797fb6ff9df2f40f315cb45477362b6a"
+  },
+  {
+   "file": "samples/pcb/realistic/00502_temp.png",
+   "sha256": "77f453d3ac939e2300673a2e064d6090fff7a3baddc4e64376888615df35715d"
+  },
+  {
+   "file": "samples/pcb/realistic/00502_test.png",
+   "sha256": "b9f8e724f0dfa4f800f6535a07a9bda546ff2e4508b61e150d5a410f102eed67"
+  },
+  {
+   "file": "samples/pcb/realistic/00502.json",
+   "sha256": "548c85b690ef9d41ad1d35a7c928f070ecc1c818ca109003ee6f25e4a44a62ed"
+  },
+  {
+   "file": "samples/pcb/realistic/00503_temp.png",
+   "sha256": "52fc7a138ed1a0790ad82899a98fafd471941eeacabbec84793ed1427e6a5131"
+  },
+  {
+   "file": "samples/pcb/realistic/00503_test.png",
+   "sha256": "986537382aa9801ae096ad026b5423ebe0cfe93ba72b312d0393e0b0d3403699"
+  },
+  {
+   "file": "samples/pcb/realistic/00503.json",
+   "sha256": "44073f759c08e4716cf901f758b7b5727d87dc7774f56eb1486d847ba2181b47"
+  },
+  {
+   "file": "samples/pcb/realistic/00504_temp.png",
+   "sha256": "7404aef1b41e7cccac5caba1e1c958f911b5f37d2aefa9f9955adafb4e737b9c"
+  },
+  {
+   "file": "samples/pcb/realistic/00504_test.png",
+   "sha256": "36d1e4dd17aa4a1925089158b22d4db68cf5baa8050f35b57b9d4df2bb547af7"
+  },
+  {
+   "file": "samples/pcb/realistic/00504.json",
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+   "file": "samples/pcb/realistic/00505_temp.png",
+   "sha256": "fd477cac9bac40988e758ea981343482b931a073d21040d23ecc61243aaa4807"
+  },
+  {
+   "file": "samples/pcb/realistic/00505_test.png",
+   "sha256": "6cb0a40f0363060c49a3f00a51258645bcaf591a11f183ff1bbcceba0a5c9907"
+  },
+  {
+   "file": "samples/pcb/realistic/00505.json",
+   "sha256": "d8ef1ccb0d37622838bf2172b2741716ae07bba10ad304fa33f58dcebc0cf767"
+  },
+  {
+   "file": "samples/pcb/realistic/00506_temp.png",
+   "sha256": "c972e2e2d49fa3de1403416a2d14f7d4a6d50f80e7417df1937f106be26944c2"
+  },
+  {
+   "file": "samples/pcb/realistic/00506_test.png",
+   "sha256": "404dfb24762222262788f82f6c183742ce6e8703c1de62535d2ba13dffb51058"
+  },
+  {
+   "file": "samples/pcb/realistic/00506.json",
+   "sha256": "a2ee7b6f979ddf6c5937bbaccb5fec5ee855e134342e0ef48f3b0a155ccd6677"
+  },
+  {
+   "file": "samples/pcb/realistic/00507_temp.png",
+   "sha256": "63fb0b400db77f3ded2324717653d33a0bd732e5151e8b828ac0e8655d3ab6ff"
+  },
+  {
+   "file": "samples/pcb/realistic/00507_test.png",
+   "sha256": "7a57923881397287d69b4dfa3e492e5024bf865ff9ad274392eb7edcd4a393d9"
+  },
+  {
+   "file": "samples/pcb/realistic/00507.json",
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+   "file": "samples/pcb/realistic/00508_temp.png",
+   "sha256": "ea98e0bbad916a117c8c3d54294d0c48516eeef819e8c973ca66a04cf42c2877"
+  },
+  {
+   "file": "samples/pcb/realistic/00508_test.png",
+   "sha256": "f19b510b660548f943701f2679f37bc9b83b767ecc08b1752a98790fda458cb4"
+  },
+  {
+   "file": "samples/pcb/realistic/00508.json",
+   "sha256": "be2fafcf17107a64c657d01746611be7abb3c9dd3ac1d0351d50a190fc91ef26"
+  },
+  {
+   "file": "samples/pcb/realistic/00509_temp.png",
+   "sha256": "b7ee202aa00d51cf66c86427e97a23deb53620537084d1544532da71004af720"
+  },
+  {
+   "file": "samples/pcb/realistic/00509_test.png",
+   "sha256": "7138cb1a163cc3d2d94608143d5c7c89dad01835b57ae33e4e50d8619d59a9a2"
+  },
+  {
+   "file": "samples/pcb/realistic/00509.json",
+   "sha256": "6ff1843831f588222663b4c48e088ef5374a4660f8b469772b234faa809d11e1"
+  },
+  {
+   "file": "samples/pcb/realistic/00510_temp.png",
+   "sha256": "044ea5bb2368f041623097094ccfac11f85f7861127dbd593fb9320321e32ff4"
+  },
+  {
+   "file": "samples/pcb/realistic/00510_test.png",
+   "sha256": "ff00509e9d307d77cab01558388f12a6c07b97dee07691072f2067c9b3130c68"
+  },
+  {
+   "file": "samples/pcb/realistic/00510.json",
+   "sha256": "492f3915fe402e9180006ec8700bbd78b6bfe25456dc629b2826fdedc63781d5"
+  },
+  {
+   "file": "samples/pcb/realistic/00511_temp.png",
+   "sha256": "32acdffde63a69951d2d0066bab5afe4425e319f4594c3f76b9a186853530dc3"
+  },
+  {
+   "file": "samples/pcb/realistic/00511_test.png",
+   "sha256": "9082ec51f3b871e488cd5d16b3dc45d08e66617b48eedfc2c54a01f79f57c81f"
+  },
+  {
+   "file": "samples/pcb/realistic/00511.json",
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+   "file": "samples/pcb/realistic/00512_temp.png",
+   "sha256": "72f07b41383a4828ca2f0931aea75b7a259fa0e7460f65f09c13fbf5ad692579"
+  },
+  {
+   "file": "samples/pcb/realistic/00512_test.png",
+   "sha256": "1b06142ec1116fa21ad2770ac2b15903777de781645e1e3adc269c77920a77b9"
+  },
+  {
+   "file": "samples/pcb/realistic/00512.json",
+   "sha256": "aab7a0f1315fd5055382e03f3a802f9fc32792eb633d7d8e45606a7bbb3aa790"
+  },
+  {
+   "file": "samples/pcb/realistic/00513_temp.png",
+   "sha256": "2b10fd53870af6308251185e6901b220d9d0a09775db4c848ccd485078dbfa1d"
+  },
+  {
+   "file": "samples/pcb/realistic/00513_test.png",
+   "sha256": "cbe91650c0b435489f7cdbd6eba29295e007243824da9ecf4e78726bc10cc3de"
+  },
+  {
+   "file": "samples/pcb/realistic/00513.json",
+   "sha256": "0737b61cbeaeeca91afad24446a9723230c7a8242fd52399fe7ab9499eb348c7"
+  },
+  {
+   "file": "samples/pcb/realistic/00514_temp.png",
+   "sha256": "1d585f36cd7b5b9ad6e9d38a649c088de41032cc042a485098b93f1cd4d7e177"
+  },
+  {
+   "file": "samples/pcb/realistic/00514_test.png",
+   "sha256": "5bdf767790df7294ea453967f5898d9e2f996eddc8db4ad17cc120f9c920495b"
+  },
+  {
+   "file": "samples/pcb/realistic/00514.json",
+   "sha256": "4a73a8014bcdee7ed8ddba6b6b0d806902aceeeb61bb2a25b1709da37521e5e6"
+  },
+  {
+   "file": "samples/pcb/realistic/00515_temp.png",
+   "sha256": "5e690a79464c64446c2435034ed840aa0ba53a3053711f9e60dd63c79fdb8fdc"
+  },
+  {
+   "file": "samples/pcb/realistic/00515_test.png",
+   "sha256": "734a8fedbf3ebe2be04a832d13ac2a0245637ca32d99a52cd97d3ec6fc7dd794"
+  },
+  {
+   "file": "samples/pcb/realistic/00515.json",
+   "sha256": "f65043f10db01ad69603f40ce9e2edf7f51b0522392cc61409bc76e71fed37b4"
+  },
+  {
+   "file": "samples/pcb/realistic/00516_temp.png",
+   "sha256": "cd53add5926f6da7b4ee386408b61644d478e4afe0b565bbe5bba73d54cd4d18"
+  },
+  {
+   "file": "samples/pcb/realistic/00516_test.png",
+   "sha256": "fb64bfe26b31afc4ca1c2b5f6a968408d7ba1ce74ab400d441fdb2b5044c94bc"
+  },
+  {
+   "file": "samples/pcb/realistic/00516.json",
+   "sha256": "1938b59ed5dcdf5771e74391d6eba4a38d35a16843f099a522a3a7d9d79f0d61"
+  },
+  {
+   "file": "samples/pcb/realistic/00517_temp.png",
+   "sha256": "78aa0115843e0a0141a37e7cf4eea9d084c7c3b3e2d1bdca7cfe79594b02eb0c"
+  },
+  {
+   "file": "samples/pcb/realistic/00517_test.png",
+   "sha256": "5b34a45849081dd941430af12dac417f594c06a243e17bda57b5fbc87b60506d"
+  },
+  {
+   "file": "samples/pcb/realistic/00517.json",
+   "sha256": "f3c31dcaa8da36a3f97f74bd5d9e2e1f4466f42f05aa8a230e0b7b658df2008e"
+  },
+  {
+   "file": "samples/pcb/realistic/00518_temp.png",
+   "sha256": "16ad6ab602899753bf9be7fef2a3bf2d893f706cf73f152252d34631920c8f71"
+  },
+  {
+   "file": "samples/pcb/realistic/00518_test.png",
+   "sha256": "c78e0ea7ec998f319ce740b707c3607b1a1ad6dc805c593418bb51303a181f36"
+  },
+  {
+   "file": "samples/pcb/realistic/00518.json",
+   "sha256": "d8175deb7bc5a5330b6af507eba6b2e1dd34532109a72247bc00bd7e546ebdb1"
+  },
+  {
+   "file": "samples/pcb/realistic/00519_temp.png",
+   "sha256": "85b7522e898872d6f3142d07890c4fdd0da0a6c26e7583b57c2fe804f9fada49"
+  },
+  {
+   "file": "samples/pcb/realistic/00519_test.png",
+   "sha256": "b9d859c0e6e84a48fb1f4346ca6d2a4698f5d2bacb9a1ef289c287781b173395"
+  },
+  {
+   "file": "samples/pcb/realistic/00519.json",
+   "sha256": "f340037bf813f24f9cc3a1c2ffb5ae5f349b5a5fbdd84df6ecd14e6dc0cba16a"
+  },
+  {
+   "file": "samples/pcb/realistic/00520_temp.png",
+   "sha256": "c3a4b890178c8d511ff0989b11f29e4a57e377a4e138831422231651020f18cf"
+  },
+  {
+   "file": "samples/pcb/realistic/00520_test.png",
+   "sha256": "07778eed297a2359f5b7aa8e556ad37cabef64a74bbbb3c76bb3ce58e9168efa"
+  },
+  {
+   "file": "samples/pcb/realistic/00520.json",
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+   "file": "samples/pcb/realistic/00521_temp.png",
+   "sha256": "b7ba31acb67230f2c5d9bb7687d7bda34ea876b61db5dff2ff933b3a5cc84888"
+  },
+  {
+   "file": "samples/pcb/realistic/00521_test.png",
+   "sha256": "ecfb03ca0305ee10c2f862ed45c939f1fb7c526e121dd737080809f776b3bf63"
+  },
+  {
+   "file": "samples/pcb/realistic/00521.json",
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+   "file": "samples/pcb/realistic/00524_temp.png",
+   "sha256": "722b3bb3e8f81b9a9b20dacde646c864e72e1ec42c4c9eccf79f3d546f42bc6f"
+  },
+  {
+   "file": "samples/pcb/realistic/00524_test.png",
+   "sha256": "ed3602d904a976203f1b084fc21a77d26938dfadc539cd90f806575573413908"
+  },
+  {
+   "file": "samples/pcb/realistic/00524.json",
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+   "file": "samples/pcb/realistic/00528_temp.png",
+   "sha256": "6941c8be85fde961fdc1521d3ecbb2d481477c3d95a60b7b176f4b1fae6d4f81"
+  },
+  {
+   "file": "samples/pcb/realistic/00528_test.png",
+   "sha256": "7661eab085f71f60fa41e6465f0cacb2221227a8123c01d7379576007d653a8d"
+  },
+  {
+   "file": "samples/pcb/realistic/00528.json",
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+   "file": "samples/pcb/samples.json",
+   "sha256": "9196197b47ec3a4c23359eae41f22c77de700faf2e9ca19254a92975ae6003b8"
+  },
+  {
+   "file": "samples/workflow/production.csv",
+   "sha256": "6c92f14656a3bdb6adcde7ae6ab6ee2d49f94616d7ca4891471d7916548e7cb0"
+  },
+  {
+   "file": "samples/workflow/spec-rev-B.pdf",
+   "sha256": "0d89b55cc2bdcc1863ec0a9206b34428453bb9660c54a5702aa18e9385f6afef"
+  },
+  {
+   "file": "samples/workflow/spec-rev-C.pdf",
+   "sha256": "b4a6bc7d4e0417ddf63c02a74b4b1b7c8cfe9f136db8a5e7bad48665c8ea0edc"
+  },
+  {
+   "file": "samples/workflow/truth.json",
+   "sha256": "91ee642cd172c1f8abcddbb5ab1567dbcd7d150faea8820e31036841d9f91bd3"
+  },
+  {
+   "file": "showcase/inspection/deeppcb/deeppcb-adapted/20085291.json",
+   "sha256": "9191225b24736f7f049e7d6cca127b6b06b5725efd67e21e861ecc88f61569c7"
+  },
+  {
+   "file": "showcase/inspection/deeppcb/deeppcb-adapted/20085292.json",
+   "sha256": "cc373b2853ae6d5eb6cb513142ca3f1748fb34cce1873e1567fc42224d032a6f"
+  },
+  {
+   "file": "showcase/inspection/deeppcb/deeppcb-adapted/20085293.json",
+   "sha256": "d0470073852ed394aaf273e1b3584f0cfd36d00193a0336b252af6f1db4c1e35"
+  },
+  {
+   "file": "showcase/inspection/deeppcb/deeppcb-adapted/20085294.json",
+   "sha256": "b28006b996bd83c27b1bcea48518893e641e640dd3d81e343f92cc63c07b3ec8"
+  },
+  {
+   "file": "showcase/inspection/deeppcb/deeppcb-adapted/20085295.json",
+   "sha256": "b6397bbad9b3db335074c9706472e98eb014fab16fd305d6d12134354d4935ae"
+  },
+  {
+   "file": "showcase/inspection/deeppcb/deeppcb-adapted/20085296.json",
+   "sha256": "6eed231e0b54c7bab7953b692afecc39eb7d612c0cd2c436f4b27d2e4ad42d2d"
+  },
+  {
+   "file": "showcase/inspection/deeppcb/deeppcb-adapted/20085297.json",
+   "sha256": "b709110d652631d9b5df1e7ab2144512fb52b2ce9fc5504f4ca9b25c12c2e1fe"
+  },
+  {
+   "file": "showcase/inspection/deeppcb/deeppcb-adapted/20085298.json",
+   "sha256": "bad5bf6dce216ad258aa204b26d7de804c26ca04fa01053e132cbf39dacb7ef6"
+  },
+  {
+   "file": "showcase/inspection/deeppcb/deeppcb-adapted/20085299.json",
+   "sha256": "a0dc6a3ec2dd36247e52c64879a5a0c947868a98d79175375599a9c176e3b673"
+  },
+  {
+   "file": "showcase/inspection/deeppcb/deeppcb-adapted/20085300.json",
+   "sha256": "d5263d85ada9b9268bd4e22ae7d3fe578980074c8b553a1a6639f9275468d7c1"
+  },
+  {
+   "file": "showcase/inspection/deeppcb/deeppcb-adapted/20085301.json",
+   "sha256": "22568f9ecb1bd116cd532959a897d18c87b39731e14a0d892adfafa25cedcb4c"
+  },
+  {
+   "file": "showcase/inspection/deeppcb/deeppcb-adapted/20085302.json",
+   "sha256": "aaec2b7459a2448882d279e975ccbf8ea47a017c4377486bc7fc5b772e4441f3"
+  },
+  {
+   "file": "showcase/inspection/deeppcb/synthetic/20085291.json",
+   "sha256": "058053bb5560744a48034d9c71abcfc99fa43f1ad6ccc33133c84eade6397b97"
+  },
+  {
+   "file": "showcase/inspection/deeppcb/synthetic/20085292.json",
+   "sha256": "41194a9ad6784eaaa569f831c70f570fa3fe7077cd212c155a976aa1d30ab9f8"
+  },
+  {
+   "file": "showcase/inspection/deeppcb/synthetic/20085293.json",
+   "sha256": "22c1e12ea155197c128b0a6eb0341849d5a1adc9c5ee5784bdf34604cb0cf3e8"
+  },
+  {
+   "file": "showcase/inspection/deeppcb/synthetic/20085294.json",
+   "sha256": "eb262b32f4a449cabfa43e7e1ccbcf643e7ce2fa3193c91eff3e5661148fd4c3"
+  },
+  {
+   "file": "showcase/inspection/deeppcb/synthetic/20085295.json",
+   "sha256": "0d831100ec0e5d3ac28e200bfa6510722106ba4e9cbc143d8b15f4a6035be159"
+  },
+  {
+   "file": "showcase/inspection/deeppcb/synthetic/20085296.json",
+   "sha256": "021e0102ee835b4049e9a3f77f1cc530dcf7445478b826133025a0cae9c82a71"
+  },
+  {
+   "file": "showcase/inspection/deeppcb/synthetic/20085297.json",
+   "sha256": "962ce45531a53c92f9d0c5b1eb52f72f9c8754b1f5298fc4133ca3b49deb106c"
+  },
+  {
+   "file": "showcase/inspection/deeppcb/synthetic/20085298.json",
+   "sha256": "1d0a27be567c5094f5a46f9f61c3c31d2929b82cdb79c4d5cb2ef7527bcd5b28"
+  },
+  {
+   "file": "showcase/inspection/deeppcb/synthetic/20085299.json",
+   "sha256": "d45bb3342810020e1fbaea91e390c94638881c9566279c204121f0d30bdcfbd9"
+  },
+  {
+   "file": "showcase/inspection/deeppcb/synthetic/20085300.json",
+   "sha256": "44095c0ba11ff1e84f06e7e85403b6643c563a33f6d4f779cfec86a5d2ec93bd"
+  },
+  {
+   "file": "showcase/inspection/deeppcb/synthetic/20085301.json",
+   "sha256": "cf9a9c239c05123f11624c640073997c453b473e67cbf6552226d0669bbf2034"
+  },
+  {
+   "file": "showcase/inspection/deeppcb/synthetic/20085302.json",
+   "sha256": "e8261dff5e67bb80ae7ae0eb332229a3a956f5178aef0eea74e1518905eea4d0"
+  },
+  {
+   "file": "showcase/inspection/easy/synthetic/00500.json",
+   "sha256": "c63341048b712517907f0a70d7a9dc8f9895388bc3cab915a20898e89945703c"
+  },
+  {
+   "file": "showcase/inspection/easy/synthetic/00501.json",
+   "sha256": "74d4fd8b29ca3e552e93039ac668f35b156e7aa98276b90b72673712af636fd2"
+  },
+  {
+   "file": "showcase/inspection/easy/synthetic/00502.json",
+   "sha256": "07edf05579e303760fae7e5f37b5b29ae36ed525d2d5c38ebcab5e3c6ac1ce59"
+  },
+  {
+   "file": "showcase/inspection/easy/synthetic/00503.json",
+   "sha256": "b45f02143fb91c772a6743da1d7181c0135ebe0b62c1cae59e892374bc0fce14"
+  },
+  {
+   "file": "showcase/inspection/easy/synthetic/00504.json",
+   "sha256": "27fdd6ac600bba62a2bc90455fe85717032312cf5409a9d9bad83d80ad00531e"
+  },
+  {
+   "file": "showcase/inspection/easy/synthetic/00505.json",
+   "sha256": "7b2847e3196238530f95d8c2a57283efdffd092d751efa1c2cb7248a3b8b5cd6"
+  },
+  {
+   "file": "showcase/inspection/easy/synthetic/00506.json",
+   "sha256": "d665340398a26248015431bff92ff3868a0e84f75bd00856424234fd1499d937"
+  },
+  {
+   "file": "showcase/inspection/easy/synthetic/00507.json",
+   "sha256": "0bb99128d99727dd80374759748d60409ca93d5922170e235c4512a420834d9c"
+  },
+  {
+   "file": "showcase/inspection/easy/synthetic/00508.json",
+   "sha256": "f95c627e602ba2c460b44009c302e41b72b150b765e7189f1ca1e059cf33ff41"
+  },
+  {
+   "file": "showcase/inspection/easy/synthetic/00509.json",
+   "sha256": "64f448a81e8d618f96c81b992f6e5cf545d800d8e3a5d0584146e3c1961345a5"
+  },
+  {
+   "file": "showcase/inspection/easy/synthetic/00510.json",
+   "sha256": "c2f537720d46f4cfb5eacfb6c6a3efb583d1737a195a3c209bf9010cf56429ed"
+  },
+  {
+   "file": "showcase/inspection/easy/synthetic/00511.json",
+   "sha256": "81d31a7653693a5e7661117a1a8f22d2cb185255e7f146edc30dcc8c8ba306d3"
+  },
+  {
+   "file": "showcase/inspection/easy/synthetic/00512.json",
+   "sha256": "e2e1f728b57c4c5f30abacf7aa0f6fc4fa8ec9766503240c28da298d1fd95173"
+  },
+  {
+   "file": "showcase/inspection/easy/synthetic/00513.json",
+   "sha256": "1d20be4c38f15763f276639511c80cc8cd4ea55d12734c118c28f6b8e770f14a"
+  },
+  {
+   "file": "showcase/inspection/easy/synthetic/00514.json",
+   "sha256": "87990e05759bcedf3a15c8395dee4db45e0b297af3e191b31d1db5be53ba6939"
+  },
+  {
+   "file": "showcase/inspection/easy/synthetic/00515.json",
+   "sha256": "61dbe740fbb62d468a615f1bf6d73365294a018caea6fb1abc6ba8862584b5e0"
+  },
+  {
+   "file": "showcase/inspection/easy/synthetic/00516.json",
+   "sha256": "0403645b7dec89062a8160ec9bdc463947fbc84c40bae16e11ce43ce8e9cd9f0"
+  },
+  {
+   "file": "showcase/inspection/easy/synthetic/00517.json",
+   "sha256": "448b4adf7956977a89d8e363416d58239c5705ceca1e5d233e141d81110dea2c"
+  },
+  {
+   "file": "showcase/inspection/easy/synthetic/00518.json",
+   "sha256": "7c9b40017140718403e56b20f4aeb470b1e16de1cf18ea6f91b5196bfda319bd"
+  },
+  {
+   "file": "showcase/inspection/easy/synthetic/00519.json",
+   "sha256": "b0fa79f6435659232a5b15ad0440873638505e7909e57d131b9930030109f0c5"
+  },
+  {
+   "file": "showcase/inspection/easy/synthetic/00520.json",
+   "sha256": "ee9ff0f64b84e2d5086a10f573ce27a0db61542c4be7f1dae988f86c280b64d3"
+  },
+  {
+   "file": "showcase/inspection/easy/synthetic/00521.json",
+   "sha256": "8281f0b1e2aaf900b6ef8a483c0910aa48fcc3a50e79aa7eb566769c10b7d469"
+  },
+  {
+   "file": "showcase/inspection/easy/synthetic/00524.json",
+   "sha256": "54c015043d50f66c1d9186435a248b68193d69782c18a4d39fae77dc8de4f778"
+  },
+  {
+   "file": "showcase/inspection/easy/synthetic/00528.json",
+   "sha256": "a6f434fd629649806291ae714641210e8912d5d457c93fc63dcba4366e07cccc"
+  },
+  {
+   "file": "showcase/inspection/realistic/synthetic/00500.json",
+   "sha256": "b5c572395b5241d177217850a61296defc82685a87e78131647d2d5a65a362ad"
+  },
+  {
+   "file": "showcase/inspection/realistic/synthetic/00501.json",
+   "sha256": "97f51144cbcffbfc51b62b0405ecf1b719ff61d5e5e040ae9296be735c730e00"
+  },
+  {
+   "file": "showcase/inspection/realistic/synthetic/00502.json",
+   "sha256": "ab224b7ec19b68a715fafb65895aafd405af135a3e17b05c040ee09132e03ba1"
+  },
+  {
+   "file": "showcase/inspection/realistic/synthetic/00503.json",
+   "sha256": "323e9b5cc7f77c79493eaf863789a5443d900ec0e09d1e16e299ac36c75429b5"
+  },
+  {
+   "file": "showcase/inspection/realistic/synthetic/00504.json",
+   "sha256": "3350ba9f5a9293af49da296ed164b7fb7b55f4c6a066b111d6bae6965168a1fc"
+  },
+  {
+   "file": "showcase/inspection/realistic/synthetic/00505.json",
+   "sha256": "195d3a4ad347275e1c2ad4afd2c336b0ff8c3070b7e083dddd7e168664c4f2e9"
+  },
+  {
+   "file": "showcase/inspection/realistic/synthetic/00506.json",
+   "sha256": "78ab126af8bff60d2731ae54eb917831586011992de9cee49151bf71b2a3e723"
+  },
+  {
+   "file": "showcase/inspection/realistic/synthetic/00507.json",
+   "sha256": "3546d1da4c06b7f1a0a22436c65baa15972abda8f05cbb5e3dac00f5daf21153"
+  },
+  {
+   "file": "showcase/inspection/realistic/synthetic/00508.json",
+   "sha256": "8795388a787e2eb5ef28a4856efbba86fb05ac0071553451134ead68926b2f00"
+  },
+  {
+   "file": "showcase/inspection/realistic/synthetic/00509.json",
+   "sha256": "c80c8b13b1674aa114f87d53c911b18d048d10bbb8137ead6b640ea44a4f433e"
+  },
+  {
+   "file": "showcase/inspection/realistic/synthetic/00510.json",
+   "sha256": "d4d54b9e97a84e8165ebd998c6813de666585000e6ac5cdb7268ff8f7ccaded3"
+  },
+  {
+   "file": "showcase/inspection/realistic/synthetic/00511.json",
+   "sha256": "4ced978a76de0b85db5720783ae926f973becc8e82900c3c3181cdccadc834d9"
+  },
+  {
+   "file": "showcase/inspection/realistic/synthetic/00512.json",
+   "sha256": "e6a303e4f01f81116493a3b92650fa6b8abe1eb97b6718fd5c0a905231d7a255"
+  },
+  {
+   "file": "showcase/inspection/realistic/synthetic/00513.json",
+   "sha256": "bce51288a1544f1610a23b1ed7b62ca260e5dc10dd9c5952e7a48ed45081696c"
+  },
+  {
+   "file": "showcase/inspection/realistic/synthetic/00514.json",
+   "sha256": "38b5acd7bd96278447f14da19ec071f26dd8162efd5caaa1f59979c5d4fb28fe"
+  },
+  {
+   "file": "showcase/inspection/realistic/synthetic/00515.json",
+   "sha256": "bac34f49e26c6db54822f47cc4f72a1ad5442cdfac2b1572f5543ec14f6a4152"
+  },
+  {
+   "file": "showcase/inspection/realistic/synthetic/00516.json",
+   "sha256": "1edaaf59457136793c2917ec1073e21eec60794f0145932a2c3d5352cf93f893"
+  },
+  {
+   "file": "showcase/inspection/realistic/synthetic/00517.json",
+   "sha256": "bbab7e8ecc298c6b6eb175cbdd3765ce603cea24a035061d683134024925e219"
+  },
+  {
+   "file": "showcase/inspection/realistic/synthetic/00518.json",
+   "sha256": "598107801c3b6c5e16963fbbeb2205fffcb4c5447ddc6ef03e64197074c71d71"
+  },
+  {
+   "file": "showcase/inspection/realistic/synthetic/00519.json",
+   "sha256": "fcafe82d17077fd7e1c06ee50e4d745692b34283106fd94c98cb2fd4d87917c1"
+  },
+  {
+   "file": "showcase/inspection/realistic/synthetic/00520.json",
+   "sha256": "8f73fbe2739b14a1e47181f27fbf45c90f2a8e08ed323e6017329cd37a19ff08"
+  },
+  {
+   "file": "showcase/inspection/realistic/synthetic/00521.json",
+   "sha256": "8db1808d894e68a3d733fcae130d270202977f8be29990e1987652921013b622"
+  },
+  {
+   "file": "showcase/inspection/realistic/synthetic/00524.json",
+   "sha256": "bb578246afd70181644b52886602131c25e064b1aa00448fd302e0347005f8db"
+  },
+  {
+   "file": "showcase/inspection/realistic/synthetic/00528.json",
+   "sha256": "09544f182d4114374652d7cd006d2ee4e0a80a350184157f377df920d6e3c0bf"
   }
  ]
 }

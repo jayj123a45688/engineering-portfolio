@@ -38,8 +38,8 @@
   "definitions": {
     "throughput": "Samples per second through the streaming TypeScript filters in Node, 262144 samples in 4096-sample blocks after 64 warm-up blocks; single thread, this machine.",
     "fixed_point": "Default multi-tone (1 kHz + 9 kHz + 15 kHz), 4096 samples, through the 31-tap Hamming low-pass at 4 kHz that was built as RTL; data and coefficients at the same word length, accumulator 2·bits + 8, round half up, saturation. Quantisation SNR = float output power / (fixed − float) error power, where the float filter is fed the same quantised samples (cost of coefficient and output rounding; the same definition as the workbench panel and run_rtl.py). SNR loss = in-band SNR (±3 bins at 1 kHz) of the float output minus that of the fixed-point output.",
-    "rtl": "From frontend/public/dsp/rtl_results.json written by demos/fpga-dsp/run_rtl.py: Icarus Verilog simulation of the 31-tap FIR in three scenarios, compared sample by sample with the Python fixed-point model.",
-    "hardware": "From frontend/public/dsp/hardware_results.json written by demos/fpga-dsp/hardware/certuspro-nx/board.py: the 31-tap RTL synthesised with Lattice Radiant (Synplify Pro), loaded into a CertusPro-NX evaluation board, fed over a UART link and compared output by output with the Python fixed-point model.",
+    "rtl": "From frontend/public/dsp/rtl_results.json written by the producing script: Icarus Verilog simulation of the 31-tap FIR in three scenarios, compared sample by sample with the Python fixed-point model.",
+    "hardware": "From frontend/public/dsp/hardware_results.json written by the producing script: the 31-tap RTL synthesised with Lattice Radiant (Synplify Pro), loaded into a CertusPro-NX evaluation board, fed over a UART link and compared output by output with the Python fixed-point model.",
     "scope": "Software reference, RTL simulation, and one hardware run on a Lattice CertusPro-NX evaluation board at 62.5 MHz (SRAM configuration, UART link, not real-time streaming)."
   },
   "fir": [

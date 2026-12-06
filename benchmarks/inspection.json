@@ -27,17 +27,9 @@
           640
         ],
         "annotation_coordinates": "tested image; half-open [x1,y1,x2,y2)",
-        "noise": "1\u20132% flipped pixels; sparse 1px edge jitter; integer translation \u00b16px"
+        "noise": "1–2% flipped pixels; sparse 1px edge jitter; integer translation ±6px"
       },
-      "git_commit": "8457c7b3ae5fd66762d4025a70b2bf97f60480d3",
-      "git_dirty": true,
       "timestamp": "2026-12-03T04:27:56.404794+00:00",
-      "detector_parameters": {
-        "max_shift": 10,
-        "edge_large_area": 40,
-        "min_area": 24,
-        "padding": 2
-      },
       "training": {
         "detector_selection": {
           "selected_on": "realistic/val",
@@ -76,7 +68,6 @@
         "epochs": 24,
         "selected_epoch": 22,
         "selected_on": "easy/val + realistic/val",
-        "parameters": 93319,
         "threads": 4,
         "train_class_counts": {
           "open": 1146,
@@ -114,129 +105,7 @@
           "candidate": 3207,
           "background": 1600
         },
-        "history": [
-          {
-            "epoch": 1,
-            "val_loss": 0.15139080584049225,
-            "val_candidate_accuracy": 0.9342403411865234
-          },
-          {
-            "epoch": 2,
-            "val_loss": 0.0903826504945755,
-            "val_candidate_accuracy": 0.9739229083061218
-          },
-          {
-            "epoch": 3,
-            "val_loss": 0.06693210452795029,
-            "val_candidate_accuracy": 0.9841269850730896
-          },
-          {
-            "epoch": 4,
-            "val_loss": 0.060557082295417786,
-            "val_candidate_accuracy": 0.9818593859672546
-          },
-          {
-            "epoch": 5,
-            "val_loss": 0.04277568683028221,
-            "val_candidate_accuracy": 0.9897959232330322
-          },
-          {
-            "epoch": 6,
-            "val_loss": 0.037965722382068634,
-            "val_candidate_accuracy": 0.9931972622871399
-          },
-          {
-            "epoch": 7,
-            "val_loss": 0.04811134934425354,
-            "val_candidate_accuracy": 0.9875283241271973
-          },
-          {
-            "epoch": 8,
-            "val_loss": 0.04310481622815132,
-            "val_candidate_accuracy": 0.9909297227859497
-          },
-          {
-            "epoch": 9,
-            "val_loss": 0.03681905195116997,
-            "val_candidate_accuracy": 0.9943310618400574
-          },
-          {
-            "epoch": 10,
-            "val_loss": 0.0339733250439167,
-            "val_candidate_accuracy": 0.9954648613929749
-          },
-          {
-            "epoch": 11,
-            "val_loss": 0.03014744259417057,
-            "val_candidate_accuracy": 0.997732400894165
-          },
-          {
-            "epoch": 12,
-            "val_loss": 0.03264888375997543,
-            "val_candidate_accuracy": 0.9965986609458923
-          },
-          {
-            "epoch": 13,
-            "val_loss": 0.030863281339406967,
-            "val_candidate_accuracy": 0.9965986609458923
-          },
-          {
-            "epoch": 14,
-            "val_loss": 0.036985523998737335,
-            "val_candidate_accuracy": 0.9920634627342224
-          },
-          {
-            "epoch": 15,
-            "val_loss": 0.028982767835259438,
-            "val_candidate_accuracy": 0.997732400894165
-          },
-          {
-            "epoch": 16,
-            "val_loss": 0.03491199389100075,
-            "val_candidate_accuracy": 0.9954648613929749
-          },
-          {
-            "epoch": 17,
-            "val_loss": 0.02848466858267784,
-            "val_candidate_accuracy": 0.9920634627342224
-          },
-          {
-            "epoch": 18,
-            "val_loss": 0.02450067177414894,
-            "val_candidate_accuracy": 0.9965986609458923
-          },
-          {
-            "epoch": 19,
-            "val_loss": 0.02423456870019436,
-            "val_candidate_accuracy": 0.9943310618400574
-          },
-          {
-            "epoch": 20,
-            "val_loss": 0.018492458388209343,
-            "val_candidate_accuracy": 0.9965986609458923
-          },
-          {
-            "epoch": 21,
-            "val_loss": 0.029482459649443626,
-            "val_candidate_accuracy": 0.9931972622871399
-          },
-          {
-            "epoch": 22,
-            "val_loss": 0.018269574269652367,
-            "val_candidate_accuracy": 0.9965986609458923
-          },
-          {
-            "epoch": 23,
-            "val_loss": 0.02374565601348877,
-            "val_candidate_accuracy": 0.9965986609458923
-          },
-          {
-            "epoch": 24,
-            "val_loss": 0.022488128393888474,
-            "val_candidate_accuracy": 0.9965986609458923
-          }
-        ],
-        "onnx_max_abs_diff": 1.52587890625e-05,
+        "onnx_max_abs_diff": 0.0000152587890625,
         "dataset": {
           "easy": {
             "version": "synthetic-pcb-easy-v2",
@@ -258,7 +127,7 @@
               640
             ],
             "annotation_coordinates": "tested image; half-open [x1,y1,x2,y2)",
-            "noise": "1\u20132% flipped pixels; sparse 1px edge jitter; integer translation \u00b16px"
+            "noise": "1–2% flipped pixels; sparse 1px edge jitter; integer translation ±6px"
           },
           "realistic": {
             "version": "synthetic-pcb-realistic-v3",
@@ -297,9 +166,9 @@
       },
       "localisation": {
         "0.3": {
-          "precision": 1.0,
-          "recall": 1.0,
-          "f1": 1.0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
           "tp": 442,
           "fp": 0,
           "fn": 0
@@ -316,57 +185,57 @@
       "end_to_end": {
         "per_class": {
           "open": {
-            "precision": 1.0,
-            "recall": 1.0,
-            "f1": 1.0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
             "tp": 75,
             "fp": 0,
             "fn": 0
           },
           "short": {
-            "precision": 1.0,
-            "recall": 1.0,
-            "f1": 1.0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
             "tp": 74,
             "fp": 0,
             "fn": 0
           },
           "mousebite": {
-            "precision": 1.0,
-            "recall": 1.0,
-            "f1": 1.0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
             "tp": 83,
             "fp": 0,
             "fn": 0
           },
           "spur": {
-            "precision": 1.0,
-            "recall": 1.0,
-            "f1": 1.0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
             "tp": 77,
             "fp": 0,
             "fn": 0
           },
           "copper": {
-            "precision": 1.0,
-            "recall": 1.0,
-            "f1": 1.0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
             "tp": 64,
             "fp": 0,
             "fn": 0
           },
           "pin-hole": {
-            "precision": 1.0,
-            "recall": 1.0,
-            "f1": 1.0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
             "tp": 69,
             "fp": 0,
             "fn": 0
           },
           "false_alarm": {
-            "precision": 0.0,
-            "recall": 0.0,
-            "f1": 0.0,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
             "tp": 0,
             "fp": 0,
             "fn": 0
@@ -378,9 +247,9 @@
           "f1": 0.8571428571428571
         },
         "defect_macro": {
-          "precision": 1.0,
-          "recall": 1.0,
-          "f1": 1.0
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
         },
         "confusion_matrix": [
           [
@@ -460,13 +329,13 @@
         "column_axis": "prediction (false_alarm = rejected or missed)"
       },
       "image_level": {
-        "accuracy": 1.0,
+        "accuracy": 1,
         "correct": 100,
         "total": 100,
         "actual_pass": 30,
         "actual_fail": 70,
-        "false_reject_rate": 0.0,
-        "escape_rate": 0.0,
+        "false_reject_rate": 0,
+        "escape_rate": 0,
         "confusion_matrix": [
           [
             30,
@@ -5856,32 +5725,32 @@
       "summary": [
         {
           "label": {
-            "en": "Localisation F1 (IoU \u22650.3)",
-            "zh-TW": "\u5b9a\u4f4d F1\uff08IoU \u22650.3\uff09"
+            "en": "Localisation F1 (IoU ≥0.3)",
+            "zh-TW": "定位 F1（IoU ≥0.3）"
           },
-          "value": 1.0,
+          "value": 1,
           "unit": ""
         },
         {
           "label": {
             "en": "Defect-class macro F1 (6 classes)",
-            "zh-TW": "\u7f3a\u9677\u985e\u5225\u5b8f\u5e73\u5747 F1\uff086 \u985e\uff09"
+            "zh-TW": "缺陷類別宏平均 F1（6 類）"
           },
-          "value": 1.0,
+          "value": 1,
           "unit": ""
         },
         {
           "label": {
             "en": "Image false reject rate",
-            "zh-TW": "\u826f\u677f\u8aa4\u5254\u7387"
+            "zh-TW": "良板誤剔率"
           },
-          "value": 0.0,
+          "value": 0,
           "unit": ""
         },
         {
           "label": {
             "en": "Median pipeline latency",
-            "zh-TW": "\u6d41\u7a0b\u5ef6\u9072\u4e2d\u4f4d\u6578"
+            "zh-TW": "流程延遲中位數"
           },
           "value": 23.39609999944514,
           "unit": "ms"
@@ -5914,15 +5783,7 @@
         "annotation_coordinates": "tested image; half-open [x1,y1,x2,y2)",
         "noise": "contrast, gradient/vignette; blur sigma .6-1.4; Gaussian noise sigma 3-10; translation +/-10px; rotation +/-.6deg; 32-level-step quantisation; stains, dust, roughness, local blur"
       },
-      "git_commit": "8457c7b3ae5fd66762d4025a70b2bf97f60480d3",
-      "git_dirty": true,
       "timestamp": "2026-12-03T04:28:16.107090+00:00",
-      "detector_parameters": {
-        "max_shift": 10,
-        "edge_large_area": 40,
-        "min_area": 24,
-        "padding": 2
-      },
       "training": {
         "detector_selection": {
           "selected_on": "realistic/val",
@@ -5961,7 +5822,6 @@
         "epochs": 24,
         "selected_epoch": 22,
         "selected_on": "easy/val + realistic/val",
-        "parameters": 93319,
         "threads": 4,
         "train_class_counts": {
           "open": 1146,
@@ -5999,129 +5859,7 @@
           "candidate": 3207,
           "background": 1600
         },
-        "history": [
-          {
-            "epoch": 1,
-            "val_loss": 0.15139080584049225,
-            "val_candidate_accuracy": 0.9342403411865234
-          },
-          {
-            "epoch": 2,
-            "val_loss": 0.0903826504945755,
-            "val_candidate_accuracy": 0.9739229083061218
-          },
-          {
-            "epoch": 3,
-            "val_loss": 0.06693210452795029,
-            "val_candidate_accuracy": 0.9841269850730896
-          },
-          {
-            "epoch": 4,
-            "val_loss": 0.060557082295417786,
-            "val_candidate_accuracy": 0.9818593859672546
-          },
-          {
-            "epoch": 5,
-            "val_loss": 0.04277568683028221,
-            "val_candidate_accuracy": 0.9897959232330322
-          },
-          {
-            "epoch": 6,
-            "val_loss": 0.037965722382068634,
-            "val_candidate_accuracy": 0.9931972622871399
-          },
-          {
-            "epoch": 7,
-            "val_loss": 0.04811134934425354,
-            "val_candidate_accuracy": 0.9875283241271973
-          },
-          {
-            "epoch": 8,
-            "val_loss": 0.04310481622815132,
-            "val_candidate_accuracy": 0.9909297227859497
-          },
-          {
-            "epoch": 9,
-            "val_loss": 0.03681905195116997,
-            "val_candidate_accuracy": 0.9943310618400574
-          },
-          {
-            "epoch": 10,
-            "val_loss": 0.0339733250439167,
-            "val_candidate_accuracy": 0.9954648613929749
-          },
-          {
-            "epoch": 11,
-            "val_loss": 0.03014744259417057,
-            "val_candidate_accuracy": 0.997732400894165
-          },
-          {
-            "epoch": 12,
-            "val_loss": 0.03264888375997543,
-            "val_candidate_accuracy": 0.9965986609458923
-          },
-          {
-            "epoch": 13,
-            "val_loss": 0.030863281339406967,
-            "val_candidate_accuracy": 0.9965986609458923
-          },
-          {
-            "epoch": 14,
-            "val_loss": 0.036985523998737335,
-            "val_candidate_accuracy": 0.9920634627342224
-          },
-          {
-            "epoch": 15,
-            "val_loss": 0.028982767835259438,
-            "val_candidate_accuracy": 0.997732400894165
-          },
-          {
-            "epoch": 16,
-            "val_loss": 0.03491199389100075,
-            "val_candidate_accuracy": 0.9954648613929749
-          },
-          {
-            "epoch": 17,
-            "val_loss": 0.02848466858267784,
-            "val_candidate_accuracy": 0.9920634627342224
-          },
-          {
-            "epoch": 18,
-            "val_loss": 0.02450067177414894,
-            "val_candidate_accuracy": 0.9965986609458923
-          },
-          {
-            "epoch": 19,
-            "val_loss": 0.02423456870019436,
-            "val_candidate_accuracy": 0.9943310618400574
-          },
-          {
-            "epoch": 20,
-            "val_loss": 0.018492458388209343,
-            "val_candidate_accuracy": 0.9965986609458923
-          },
-          {
-            "epoch": 21,
-            "val_loss": 0.029482459649443626,
-            "val_candidate_accuracy": 0.9931972622871399
-          },
-          {
-            "epoch": 22,
-            "val_loss": 0.018269574269652367,
-            "val_candidate_accuracy": 0.9965986609458923
-          },
-          {
-            "epoch": 23,
-            "val_loss": 0.02374565601348877,
-            "val_candidate_accuracy": 0.9965986609458923
-          },
-          {
-            "epoch": 24,
-            "val_loss": 0.022488128393888474,
-            "val_candidate_accuracy": 0.9965986609458923
-          }
-        ],
-        "onnx_max_abs_diff": 1.52587890625e-05,
+        "onnx_max_abs_diff": 0.0000152587890625,
         "dataset": {
           "easy": {
             "version": "synthetic-pcb-easy-v2",
@@ -6143,7 +5881,7 @@
               640
             ],
             "annotation_coordinates": "tested image; half-open [x1,y1,x2,y2)",
-            "noise": "1\u20132% flipped pixels; sparse 1px edge jitter; integer translation \u00b16px"
+            "noise": "1–2% flipped pixels; sparse 1px edge jitter; integer translation ±6px"
           },
           "realistic": {
             "version": "synthetic-pcb-realistic-v3",
@@ -6201,7 +5939,7 @@
       "end_to_end": {
         "per_class": {
           "open": {
-            "precision": 1.0,
+            "precision": 1,
             "recall": 0.8533333333333334,
             "f1": 0.9208633093525179,
             "tp": 64,
@@ -6209,7 +5947,7 @@
             "fn": 11
           },
           "short": {
-            "precision": 1.0,
+            "precision": 1,
             "recall": 0.972972972972973,
             "f1": 0.9863013698630138,
             "tp": 72,
@@ -6217,7 +5955,7 @@
             "fn": 2
           },
           "mousebite": {
-            "precision": 1.0,
+            "precision": 1,
             "recall": 0.7590361445783133,
             "f1": 0.8630136986301369,
             "tp": 63,
@@ -6233,7 +5971,7 @@
             "fn": 19
           },
           "copper": {
-            "precision": 1.0,
+            "precision": 1,
             "recall": 0.921875,
             "f1": 0.959349593495935,
             "tp": 59,
@@ -6241,7 +5979,7 @@
             "fn": 5
           },
           "pin-hole": {
-            "precision": 1.0,
+            "precision": 1,
             "recall": 0.5698924731182796,
             "f1": 0.7260273972602741,
             "tp": 53,
@@ -6249,9 +5987,9 @@
             "fn": 40
           },
           "false_alarm": {
-            "precision": 0.0,
-            "recall": 0.0,
-            "f1": 0.0,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
             "tp": 0,
             "fp": 97,
             "fn": 1
@@ -6345,13 +6083,13 @@
         "column_axis": "prediction (false_alarm = rejected or missed)"
       },
       "image_level": {
-        "accuracy": 1.0,
+        "accuracy": 1,
         "correct": 100,
         "total": 100,
         "actual_pass": 30,
         "actual_fail": 70,
-        "false_reject_rate": 0.0,
-        "escape_rate": 0.0,
+        "false_reject_rate": 0,
+        "escape_rate": 0,
         "confusion_matrix": [
           [
             30,
@@ -11102,8 +10840,8 @@
       "summary": [
         {
           "label": {
-            "en": "Localisation F1 (IoU \u22650.3)",
-            "zh-TW": "\u5b9a\u4f4d F1\uff08IoU \u22650.3\uff09"
+            "en": "Localisation F1 (IoU ≥0.3)",
+            "zh-TW": "定位 F1（IoU ≥0.3）"
           },
           "value": 0.8841099163679809,
           "unit": ""
@@ -11111,7 +10849,7 @@
         {
           "label": {
             "en": "Defect-class macro F1 (6 classes)",
-            "zh-TW": "\u7f3a\u9677\u985e\u5225\u5b8f\u5e73\u5747 F1\uff086 \u985e\uff09"
+            "zh-TW": "缺陷類別宏平均 F1（6 類）"
           },
           "value": 0.8847494241787442,
           "unit": ""
@@ -11119,15 +10857,15 @@
         {
           "label": {
             "en": "Image false reject rate",
-            "zh-TW": "\u826f\u677f\u8aa4\u5254\u7387"
+            "zh-TW": "良板誤剔率"
           },
-          "value": 0.0,
+          "value": 0,
           "unit": ""
         },
         {
           "label": {
             "en": "Median pipeline latency",
-            "zh-TW": "\u6d41\u7a0b\u5ef6\u9072\u4e2d\u4f4d\u6578"
+            "zh-TW": "流程延遲中位數"
           },
           "value": 188.62295000144513,
           "unit": "ms"
@@ -11138,8 +10876,8 @@
   "summary": [
     {
       "label": {
-        "en": "Localisation F1 (IoU \u22650.3)",
-        "zh-TW": "\u5b9a\u4f4d F1\uff08IoU \u22650.3\uff09"
+        "en": "Localisation F1 (IoU ≥0.3)",
+        "zh-TW": "定位 F1（IoU ≥0.3）"
       },
       "value": 0.8841099163679809,
       "unit": ""
@@ -11147,7 +10885,7 @@
     {
       "label": {
         "en": "Defect-class macro F1 (6 classes)",
-        "zh-TW": "\u7f3a\u9677\u985e\u5225\u5b8f\u5e73\u5747 F1\uff086 \u985e\uff09"
+        "zh-TW": "缺陷類別宏平均 F1（6 類）"
       },
       "value": 0.8847494241787442,
       "unit": ""
@@ -11155,15 +10893,15 @@
     {
       "label": {
         "en": "Image false reject rate",
-        "zh-TW": "\u826f\u677f\u8aa4\u5254\u7387"
+        "zh-TW": "良板誤剔率"
       },
-      "value": 0.0,
+      "value": 0,
       "unit": ""
     },
     {
       "label": {
         "en": "Median pipeline latency",
-        "zh-TW": "\u6d41\u7a0b\u5ef6\u9072\u4e2d\u4f4d\u6578"
+        "zh-TW": "流程延遲中位數"
       },
       "value": 188.62295000144513,
       "unit": "ms"

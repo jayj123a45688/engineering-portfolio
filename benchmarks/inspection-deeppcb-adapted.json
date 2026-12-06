@@ -1,1219 +1,212 @@
 {
- "schema_version": 1,
- "label": "Real data (public dataset), adapted on its training split",
- "dataset": {
-  "name": "DeepPCB",
-  "commit": "08e98c4db5922613fb97176eb3d6497d48260cb1",
-  "trainval_pairs": 1000,
-  "test_pairs": 500,
-  "validation_groups": [
-   "group44000",
-   "group77000"
-  ],
-  "train_groups": [
-   "group00041",
-   "group13000",
-   "group20085",
-   "group50600",
-   "group92000"
-  ],
-  "test_groups_unseen_in_trainval": [
-   "group12000",
-   "group12100",
-   "group12300",
-   "group90100"
-  ]
- },
- "frozen_baseline": {
-  "model": "frontend/public/models/pcb_defect_cnn.onnx",
-  "model_sha256": "d40a430578c5a02672db3f5c3dc4c2f202b8479ebd1f5de2c127a106f20b813a",
-  "detector_parameters": {
-   "max_shift": 10,
-   "edge_large_area": 40,
-   "min_area": 24,
-   "padding": 2
+  "schema_version": 1,
+  "label": "Real data (public dataset), adapted on its training split",
+  "dataset": {
+    "name": "DeepPCB",
+    "commit": "08e98c4db5922613fb97176eb3d6497d48260cb1",
+    "trainval_pairs": 1000,
+    "test_pairs": 500,
+    "validation_groups": [
+      "group44000",
+      "group77000"
+    ],
+    "train_groups": [
+      "group00041",
+      "group13000",
+      "group20085",
+      "group50600",
+      "group92000"
+    ],
+    "test_groups_unseen_in_trainval": [
+      "group12000",
+      "group12100",
+      "group12300",
+      "group90100"
+    ]
   },
-  "preprocessing": "copper_bright (as the published zero-shot headline run)"
- },
- "protocol": {
-  "blind_test": false,
-  "note": "The test split's zero-shot result and root-cause analysis were published before these candidates were designed. All parameters and weights were fitted on trainval only; the test split was scored once per candidate. Validation is two whole board groups held out of trainval.",
-  "matching": "As the published evaluation: class-agnostic greedy IoU matching at 0.3; defect macro F1 over 6 classes.",
-  "candidate_c": "A learned detector was not attempted."
- },
- "candidate_a": {
-  "margin_px": 16,
-  "minimum_side_px": 0,
-  "validation_grid": [
-   {
-    "margin": 0,
-    "minimum": 0,
-    "localisation_f1": 0.306631299734748,
-    "defect_macro_f1": 0.1550017955504224,
-    "per_class_f1": {
-     "open": 0.0,
-     "short": 0.13157894736842107,
-     "mousebite": 0.0,
-     "spur": 0.05761316872427983,
-     "copper": 0.5118110236220472,
-     "pin-hole": 0.22900763358778625
-    }
-   },
-   {
-    "margin": 0,
-    "minimum": 16,
-    "localisation_f1": 0.43183023872679044,
-    "defect_macro_f1": 0.21376742082554068,
-    "per_class_f1": {
-     "open": 0.032432432432432434,
-     "short": 0.2192982456140351,
-     "mousebite": 0.056782334384858045,
-     "spur": 0.09876543209876544,
-     "copper": 0.5669291338582677,
-     "pin-hole": 0.3083969465648855
-    }
-   },
-   {
-    "margin": 0,
-    "minimum": 24,
-    "localisation_f1": 0.8456233421750664,
-    "defect_macro_f1": 0.4324589808432718,
-    "per_class_f1": {
-     "open": 0.14054054054054055,
-     "short": 0.5175438596491228,
-     "mousebite": 0.1640378548895899,
-     "spur": 0.48559670781893005,
-     "copper": 0.8503937007874016,
-     "pin-hole": 0.4366412213740458
-    }
-   },
-   {
-    "margin": 0,
-    "minimum": 32,
-    "localisation_f1": 0.9251989389920423,
-    "defect_macro_f1": 0.4679726995668931,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6052631578947368,
-     "mousebite": 0.17034700315457413,
-     "spur": 0.5349794238683128,
-     "copper": 0.8740157480314961,
-     "pin-hole": 0.46106870229007635
-    }
-   },
-   {
-    "margin": 0,
-    "minimum": 40,
-    "localisation_f1": 0.9421750663129974,
-    "defect_macro_f1": 0.4737275336227936,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.1640378548895899,
-     "spur": 0.5267489711934157,
-     "copper": 0.8818897637795274,
-     "pin-hole": 0.467175572519084
-    }
-   },
-   {
-    "margin": 0,
-    "minimum": 48,
-    "localisation_f1": 0.9442970822281167,
-    "defect_macro_f1": 0.47477905833362427,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.17034700315457413,
-     "spur": 0.5267489711934157,
-     "copper": 0.8818897637795274,
-     "pin-hole": 0.467175572519084
-    }
-   },
-   {
-    "margin": 2,
-    "minimum": 0,
-    "localisation_f1": 0.7448275862068966,
-    "defect_macro_f1": 0.35973107715724645,
-    "per_class_f1": {
-     "open": 0.09729729729729729,
-     "short": 0.4385964912280702,
-     "mousebite": 0.08201892744479496,
-     "spur": 0.345679012345679,
-     "copper": 0.7795275590551181,
-     "pin-hole": 0.4152671755725191
-    }
-   },
-   {
-    "margin": 2,
-    "minimum": 16,
-    "localisation_f1": 0.7681697612732095,
-    "defect_macro_f1": 0.37727336163369074,
-    "per_class_f1": {
-     "open": 0.11891891891891891,
-     "short": 0.49122807017543857,
-     "mousebite": 0.08832807570977917,
-     "spur": 0.37037037037037035,
-     "copper": 0.7795275590551181,
-     "pin-hole": 0.4152671755725191
-    }
-   },
-   {
-    "margin": 2,
-    "minimum": 24,
-    "localisation_f1": 0.8870026525198939,
-    "defect_macro_f1": 0.4552923266803015,
-    "per_class_f1": {
-     "open": 0.1513513513513514,
-     "short": 0.6052631578947368,
-     "mousebite": 0.15772870662460567,
-     "spur": 0.5102880658436213,
-     "copper": 0.858267716535433,
-     "pin-hole": 0.44885496183206103
-    }
-   },
-   {
-    "margin": 2,
-    "minimum": 32,
-    "localisation_f1": 0.9294429708222812,
-    "defect_macro_f1": 0.4694346878709866,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6140350877192983,
-     "mousebite": 0.17034700315457413,
-     "spur": 0.5349794238683128,
-     "copper": 0.8740157480314961,
-     "pin-hole": 0.46106870229007635
-    }
-   },
-   {
-    "margin": 2,
-    "minimum": 40,
-    "localisation_f1": 0.9421750663129974,
-    "defect_macro_f1": 0.4737275336227936,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.1640378548895899,
-     "spur": 0.5267489711934157,
-     "copper": 0.8818897637795274,
-     "pin-hole": 0.467175572519084
-    }
-   },
-   {
-    "margin": 2,
-    "minimum": 48,
-    "localisation_f1": 0.9442970822281167,
-    "defect_macro_f1": 0.47477905833362427,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.17034700315457413,
-     "spur": 0.5267489711934157,
-     "copper": 0.8818897637795274,
-     "pin-hole": 0.467175572519084
-    }
-   },
-   {
-    "margin": 4,
-    "minimum": 0,
-    "localisation_f1": 0.8763925729442971,
-    "defect_macro_f1": 0.44642655882556265,
-    "per_class_f1": {
-     "open": 0.1513513513513514,
-     "short": 0.5964912280701754,
-     "mousebite": 0.15772870662460567,
-     "spur": 0.49382716049382713,
-     "copper": 0.84251968503937,
-     "pin-hole": 0.4366412213740458
-    }
-   },
-   {
-    "margin": 4,
-    "minimum": 16,
-    "localisation_f1": 0.8774535809018568,
-    "defect_macro_f1": 0.4469354646779799,
-    "per_class_f1": {
-     "open": 0.1513513513513514,
-     "short": 0.5964912280701754,
-     "mousebite": 0.15772870662460567,
-     "spur": 0.49382716049382713,
-     "copper": 0.84251968503937,
-     "pin-hole": 0.43969465648854955
-    }
-   },
-   {
-    "margin": 4,
-    "minimum": 24,
-    "localisation_f1": 0.9029177718832891,
-    "defect_macro_f1": 0.46093941746365363,
-    "per_class_f1": {
-     "open": 0.1513513513513514,
-     "short": 0.6140350877192983,
-     "mousebite": 0.1640378548895899,
-     "spur": 0.5102880658436213,
-     "copper": 0.8740157480314961,
-     "pin-hole": 0.45190839694656487
-    }
-   },
-   {
-    "margin": 4,
-    "minimum": 32,
-    "localisation_f1": 0.9326259946949601,
-    "defect_macro_f1": 0.47140558202749744,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6228070175438597,
-     "mousebite": 0.17034700315457413,
-     "spur": 0.5349794238683128,
-     "copper": 0.8740157480314961,
-     "pin-hole": 0.4641221374045801
-    }
-   },
-   {
-    "margin": 4,
-    "minimum": 40,
-    "localisation_f1": 0.9421750663129974,
-    "defect_macro_f1": 0.4737275336227936,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.1640378548895899,
-     "spur": 0.5267489711934157,
-     "copper": 0.8818897637795274,
-     "pin-hole": 0.467175572519084
-    }
-   },
-   {
-    "margin": 4,
-    "minimum": 48,
-    "localisation_f1": 0.9442970822281167,
-    "defect_macro_f1": 0.47477905833362427,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.17034700315457413,
-     "spur": 0.5267489711934157,
-     "copper": 0.8818897637795274,
-     "pin-hole": 0.467175572519084
-    }
-   },
-   {
-    "margin": 6,
-    "minimum": 0,
-    "localisation_f1": 0.9198938992042439,
-    "defect_macro_f1": 0.46572992512680095,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6228070175438597,
-     "mousebite": 0.1640378548895899,
-     "spur": 0.5102880658436213,
-     "copper": 0.8740157480314961,
-     "pin-hole": 0.46106870229007635
-    }
-   },
-   {
-    "margin": 6,
-    "minimum": 16,
-    "localisation_f1": 0.9198938992042439,
-    "defect_macro_f1": 0.46572992512680095,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6228070175438597,
-     "mousebite": 0.1640378548895899,
-     "spur": 0.5102880658436213,
-     "copper": 0.8740157480314961,
-     "pin-hole": 0.46106870229007635
-    }
-   },
-   {
-    "margin": 6,
-    "minimum": 24,
-    "localisation_f1": 0.923076923076923,
-    "defect_macro_f1": 0.46710166723928376,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6228070175438597,
-     "mousebite": 0.1640378548895899,
-     "spur": 0.5185185185185185,
-     "copper": 0.8740157480314961,
-     "pin-hole": 0.46106870229007635
-    }
-   },
-   {
-    "margin": 6,
-    "minimum": 32,
-    "localisation_f1": 0.936870026525199,
-    "defect_macro_f1": 0.47312838157876563,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6315789473684211,
-     "mousebite": 0.1640378548895899,
-     "spur": 0.5349794238683128,
-     "copper": 0.8818897637795274,
-     "pin-hole": 0.4641221374045801
-    }
-   },
-   {
-    "margin": 6,
-    "minimum": 40,
-    "localisation_f1": 0.9421750663129974,
-    "defect_macro_f1": 0.4737275336227936,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.1640378548895899,
-     "spur": 0.5267489711934157,
-     "copper": 0.8818897637795274,
-     "pin-hole": 0.467175572519084
-    }
-   },
-   {
-    "margin": 6,
-    "minimum": 48,
-    "localisation_f1": 0.9442970822281167,
-    "defect_macro_f1": 0.47477905833362427,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.17034700315457413,
-     "spur": 0.5267489711934157,
-     "copper": 0.8818897637795274,
-     "pin-hole": 0.467175572519084
-    }
-   },
-   {
-    "margin": 8,
-    "minimum": 0,
-    "localisation_f1": 0.9347480106100796,
-    "defect_macro_f1": 0.47321862777037627,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.1640378548895899,
-     "spur": 0.5267489711934157,
-     "copper": 0.8818897637795274,
-     "pin-hole": 0.4641221374045801
-    }
-   },
-   {
-    "margin": 8,
-    "minimum": 16,
-    "localisation_f1": 0.9347480106100796,
-    "defect_macro_f1": 0.47321862777037627,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.1640378548895899,
-     "spur": 0.5267489711934157,
-     "copper": 0.8818897637795274,
-     "pin-hole": 0.4641221374045801
-    }
-   },
-   {
-    "margin": 8,
-    "minimum": 24,
-    "localisation_f1": 0.9347480106100796,
-    "defect_macro_f1": 0.47321862777037627,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.1640378548895899,
-     "spur": 0.5267489711934157,
-     "copper": 0.8818897637795274,
-     "pin-hole": 0.4641221374045801
-    }
-   },
-   {
-    "margin": 8,
-    "minimum": 32,
-    "localisation_f1": 0.9379310344827586,
-    "defect_macro_f1": 0.47321862777037627,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.1640378548895899,
-     "spur": 0.5267489711934157,
-     "copper": 0.8818897637795274,
-     "pin-hole": 0.4641221374045801
-    }
-   },
-   {
-    "margin": 8,
-    "minimum": 40,
-    "localisation_f1": 0.9432360742705571,
-    "defect_macro_f1": 0.47503986958079886,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.1640378548895899,
-     "spur": 0.5267489711934157,
-     "copper": 0.889763779527559,
-     "pin-hole": 0.467175572519084
-    }
-   },
-   {
-    "margin": 8,
-    "minimum": 48,
-    "localisation_f1": 0.9442970822281167,
-    "defect_macro_f1": 0.47477905833362427,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.17034700315457413,
-     "spur": 0.5267489711934157,
-     "copper": 0.8818897637795274,
-     "pin-hole": 0.467175572519084
-    }
-   },
-   {
-    "margin": 10,
-    "minimum": 0,
-    "localisation_f1": 0.9389920424403182,
-    "defect_macro_f1": 0.47321862777037627,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.1640378548895899,
-     "spur": 0.5267489711934157,
-     "copper": 0.8818897637795274,
-     "pin-hole": 0.4641221374045801
-    }
-   },
-   {
-    "margin": 10,
-    "minimum": 16,
-    "localisation_f1": 0.9389920424403182,
-    "defect_macro_f1": 0.47321862777037627,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.1640378548895899,
-     "spur": 0.5267489711934157,
-     "copper": 0.8818897637795274,
-     "pin-hole": 0.4641221374045801
-    }
-   },
-   {
-    "margin": 10,
-    "minimum": 24,
-    "localisation_f1": 0.9389920424403182,
-    "defect_macro_f1": 0.47321862777037627,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.1640378548895899,
-     "spur": 0.5267489711934157,
-     "copper": 0.8818897637795274,
-     "pin-hole": 0.4641221374045801
-    }
-   },
-   {
-    "margin": 10,
-    "minimum": 32,
-    "localisation_f1": 0.9400530503978779,
-    "defect_macro_f1": 0.47321862777037627,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.1640378548895899,
-     "spur": 0.5267489711934157,
-     "copper": 0.8818897637795274,
-     "pin-hole": 0.4641221374045801
-    }
-   },
-   {
-    "margin": 10,
-    "minimum": 40,
-    "localisation_f1": 0.9432360742705571,
-    "defect_macro_f1": 0.47503986958079886,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.1640378548895899,
-     "spur": 0.5267489711934157,
-     "copper": 0.889763779527559,
-     "pin-hole": 0.467175572519084
-    }
-   },
-   {
-    "margin": 10,
-    "minimum": 48,
-    "localisation_f1": 0.9453580901856763,
-    "defect_macro_f1": 0.47609139429162955,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.17034700315457413,
-     "spur": 0.5267489711934157,
-     "copper": 0.889763779527559,
-     "pin-hole": 0.467175572519084
-    }
-   },
-   {
-    "margin": 12,
-    "minimum": 0,
-    "localisation_f1": 0.9411140583554377,
-    "defect_macro_f1": 0.4745309637283815,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.1640378548895899,
-     "spur": 0.5267489711934157,
-     "copper": 0.889763779527559,
-     "pin-hole": 0.4641221374045801
-    }
-   },
-   {
-    "margin": 12,
-    "minimum": 16,
-    "localisation_f1": 0.9411140583554377,
-    "defect_macro_f1": 0.4745309637283815,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.1640378548895899,
-     "spur": 0.5267489711934157,
-     "copper": 0.889763779527559,
-     "pin-hole": 0.4641221374045801
-    }
-   },
-   {
-    "margin": 12,
-    "minimum": 24,
-    "localisation_f1": 0.9411140583554377,
-    "defect_macro_f1": 0.4745309637283815,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.1640378548895899,
-     "spur": 0.5267489711934157,
-     "copper": 0.889763779527559,
-     "pin-hole": 0.4641221374045801
-    }
-   },
-   {
-    "margin": 12,
-    "minimum": 32,
-    "localisation_f1": 0.9411140583554377,
-    "defect_macro_f1": 0.4745309637283815,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.1640378548895899,
-     "spur": 0.5267489711934157,
-     "copper": 0.889763779527559,
-     "pin-hole": 0.4641221374045801
-    }
-   },
-   {
-    "margin": 12,
-    "minimum": 40,
-    "localisation_f1": 0.9432360742705571,
-    "defect_macro_f1": 0.47503986958079886,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.1640378548895899,
-     "spur": 0.5267489711934157,
-     "copper": 0.889763779527559,
-     "pin-hole": 0.467175572519084
-    }
-   },
-   {
-    "margin": 12,
-    "minimum": 48,
-    "localisation_f1": 0.9453580901856763,
-    "defect_macro_f1": 0.47609139429162955,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.17034700315457413,
-     "spur": 0.5267489711934157,
-     "copper": 0.889763779527559,
-     "pin-hole": 0.467175572519084
-    }
-   },
-   {
-    "margin": 14,
-    "minimum": 0,
-    "localisation_f1": 0.9442970822281167,
-    "defect_macro_f1": 0.4774631364041124,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.17034700315457413,
-     "spur": 0.5349794238683128,
-     "copper": 0.889763779527559,
-     "pin-hole": 0.467175572519084
-    }
-   },
-   {
-    "margin": 14,
-    "minimum": 16,
-    "localisation_f1": 0.9442970822281167,
-    "defect_macro_f1": 0.4774631364041124,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.17034700315457413,
-     "spur": 0.5349794238683128,
-     "copper": 0.889763779527559,
-     "pin-hole": 0.467175572519084
-    }
-   },
-   {
-    "margin": 14,
-    "minimum": 24,
-    "localisation_f1": 0.9442970822281167,
-    "defect_macro_f1": 0.4774631364041124,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.17034700315457413,
-     "spur": 0.5349794238683128,
-     "copper": 0.889763779527559,
-     "pin-hole": 0.467175572519084
-    }
-   },
-   {
-    "margin": 14,
-    "minimum": 32,
-    "localisation_f1": 0.9442970822281167,
-    "defect_macro_f1": 0.4774631364041124,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.17034700315457413,
-     "spur": 0.5349794238683128,
-     "copper": 0.889763779527559,
-     "pin-hole": 0.467175572519084
-    }
-   },
-   {
-    "margin": 14,
-    "minimum": 40,
-    "localisation_f1": 0.9442970822281167,
-    "defect_macro_f1": 0.4774631364041124,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.17034700315457413,
-     "spur": 0.5349794238683128,
-     "copper": 0.889763779527559,
-     "pin-hole": 0.467175572519084
-    }
-   },
-   {
-    "margin": 14,
-    "minimum": 48,
-    "localisation_f1": 0.9453580901856763,
-    "defect_macro_f1": 0.4774631364041124,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.17034700315457413,
-     "spur": 0.5349794238683128,
-     "copper": 0.889763779527559,
-     "pin-hole": 0.467175572519084
-    }
-   },
-   {
-    "margin": 16,
-    "minimum": 0,
-    "localisation_f1": 0.946419098143236,
-    "defect_macro_f1": 0.4779720422565297,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.17034700315457413,
-     "spur": 0.5349794238683128,
-     "copper": 0.889763779527559,
-     "pin-hole": 0.47022900763358777
-    }
-   },
-   {
-    "margin": 16,
-    "minimum": 16,
-    "localisation_f1": 0.946419098143236,
-    "defect_macro_f1": 0.4779720422565297,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.17034700315457413,
-     "spur": 0.5349794238683128,
-     "copper": 0.889763779527559,
-     "pin-hole": 0.47022900763358777
-    }
-   },
-   {
-    "margin": 16,
-    "minimum": 24,
-    "localisation_f1": 0.946419098143236,
-    "defect_macro_f1": 0.4779720422565297,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.17034700315457413,
-     "spur": 0.5349794238683128,
-     "copper": 0.889763779527559,
-     "pin-hole": 0.47022900763358777
-    }
-   },
-   {
-    "margin": 16,
-    "minimum": 32,
-    "localisation_f1": 0.946419098143236,
-    "defect_macro_f1": 0.4779720422565297,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.17034700315457413,
-     "spur": 0.5349794238683128,
-     "copper": 0.889763779527559,
-     "pin-hole": 0.47022900763358777
-    }
-   },
-   {
-    "margin": 16,
-    "minimum": 40,
-    "localisation_f1": 0.946419098143236,
-    "defect_macro_f1": 0.4779720422565297,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.17034700315457413,
-     "spur": 0.5349794238683128,
-     "copper": 0.889763779527559,
-     "pin-hole": 0.47022900763358777
-    }
-   },
-   {
-    "margin": 16,
-    "minimum": 48,
-    "localisation_f1": 0.9453580901856763,
-    "defect_macro_f1": 0.4774631364041124,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6403508771929826,
-     "mousebite": 0.17034700315457413,
-     "spur": 0.5349794238683128,
-     "copper": 0.889763779527559,
-     "pin-hole": 0.467175572519084
-    }
-   },
-   {
-    "margin": 18,
-    "minimum": 0,
-    "localisation_f1": 0.9453580901856763,
-    "defect_macro_f1": 0.47651005395243623,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6315789473684211,
-     "mousebite": 0.17034700315457413,
-     "spur": 0.5349794238683128,
-     "copper": 0.889763779527559,
-     "pin-hole": 0.47022900763358777
-    }
-   },
-   {
-    "margin": 18,
-    "minimum": 16,
-    "localisation_f1": 0.9453580901856763,
-    "defect_macro_f1": 0.47651005395243623,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6315789473684211,
-     "mousebite": 0.17034700315457413,
-     "spur": 0.5349794238683128,
-     "copper": 0.889763779527559,
-     "pin-hole": 0.47022900763358777
-    }
-   },
-   {
-    "margin": 18,
-    "minimum": 24,
-    "localisation_f1": 0.9453580901856763,
-    "defect_macro_f1": 0.47651005395243623,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6315789473684211,
-     "mousebite": 0.17034700315457413,
-     "spur": 0.5349794238683128,
-     "copper": 0.889763779527559,
-     "pin-hole": 0.47022900763358777
-    }
-   },
-   {
-    "margin": 18,
-    "minimum": 32,
-    "localisation_f1": 0.9453580901856763,
-    "defect_macro_f1": 0.47651005395243623,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6315789473684211,
-     "mousebite": 0.17034700315457413,
-     "spur": 0.5349794238683128,
-     "copper": 0.889763779527559,
-     "pin-hole": 0.47022900763358777
-    }
-   },
-   {
-    "margin": 18,
-    "minimum": 40,
-    "localisation_f1": 0.9453580901856763,
-    "defect_macro_f1": 0.47651005395243623,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6315789473684211,
-     "mousebite": 0.17034700315457413,
-     "spur": 0.5349794238683128,
-     "copper": 0.889763779527559,
-     "pin-hole": 0.47022900763358777
-    }
-   },
-   {
-    "margin": 18,
-    "minimum": 48,
-    "localisation_f1": 0.9442970822281167,
-    "defect_macro_f1": 0.47600114810001887,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6315789473684211,
-     "mousebite": 0.17034700315457413,
-     "spur": 0.5349794238683128,
-     "copper": 0.889763779527559,
-     "pin-hole": 0.467175572519084
-    }
-   },
-   {
-    "margin": 20,
-    "minimum": 0,
-    "localisation_f1": 0.923076923076923,
-    "defect_macro_f1": 0.46490574528616485,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6315789473684211,
-     "mousebite": 0.1640378548895899,
-     "spur": 0.5349794238683128,
-     "copper": 0.8661417322834646,
-     "pin-hole": 0.4305343511450382
-    }
-   },
-   {
-    "margin": 20,
-    "minimum": 16,
-    "localisation_f1": 0.923076923076923,
-    "defect_macro_f1": 0.46490574528616485,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6315789473684211,
-     "mousebite": 0.1640378548895899,
-     "spur": 0.5349794238683128,
-     "copper": 0.8661417322834646,
-     "pin-hole": 0.4305343511450382
-    }
-   },
-   {
-    "margin": 20,
-    "minimum": 24,
-    "localisation_f1": 0.923076923076923,
-    "defect_macro_f1": 0.46490574528616485,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6315789473684211,
-     "mousebite": 0.1640378548895899,
-     "spur": 0.5349794238683128,
-     "copper": 0.8661417322834646,
-     "pin-hole": 0.4305343511450382
-    }
-   },
-   {
-    "margin": 20,
-    "minimum": 32,
-    "localisation_f1": 0.923076923076923,
-    "defect_macro_f1": 0.46490574528616485,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6315789473684211,
-     "mousebite": 0.1640378548895899,
-     "spur": 0.5349794238683128,
-     "copper": 0.8661417322834646,
-     "pin-hole": 0.4305343511450382
-    }
-   },
-   {
-    "margin": 20,
-    "minimum": 40,
-    "localisation_f1": 0.923076923076923,
-    "defect_macro_f1": 0.46490574528616485,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6315789473684211,
-     "mousebite": 0.1640378548895899,
-     "spur": 0.5349794238683128,
-     "copper": 0.8661417322834646,
-     "pin-hole": 0.4305343511450382
-    }
-   },
-   {
-    "margin": 20,
-    "minimum": 48,
-    "localisation_f1": 0.923076923076923,
-    "defect_macro_f1": 0.46490574528616485,
-    "per_class_f1": {
-     "open": 0.16216216216216214,
-     "short": 0.6315789473684211,
-     "mousebite": 0.1640378548895899,
-     "spur": 0.5349794238683128,
-     "copper": 0.8661417322834646,
-     "pin-hole": 0.4305343511450382
-    }
-   }
-  ]
- },
- "candidate_b": {
-  "init": "synthetic classifier weights (build/classifier.pt)",
-  "epochs": 12,
-  "seed": 20261203,
-  "history": [
-   {
-    "epoch": 1,
-    "val_loss": 0.7928579449653625,
-    "val_accuracy": 0.7289124727249146
-   },
-   {
-    "epoch": 2,
-    "val_loss": 0.623189389705658,
-    "val_accuracy": 0.7915119528770447
-   },
-   {
-    "epoch": 3,
-    "val_loss": 0.5164031982421875,
-    "val_accuracy": 0.8302386999130249
-   },
-   {
-    "epoch": 4,
-    "val_loss": 0.4889492392539978,
-    "val_accuracy": 0.834482729434967
-   },
-   {
-    "epoch": 5,
-    "val_loss": 0.4344669580459595,
-    "val_accuracy": 0.8530504107475281
-   },
-   {
-    "epoch": 6,
-    "val_loss": 0.3757340610027313,
-    "val_accuracy": 0.8758620619773865
-   },
-   {
-    "epoch": 7,
-    "val_loss": 0.38737738132476807,
-    "val_accuracy": 0.8700265288352966
-   },
-   {
-    "epoch": 8,
-    "val_loss": 0.3393213450908661,
-    "val_accuracy": 0.8779841065406799
-   },
-   {
-    "epoch": 9,
-    "val_loss": 0.4305596947669983,
-    "val_accuracy": 0.8498674035072327
-   },
-   {
-    "epoch": 10,
-    "val_loss": 0.36618131399154663,
-    "val_accuracy": 0.8758620619773865
-   },
-   {
-    "epoch": 11,
-    "val_loss": 0.30729708075523376,
-    "val_accuracy": 0.892838180065155
-   },
-   {
-    "epoch": 12,
-    "val_loss": 0.3173295259475708,
-    "val_accuracy": 0.8896551728248596
-   }
-  ],
-  "train_crops": 15412,
-  "validation_crops": 1885,
-  "weights_sha256": "f3de983ae67b7803a464307277105155174e1f8802748a4eb1742ebf8a59a260",
-  "labels": "Detections labelled by the annotation they are centred in, else false alarm; plus annotated boxes.",
-  "browser_model": {
-   "file": "models/pcb_defect_cnn_deeppcb.onnx",
-   "sha256": "4984c6c980444299d12f5a29bfe29bceb79f61b7a3f3225aeeea9fc5772be09f",
-   "max_abs_logit_difference_vs_pytorch": 4.76837158203125e-06
-  }
- },
- "results": {
-  "baseline": {
-   "all": {
-    "pairs": 500,
-    "localisation_f1": 0.16138125440451023,
-    "defect_macro_f1": 0.13765140675863324,
-    "per_class_f1": {
-     "open": 0.012755102040816327,
-     "short": 0.11600928074245939,
-     "mousebite": 0.005747126436781609,
-     "spur": 0.03582718651211802,
-     "copper": 0.5922746781115881,
-     "pin-hole": 0.063295066708036
-    }
-   },
-   "unseen_groups": {
-    "pairs": 332,
-    "localisation_f1": 0.14958983432523726,
-    "defect_macro_f1": 0.14906216027639305,
-    "per_class_f1": {
-     "open": 0.011560693641618498,
-     "short": 0.12367491166077739,
-     "mousebite": 0.004524886877828055,
-     "spur": 0.04530744336569579,
-     "copper": 0.654434250764526,
-     "pin-hole": 0.05487077534791252
-    }
-   },
-   "seen_groups": {
-    "pairs": 168,
-    "localisation_f1": 0.19329560296038314,
-    "defect_macro_f1": 0.11391631989849742,
-    "per_class_f1": {
-     "open": 0.01509433962264151,
-     "short": 0.10135135135135134,
-     "mousebite": 0.00966183574879227,
-     "spur": 0.018126888217522657,
-     "copper": 0.4460431654676259,
-     "pin-hole": 0.09322033898305086
-    }
-   }
+  "frozen_baseline": {
+    "model": "frontend/public/models/pcb_defect_cnn.onnx"
   },
-  "A_boxes": {
-   "all": {
-    "pairs": 500,
-    "localisation_f1": 0.7035470988959361,
-    "defect_macro_f1": 0.4877280196840133,
-    "per_class_f1": {
-     "open": 0.3086734693877551,
-     "short": 0.5939675174013921,
-     "mousebite": 0.07931034482758621,
-     "spur": 0.7376185458377239,
-     "copper": 0.9356223175965666,
-     "pin-hole": 0.2711759230530562
-    }
-   },
-   "unseen_groups": {
-    "pairs": 332,
-    "localisation_f1": 0.6475792182724787,
-    "defect_macro_f1": 0.46810747643477146,
-    "per_class_f1": {
-     "open": 0.2697495183044316,
-     "short": 0.5159010600706714,
-     "mousebite": 0.05429864253393666,
-     "spur": 0.7572815533980584,
-     "copper": 0.963302752293578,
-     "pin-hole": 0.2481113320079523
-    }
-   },
-   "seen_groups": {
-    "pairs": 168,
-    "localisation_f1": 0.8550282977797127,
-    "defect_macro_f1": 0.5353477466069368,
-    "per_class_f1": {
-     "open": 0.3849056603773585,
-     "short": 0.7432432432432432,
-     "mousebite": 0.15942028985507248,
-     "spur": 0.7009063444108762,
-     "copper": 0.8705035971223021,
-     "pin-hole": 0.3531073446327683
-    }
-   }
+  "protocol": {
+    "blind_test": false,
+    "note": "The test split's zero-shot result and root-cause analysis were published before these candidates were designed. All parameters and weights were fitted on trainval only; the test split was scored once per candidate. Validation is two whole board groups held out of trainval.",
+    "matching": "As the published evaluation: class-agnostic greedy IoU matching at 0.3; defect macro F1 over 6 classes.",
+    "candidate_c": "A learned detector was not attempted."
   },
-  "B_classifier": {
-   "all": {
-    "pairs": 500,
-    "localisation_f1": 0.16138125440451023,
-    "defect_macro_f1": 0.2056870561502493,
-    "per_class_f1": {
-     "open": 0.19178082191780818,
-     "short": 0.12159709618874771,
-     "mousebite": 0.0585197934595525,
-     "spur": 0.04776119402985075,
-     "copper": 0.5936842105263158,
-     "pin-hole": 0.2207792207792208
-    }
-   },
-   "unseen_groups": {
-    "pairs": 332,
-    "localisation_f1": 0.14958983432523726,
-    "defect_macro_f1": 0.20692044279538246,
-    "per_class_f1": {
-     "open": 0.15464994775339605,
-     "short": 0.11325611325611325,
-     "mousebite": 0.0592020592020592,
-     "spur": 0.044444444444444446,
-     "copper": 0.6584615384615385,
-     "pin-hole": 0.21150855365474341
-    }
-   },
-   "seen_groups": {
-    "pairs": 168,
-    "localisation_f1": 0.19329560296038314,
-    "defect_macro_f1": 0.20382859896225783,
-    "per_class_f1": {
-     "open": 0.2744186046511628,
-     "short": 0.14153846153846156,
-     "mousebite": 0.05714285714285715,
-     "spur": 0.05454545454545454,
-     "copper": 0.45333333333333337,
-     "pin-hole": 0.24199288256227758
-    }
-   }
+  "candidate_a": {},
+  "candidate_b": {
+    "init": "synthetic classifier weights (build/classifier.pt)",
+    "epochs": 12,
+    "seed": 20261203,
+    "train_crops": 15412,
+    "validation_crops": 1885,
+    "labels": "Detections labelled by the annotation they are centred in, else false alarm; plus annotated boxes."
   },
-  "A_plus_B": {
-   "all": {
-    "pairs": 500,
-    "localisation_f1": 0.7035470988959361,
-    "defect_macro_f1": 0.889725831722342,
-    "per_class_f1": {
-     "open": 0.8695025234318674,
-     "short": 0.7985480943738656,
-     "mousebite": 0.8399311531841652,
-     "spur": 0.9094527363184081,
-     "copper": 0.9642105263157895,
-     "pin-hole": 0.9567099567099568
+  "results": {
+    "baseline": {
+      "all": {
+        "pairs": 500,
+        "localisation_f1": 0.16138125440451023,
+        "defect_macro_f1": 0.13765140675863324,
+        "per_class_f1": {
+          "open": 0.012755102040816327,
+          "short": 0.11600928074245939,
+          "mousebite": 0.005747126436781609,
+          "spur": 0.03582718651211802,
+          "copper": 0.5922746781115881,
+          "pin-hole": 0.063295066708036
+        }
+      },
+      "unseen_groups": {
+        "pairs": 332,
+        "localisation_f1": 0.14958983432523726,
+        "defect_macro_f1": 0.14906216027639305,
+        "per_class_f1": {
+          "open": 0.011560693641618498,
+          "short": 0.12367491166077739,
+          "mousebite": 0.004524886877828055,
+          "spur": 0.04530744336569579,
+          "copper": 0.654434250764526,
+          "pin-hole": 0.05487077534791252
+        }
+      },
+      "seen_groups": {
+        "pairs": 168,
+        "localisation_f1": 0.19329560296038314,
+        "defect_macro_f1": 0.11391631989849742,
+        "per_class_f1": {
+          "open": 0.01509433962264151,
+          "short": 0.10135135135135134,
+          "mousebite": 0.00966183574879227,
+          "spur": 0.018126888217522657,
+          "copper": 0.4460431654676259,
+          "pin-hole": 0.09322033898305086
+        }
+      }
+    },
+    "A_boxes": {
+      "all": {
+        "pairs": 500,
+        "localisation_f1": 0.7035470988959361,
+        "defect_macro_f1": 0.4877280196840133,
+        "per_class_f1": {
+          "open": 0.3086734693877551,
+          "short": 0.5939675174013921,
+          "mousebite": 0.07931034482758621,
+          "spur": 0.7376185458377239,
+          "copper": 0.9356223175965666,
+          "pin-hole": 0.2711759230530562
+        }
+      },
+      "unseen_groups": {
+        "pairs": 332,
+        "localisation_f1": 0.6475792182724787,
+        "defect_macro_f1": 0.46810747643477146,
+        "per_class_f1": {
+          "open": 0.2697495183044316,
+          "short": 0.5159010600706714,
+          "mousebite": 0.05429864253393666,
+          "spur": 0.7572815533980584,
+          "copper": 0.963302752293578,
+          "pin-hole": 0.2481113320079523
+        }
+      },
+      "seen_groups": {
+        "pairs": 168,
+        "localisation_f1": 0.8550282977797127,
+        "defect_macro_f1": 0.5353477466069368,
+        "per_class_f1": {
+          "open": 0.3849056603773585,
+          "short": 0.7432432432432432,
+          "mousebite": 0.15942028985507248,
+          "spur": 0.7009063444108762,
+          "copper": 0.8705035971223021,
+          "pin-hole": 0.3531073446327683
+        }
+      }
+    },
+    "B_classifier": {
+      "all": {
+        "pairs": 500,
+        "localisation_f1": 0.16138125440451023,
+        "defect_macro_f1": 0.2056870561502493,
+        "per_class_f1": {
+          "open": 0.19178082191780818,
+          "short": 0.12159709618874771,
+          "mousebite": 0.0585197934595525,
+          "spur": 0.04776119402985075,
+          "copper": 0.5936842105263158,
+          "pin-hole": 0.2207792207792208
+        }
+      },
+      "unseen_groups": {
+        "pairs": 332,
+        "localisation_f1": 0.14958983432523726,
+        "defect_macro_f1": 0.20692044279538246,
+        "per_class_f1": {
+          "open": 0.15464994775339605,
+          "short": 0.11325611325611325,
+          "mousebite": 0.0592020592020592,
+          "spur": 0.044444444444444446,
+          "copper": 0.6584615384615385,
+          "pin-hole": 0.21150855365474341
+        }
+      },
+      "seen_groups": {
+        "pairs": 168,
+        "localisation_f1": 0.19329560296038314,
+        "defect_macro_f1": 0.20382859896225783,
+        "per_class_f1": {
+          "open": 0.2744186046511628,
+          "short": 0.14153846153846156,
+          "mousebite": 0.05714285714285715,
+          "spur": 0.05454545454545454,
+          "copper": 0.45333333333333337,
+          "pin-hole": 0.24199288256227758
+        }
+      }
+    },
+    "A_plus_B": {
+      "all": {
+        "pairs": 500,
+        "localisation_f1": 0.7035470988959361,
+        "defect_macro_f1": 0.889725831722342,
+        "per_class_f1": {
+          "open": 0.8695025234318674,
+          "short": 0.7985480943738656,
+          "mousebite": 0.8399311531841652,
+          "spur": 0.9094527363184081,
+          "copper": 0.9642105263157895,
+          "pin-hole": 0.9567099567099568
+        }
+      },
+      "unseen_groups": {
+        "pairs": 332,
+        "localisation_f1": 0.6475792182724787,
+        "defect_macro_f1": 0.8807186353147277,
+        "per_class_f1": {
+          "open": 0.8589341692789969,
+          "short": 0.7361647361647361,
+          "mousebite": 0.8545688545688546,
+          "spur": 0.8918518518518519,
+          "copper": 0.9692307692307692,
+          "pin-hole": 0.973561430793157
+        }
+      },
+      "seen_groups": {
+        "pairs": 168,
+        "localisation_f1": 0.8550282977797127,
+        "defect_macro_f1": 0.9113404198126535,
+        "per_class_f1": {
+          "open": 0.8930232558139536,
+          "short": 0.9476923076923076,
+          "mousebite": 0.8103896103896104,
+          "spur": 0.9454545454545454,
+          "copper": 0.9533333333333333,
+          "pin-hole": 0.9181494661921707
+        }
+      }
     }
-   },
-   "unseen_groups": {
-    "pairs": 332,
-    "localisation_f1": 0.6475792182724787,
-    "defect_macro_f1": 0.8807186353147277,
-    "per_class_f1": {
-     "open": 0.8589341692789969,
-     "short": 0.7361647361647361,
-     "mousebite": 0.8545688545688546,
-     "spur": 0.8918518518518519,
-     "copper": 0.9692307692307692,
-     "pin-hole": 0.973561430793157
-    }
-   },
-   "seen_groups": {
-    "pairs": 168,
-    "localisation_f1": 0.8550282977797127,
-    "defect_macro_f1": 0.9113404198126535,
-    "per_class_f1": {
-     "open": 0.8930232558139536,
-     "short": 0.9476923076923076,
-     "mousebite": 0.8103896103896104,
-     "spur": 0.9454545454545454,
-     "copper": 0.9533333333333333,
-     "pin-hole": 0.9181494661921707
-    }
-   }
-  }
- },
- "git_commit": "684f629004f077b40bbdcd9df2b3fdd19962f77b",
- "git_dirty": true,
- "timestamp": "2026-12-03T06:05:30.327065+00:00"
+  },
+  "timestamp": "2026-12-03T06:05:30.327065+00:00"
 }
